@@ -15,6 +15,10 @@ public class ElysiumCore implements ClientModInitializer {
     public static final String MOD_ID = "elysiumcore";
     public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
+    public static int logoY = 30;
+    public static int logoW = 310;
+    public static int logoH = 44;
+
     private static final float MIN_RECOMMENDED_RAM = 5.0f;
 
     private boolean ramWarningHandled = false;
@@ -24,6 +28,7 @@ public class ElysiumCore implements ClientModInitializer {
     public void onInitializeClient() {
         ElysiumCoreConfig.init();
         registerStartupScreens();
+        CustomAffiliateLink.register();
     }
 
     private void registerStartupScreens() {

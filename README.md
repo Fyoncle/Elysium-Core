@@ -40,6 +40,7 @@ Most features can be toggled in the config using [Fzzy Config](https://modrinth.
 - [Inmis](https://modrinth.com/mod/inmis)
 - [InmisAddon](https://modrinth.com/mod/inmisaddon)
 - [Trinkets](https://modrinth.com/mod/trinkets)
+- [Bounced](https://modrinth.com/mod/bounced)
 
 ### Optional Resource Packs:
 - [Ender Dragon Revamp](https://www.curseforge.com/minecraft/texture-packs/ender-dragon-revamp)
@@ -54,12 +55,13 @@ Most features can be toggled in the config using [Fzzy Config](https://modrinth.
 ### Features & Aesthetics
 
 - Adds the Elysium Days Logo on the Main Menu and the Taskbar Icon
-- Adds a Discord Button on the main menu
-- Adds a Wiki Button on the main menu
+- Adds a Wiki and Discord Button on the main menu
 - Adds a RAM Warning Screen
 - Adds a Welcome Screen
 - Adds a New Panorama
+- Adds Kinetic Hosting Button
 - Adds prettier banners for [Modern World Creation](https://modrinth.com/mod/modern-world-creation)
+- Centers the Main Menu
 
 ### Compatibility & Fixes
 
@@ -101,5 +103,9 @@ And credits to [Snow Pig](https://modrinth.com/mod/snowpig-fabric) for their LGP
 
 ### License
 Code is licensed under LGPL-3.0-only, except Vixel's pixel art (used with permission, CC BY-NC-SA 4.0).
+
+***
+
+[![Kinetic Hosting](https://raw.githubusercontent.com/Fyoncle/Elysium-Days/main/kinetic_banner.png)](https://www.kinetichosting.com/modpacks/elysium-days/order)
 
 </div>

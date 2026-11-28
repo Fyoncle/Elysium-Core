@@ -23,10 +23,12 @@ public class ElysiumCoreConfig extends Config {
 
     public static class Cosmetic extends ConfigSection {
         public boolean doCustomTaskbarIcon = true;
+        public boolean doCustomMainMenu = true;
         public boolean doCustomMainMenuLogo = true;
         public boolean doCustomMainMenuButtons = true;
         public boolean doCustomWindowTitle = true;
         public boolean hideCapeWithBackpack = true;
+        public boolean showAffiliateLink = true;
     }
 
     public static class Compatibility extends ConfigSection {

@@ -13,9 +13,10 @@
     "compatibility.ParticleInteractionsFixMixin",
     "compatibility.InmisAddonLeatherTintMixin",
     "cosmetic.CustomIconMixin",
+    "cosmetic.CustomMainMenuMixin",
     "cosmetic.CustomMainMenuLogoMixin",
     "cosmetic.CustomWindowTitleMixin",
-    "cosmetic.CustomMainMenuButtonsMixin",
+    "cosmetic.BouncedHitboxMixin",
     "cosmetic.HideCapeWithBackpackMixin"
   ],
   "injectors": {
