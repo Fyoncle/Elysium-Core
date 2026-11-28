@@ -22,13 +22,10 @@ import net.minecraft.util.Identifier;
 @Mixin(LogoDrawer.class)
 public class CustomMainMenuLogoMixin {
 
-        // Same aspect ratio as the 1028x350 texture.
         @Unique
         private static final int ELYSIUMCORE$LOGO_W = 290;
         @Unique
         private static final int ELYSIUMCORE$LOGO_H = 99;
-        // Extra space between the divider and the buttons. Raises logo + divider
-        // together.
         @Unique
         private static final int ELYSIUMCORE$LIFT = 8;
         @Unique
