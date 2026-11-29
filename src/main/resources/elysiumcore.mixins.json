@@ -16,8 +16,7 @@
     "cosmetic.CustomMainMenuMixin",
     "cosmetic.CustomMainMenuLogoMixin",
     "cosmetic.CustomWindowTitleMixin",
-    "cosmetic.BouncedHitboxMixin",
-    "cosmetic.HideCapeWithBackpackMixin"
+    "cosmetic.BouncedHitboxMixin"
   ],
   "injectors": {
     "defaultRequire": 1
