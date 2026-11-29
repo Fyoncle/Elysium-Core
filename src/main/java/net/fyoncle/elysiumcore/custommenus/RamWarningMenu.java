@@ -26,20 +26,19 @@ public class RamWarningMenu extends Screen {
 
     private static final float RAM_DIVISOR = 1000 * 1024.0f * 1024;
 
+    private final Screen parent;
     private final String currentRam;
+
     private MultilineText warningText;
 
     public static float getAllocatedRam() {
         return Runtime.getRuntime().maxMemory() / RAM_DIVISOR;
     }
 
-    public RamWarningMenu(Text title) {
-        this(title, String.format(Locale.ROOT, "%.1f", getAllocatedRam()));
-    }
-
-    public RamWarningMenu(Text title, String currentRam) {
-        super(title);
-        this.currentRam = currentRam;
+    public RamWarningMenu(Screen parent) {
+        super(Text.empty());
+        this.parent = parent;
+        this.currentRam = String.format(Locale.ROOT, "%.1f", getAllocatedRam());
     }
 
     @Override
@@ -107,7 +106,7 @@ public class RamWarningMenu extends Screen {
                 Text.translatable("elysiumcore.ramwarningscreen.button_dont_warn_again"),
                 Textures.DONT_WARN_AGAIN_BUTTON_UNFOCUSED, Textures.DONT_WARN_AGAIN_BUTTON_FOCUSED,
                 button -> {
-                    ElysiumCoreConfig.config.seenRamWarningScreen = true;
+                    ElysiumCoreConfig.config.state.disableRamWarningScreen = true;
                     ElysiumCoreConfig.config.save();
                     this.close();
                 }));
@@ -136,6 +135,6 @@ public class RamWarningMenu extends Screen {
 
     @Override
     public void close() {
-        MinecraftClient.getInstance().setScreen(new TitleScreen());
+        MinecraftClient.getInstance().setScreen(this.parent != null ? this.parent : new TitleScreen());
     }
 }

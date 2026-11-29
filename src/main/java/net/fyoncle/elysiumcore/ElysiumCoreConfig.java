@@ -12,14 +12,13 @@ public class ElysiumCoreConfig extends Config {
 
     public Cosmetic cosmetic = new Cosmetic();
     public Compatibility compatibility = new Compatibility();
+    public State state = new State();
 
     public ElysiumCoreConfig() {
         super(Identifier.of(ElysiumCore.MOD_ID, "config"));
     }
 
-    public boolean seenRamWarningScreen = false;
     public boolean registerElysiumCorePack = true;
-    public boolean seenWelcomeScreen = false;
 
     public static class Cosmetic extends ConfigSection {
         public boolean doCustomTaskbarIcon = true;
@@ -27,15 +26,20 @@ public class ElysiumCoreConfig extends Config {
         public boolean doCustomMainMenuLogo = true;
         public boolean doCustomMainMenuButtons = true;
         public boolean doCustomWindowTitle = true;
+        public boolean doAffiliateButton = true;
         public boolean hideCapeWithBackpack = true;
-        public boolean showAffiliateLink = true;
     }
 
     public static class Compatibility extends ConfigSection {
         public boolean particleInteractionsZFightFix = true;
-        public boolean superbSteedAttributesFix = true;
+        public boolean superbSteedsAttributesFix = true;
         public boolean witherSkeletonHorseModifier = true;
         public boolean inmisAddonFrayedBackpackFix = true;
+    }
+
+    public static class State extends ConfigSection {
+        public boolean disableRamWarningScreen = false;
+        public boolean seenWelcomeScreen = false;
     }
 
     public static void init() {

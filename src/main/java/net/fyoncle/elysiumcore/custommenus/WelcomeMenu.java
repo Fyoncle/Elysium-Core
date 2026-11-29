@@ -35,6 +35,7 @@ public class WelcomeMenu extends Screen {
     private static final int BUTTON_H = 20;
     private static final int BUTTON_GAP = 4;
     private static final int GOLD = 0xFFAA00;
+    private final Screen parent;
 
     private final List<List<OrderedText>> sections = new ArrayList<>();
     private final List<Integer> sectionColors = new ArrayList<>();
@@ -44,8 +45,9 @@ public class WelcomeMenu extends Screen {
     private int textY;
     private int dividerW;
 
-    public WelcomeMenu(Text title) {
-        super(title);
+    public WelcomeMenu(Screen parent) {
+        super(Text.empty());
+        this.parent = parent;
     }
 
     @Override
@@ -109,7 +111,7 @@ public class WelcomeMenu extends Screen {
         this.addDrawableChild(ButtonWidget.builder(
                 Text.translatable("elysiumcore.welcomescreen.button_get_started"),
                 button -> {
-                    ElysiumCoreConfig.config.seenWelcomeScreen = true;
+                    ElysiumCoreConfig.config.state.seenWelcomeScreen = true;
                     ElysiumCoreConfig.config.save();
                     this.close();
                 })
@@ -156,6 +158,6 @@ public class WelcomeMenu extends Screen {
 
     @Override
     public void close() {
-        MinecraftClient.getInstance().setScreen(new TitleScreen());
+        MinecraftClient.getInstance().setScreen(this.parent != null ? this.parent : new TitleScreen());
     }
 }

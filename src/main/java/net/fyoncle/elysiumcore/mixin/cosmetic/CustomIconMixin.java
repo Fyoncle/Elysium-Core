@@ -5,13 +5,13 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.util.List;
 
-import org.apache.commons.io.IOUtils;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
+import net.fyoncle.elysiumcore.ElysiumCore;
 import net.fyoncle.elysiumcore.ElysiumCoreConfig;
 import net.fyoncle.elysiumcore.utility.constants.Textures;
 import net.minecraft.client.util.Icons;
@@ -24,12 +24,15 @@ public class CustomIconMixin {
     @Unique
     private static InputSupplier<InputStream> loadIcon(String path) {
         try (InputStream stream = CustomIconMixin.class.getClassLoader().getResourceAsStream(path)) {
-            if (stream == null)
+            if (stream == null) {
+                ElysiumCore.LOGGER.warn("Custom icon '{}' not found in the mod jar, using the default icon", path);
                 return null;
+            }
 
-            byte[] data = IOUtils.toByteArray(stream);
+            byte[] data = stream.readAllBytes();
             return () -> new ByteArrayInputStream(data);
         } catch (IOException e) {
+            ElysiumCore.LOGGER.warn("Failed to read custom icon '{}', using the default icon", path, e);
             return null;
         }
     }

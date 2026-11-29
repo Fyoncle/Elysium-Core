@@ -21,7 +21,7 @@ public class SuperbSteedEntityAttributesMixin {
     @Expression("horseAttributesComponent != null")
     @ModifyExpressionValue(method = "@MixinSquared:Handler", at = @At("MIXINEXTRAS:EXPRESSION"))
     private boolean elysiumcore$forceBaseStats(boolean original) {
-        if (!ElysiumCoreConfig.config.compatibility.superbSteedAttributesFix)
+        if (!ElysiumCoreConfig.config.compatibility.superbSteedsAttributesFix)
             return original;
         return true;
     }
