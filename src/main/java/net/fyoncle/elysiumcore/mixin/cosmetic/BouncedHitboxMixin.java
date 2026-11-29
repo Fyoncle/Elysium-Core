@@ -12,8 +12,6 @@ import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 import net.fyoncle.elysiumcore.ElysiumCoreConfig;
 import net.fyoncle.elysiumcore.utility.constants.Constants.MainMenu;
 
-// Bounced hardcodes its click zone as: y = 30 + primaryPos(), width = 310, height = 44.
-// Point it at the real logo instead. Only applied when Bounced is loaded (see plugin).
 @Mixin(targets = "band.kessokuteatime.bounced.Bounced", remap = false)
 public class BouncedHitboxMixin {
 

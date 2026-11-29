@@ -27,14 +27,13 @@ public class ElysiumCoreConfig extends Config {
         public boolean doCustomMainMenuButtons = true;
         public boolean doCustomWindowTitle = true;
         public boolean doAffiliateButton = true;
-        public boolean hideCapeWithBackpack = true;
     }
 
     public static class Compatibility extends ConfigSection {
         public boolean particleInteractionsZFightFix = true;
         public boolean superbSteedsAttributesFix = true;
         public boolean witherSkeletonHorseModifier = true;
-        public boolean inmisAddonFrayedBackpackFix = true;
+        public boolean inmisAddonTrinketsTintFix = true;
     }
 
     public static class State extends ConfigSection {

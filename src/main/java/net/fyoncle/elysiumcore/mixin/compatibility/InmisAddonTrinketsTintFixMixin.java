@@ -11,14 +11,15 @@ import net.minecraft.component.type.DyedColorComponent;
 import net.minecraft.item.ItemStack;
 import net.minecraft.registry.tag.ItemTags;
 
+// Fixing https://github.com/Globox1997/InmisAddon/issues/20
 @Mixin(value = TrinketBackpackRenderer.class, priority = 500)
-public abstract class InmisAddonLeatherTintMixin {
+public abstract class InmisAddonTrinketsTintFixMixin {
 
     private static final int DEFAULT_LEATHER_RGB = 9723195;
 
     @ModifyVariable(method = "render", at = @At("HEAD"), argsOnly = true)
     private ItemStack elysiumcore$fixLeatherTint(ItemStack stack) {
-        if (!ElysiumCoreConfig.config.compatibility.inmisAddonFrayedBackpackFix) {
+        if (!ElysiumCoreConfig.config.compatibility.inmisAddonTrinketsTintFix) {
             return stack;
         }
         if (!stack.isIn(ItemTags.DYEABLE)) {

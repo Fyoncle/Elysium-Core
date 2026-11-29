@@ -37,9 +37,7 @@ Most features can be toggled in the config using [Fzzy Config](https://modrinth.
 - [Tips](https://modrinth.com/mod/tips)
 - [Vanilla Backport](https://modrinth.com/mod/vanillabackport)
 - [Datapatched](https://modrinth.com/mod/datapatched)
-- [Inmis](https://modrinth.com/mod/inmis)
 - [InmisAddon](https://modrinth.com/mod/inmisaddon)
-- [Trinkets](https://modrinth.com/mod/trinkets)
 - [Bounced](https://modrinth.com/mod/bounced)
 
 ### Optional Resource Packs:

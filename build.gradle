@@ -19,8 +19,6 @@ repositories {
     maven { url = "https://repo.spongepowered.org/repository/maven-public/" }
     // Fzzy Maven
     maven { url = "https://maven.fzzyhmstrs.me/" }
-    // Cardinal Components API
-    maven { url = "https://maven.ladysnake.org/releases" }
 }
 
 dependencies {
@@ -43,12 +41,6 @@ dependencies {
 
     // Superb Steeds
     modCompileOnly "maven.modrinth:UIZkbR3j:${project.superbSteedsVersion}"
-
-    // Trinkets
-    modCompileOnly "maven.modrinth:5aaWibi9:${project.trinketsVersion}"
-
-    // Cardinal Components API
-    modCompileOnly "org.ladysnake.cardinal-components-api:cardinal-components-base:${project.ccaVersion}"
 
     // Inmis
     modCompileOnly "maven.modrinth:I0UYcPa0:${project.inmisVersion}"

@@ -30,7 +30,6 @@ import net.minecraft.text.TranslatableTextContent;
 import net.minecraft.util.Identifier;
 import net.minecraft.util.Util;
 
-// High priority number = runs late, so it sees buttons added by other mods (Mod Menu etc.).
 @Mixin(value = TitleScreen.class, priority = 2000)
 public class CustomMainMenuMixin extends Screen {
 
@@ -38,8 +37,6 @@ public class CustomMainMenuMixin extends Screen {
         super(title);
     }
 
-    // One layout pass, in this order: icons, Kinetic row, then centering,
-    // so the centering math sees every button that will be on screen.
     @Inject(at = @At("RETURN"), method = "init")
     private void elysiumcore$customizeMenu(CallbackInfo ci) {
         if (!ElysiumCoreConfig.config.cosmetic.doCustomMainMenu)
@@ -74,10 +71,6 @@ public class CustomMainMenuMixin extends Screen {
         }
     }
 
-    // Adds the Kinetic Hosting button under Multiplayer and pushes the rows below
-    // it down.
-    // On short screens the whole block is lifted to make room, or the button is
-    // skipped.
     @Unique
     private void elysiumcore$addAffiliateRow() {
         ButtonWidget singleplayer = this.elysiumcore$find("menu.singleplayer");
@@ -103,8 +96,6 @@ public class CustomMainMenuMixin extends Screen {
             shiftUp = deficit;
         }
 
-        // Rows below the anchor move down one step, then the whole block moves up if
-        // needed.
         this.elysiumcore$shift(anchorY + 1, lastRowY, step);
         this.elysiumcore$shift(firstY, lastRowY + step, -shiftUp);
 
