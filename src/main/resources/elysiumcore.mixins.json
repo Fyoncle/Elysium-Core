@@ -11,7 +11,7 @@
     "MixinClientPackSource",
     "ResourcePackPin",
     "compatibility.ParticleInteractionsFixMixin",
-    "compatibility.InmisAddonLeatherTintMixin",
+    "compatibility.InmisAddonTrinketsTintFixMixin",
     "cosmetic.CustomIconMixin",
     "cosmetic.CustomMainMenuMixin",
     "cosmetic.CustomMainMenuLogoMixin",
