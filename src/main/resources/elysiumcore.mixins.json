@@ -5,7 +5,8 @@
   "plugin": "net.fyoncle.elysiumcore.mixin.ElysiumCoreMixinPlugin",
   "mixins": [
     "compatibility.SuperbSteedEntityAttributesMixin",
-    "compatibility.WitherSkeletonHorseModifierMixin"
+    "compatibility.WitherSkeletonHorseModifierMixin",
+    "compatibility.UndrinkableDimensionalTearsMixin"
   ],
   "client": [
     "MixinClientPackSource",

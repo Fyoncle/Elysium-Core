@@ -17,6 +17,7 @@ public final class ElysiumCoreMixinPlugin implements IMixinConfigPlugin {
             "compatibility.SuperbSteedEntityAttributesMixin", List.of("superbsteeds"),
             "compatibility.ParticleInteractionsFixMixin", List.of("eg_particle_interactions"),
             "compatibility.InmisAddonTrinketsTintFixMixin", List.of("inmis", "inmisaddon", "trinkets"),
+            "compatibility.UndrinkableDimensionalTearsMixin", List.of("dimensional_tears"),
             "cosmetic.BouncedHitboxMixin", List.of("bounced"));
 
     private String mixinPackagePrefix = "";

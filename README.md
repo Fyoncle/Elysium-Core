@@ -78,6 +78,7 @@ Most features can be toggled in the config using [Fzzy Config](https://modrinth.
 - Fixes [Snow Pig](https://modrinth.com/mod/snowpig-fabric) compatibility with [Fresh Animations: Details](https://modrinth.com/resourcepack/fresh-animations-details)
 - Fixes [Ender Dragon Revamp](https://www.curseforge.com/minecraft/texture-packs/ender-dragon-revamp)'s inconsistencies with textures
 - Fixes [Particle Interactions](https://modrinth.com/mod/particle-interactions)' Z-Fighting Fix throwing a `ConcurrentModificationException` when particles tick async
+- Fixes [Dimensional Tears](https://modrinth.com/mod/dimensional-tears) bottles still being drinkable regardless of the config value because they extend Honey Bottle
 - Fixes [InmisAddon](https://modrinth.com/mod/inmisaddon)'s issue [#20](https://github.com/Globox1997/InmisAddon/issues/20)
 - Fixes a JEM issue with the Wither Skull when both [Better Mob Models](https://modrinth.com/resourcepack/better-mob-models) and [Darkest Ages Mobs + Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/darkest-ages-mobs-fresh-animations/files/all?page=1&pageSize=20&showAlphaFiles=hide) is used
 - Rebalances [Eternal Nether](https://modrinth.com/mod/eternal-nether)'s Wither Skeleton Horses to work better with [Superb Steeds](https://modrinth.com/mod/superb-steeds)
