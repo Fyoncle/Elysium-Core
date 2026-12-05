@@ -18,6 +18,8 @@ public final class ElysiumCoreMixinPlugin implements IMixinConfigPlugin {
             "compatibility.ParticleInteractionsFixMixin", List.of("eg_particle_interactions"),
             "compatibility.InmisAddonTrinketsTintFixMixin", List.of("inmis", "inmisaddon", "trinkets"),
             "compatibility.UndrinkableDimensionalTearsMixin", List.of("dimensional_tears"),
+            "compatibility.BookshelfInspectorNoEnchantLevelsMixin", List.of("bookshelfinspector", "penchant"),
+            "compatibility.TideHookCullingFixMixin", List.of("tide"),
             "cosmetic.BouncedHitboxMixin", List.of("bounced"));
 
     private String mixinPackagePrefix = "";

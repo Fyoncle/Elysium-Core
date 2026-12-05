@@ -34,6 +34,8 @@ public class ElysiumCoreConfig extends Config {
         public boolean superbSteedsAttributesFix = true;
         public boolean witherSkeletonHorseModifier = true;
         public boolean inmisAddonTrinketsTintFix = true;
+        public boolean bookshelfInspectorHideEnchantLevels = true;
+        public boolean tideHookCullingFix = true;
     }
 
     public static class State extends ConfigSection {

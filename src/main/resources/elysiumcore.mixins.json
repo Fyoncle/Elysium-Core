@@ -13,6 +13,8 @@
     "ResourcePackPin",
     "compatibility.ParticleInteractionsFixMixin",
     "compatibility.InmisAddonTrinketsTintFixMixin",
+    "compatibility.BookshelfInspectorNoEnchantLevelsMixin",
+    "compatibility.TideHookCullingFixMixin",
     "cosmetic.CustomIconMixin",
     "cosmetic.CustomMainMenuMixin",
     "cosmetic.CustomMainMenuLogoMixin",

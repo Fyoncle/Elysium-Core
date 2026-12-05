@@ -39,6 +39,8 @@ Most features can be toggled in the config using [Fzzy Config](https://modrinth.
 - [Datapatched](https://modrinth.com/mod/datapatched)
 - [InmisAddon](https://modrinth.com/mod/inmisaddon)
 - [Bounced](https://modrinth.com/mod/bounced)
+- [Bookshelf Inspector](https://modrinth.com/mod/bookshelf-inspector)
+- [Tide 2](https://modrinth.com/mod/tide)
 
 ### Optional Resource Packs:
 - [Ender Dragon Revamp](https://www.curseforge.com/minecraft/texture-packs/ender-dragon-revamp)
@@ -72,6 +74,7 @@ Most features can be toggled in the config using [Fzzy Config](https://modrinth.
 - Adds compatibility between [Rustic Delight](https://modrinth.com/mod/rustic-delight) and [More Delight](https://modrinth.com/mod/more-delight)
 - Adds compatibility between [Sortilege](https://modrinth.com/mod/sortilege) and [You're in Grave Danger](https://modrinth.com/mod/yigd)
 - Adds 1 secret tip for the [Tips](https://modrinth.com/mod/tips) mod
+- Adds feature mentioned in [#39](https://github.com/lukasabbe/bookshelf-inspector/issues/39) to [Bookshelf Inspector](https://modrinth.com/mod/bookshelf-inspector)
 - Adds a feature where your cape gets hidden if you're wearing an [Inmis](https://modrinth.com/mod/inmis) with [Trinkets](https://modrinth.com/mod/trinkets)
 - Fixes [Superb Steeds](https://modrinth.com/mod/superb-steeds)'s issue [#9](https://github.com/MoriyaShiine/superb-steeds/issues/9)
 - Fixes [Snow! Real Magic!](https://modrinth.com/mod/snow-real-magic)'s issues with some of their block tags
@@ -80,6 +83,7 @@ Most features can be toggled in the config using [Fzzy Config](https://modrinth.
 - Fixes [Particle Interactions](https://modrinth.com/mod/particle-interactions)' Z-Fighting Fix throwing a `ConcurrentModificationException` when particles tick async
 - Fixes [Dimensional Tears](https://modrinth.com/mod/dimensional-tears) bottles still being drinkable regardless of the config value because they extend Honey Bottle
 - Fixes [InmisAddon](https://modrinth.com/mod/inmisaddon)'s issue [#20](https://github.com/Globox1997/InmisAddon/issues/20)
+- Fixes [Tide 2](https://modrinth.com/mod/tide)'s issue [#91](https://github.com/Lightning-64/Tide-2/issues/91)
 - Fixes a JEM issue with the Wither Skull when both [Better Mob Models](https://modrinth.com/resourcepack/better-mob-models) and [Darkest Ages Mobs + Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/darkest-ages-mobs-fresh-animations/files/all?page=1&pageSize=20&showAlphaFiles=hide) is used
 - Rebalances [Eternal Nether](https://modrinth.com/mod/eternal-nether)'s Wither Skeleton Horses to work better with [Superb Steeds](https://modrinth.com/mod/superb-steeds)
 
