@@ -5,9 +5,13 @@ import org.slf4j.LoggerFactory;
 
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
+import net.fabricmc.fabric.api.client.screen.v1.ScreenEvents;
+import net.fabricmc.fabric.api.event.Event;
+import net.fyoncle.elysiumcore.custommenus.MainMenuLayout;
 import net.fyoncle.elysiumcore.custommenus.RamWarningMenu;
 import net.fyoncle.elysiumcore.custommenus.WelcomeMenu;
 import net.minecraft.client.gui.screen.TitleScreen;
+import net.minecraft.util.Identifier;
 
 public class ElysiumCore implements ClientModInitializer {
 
@@ -23,6 +27,17 @@ public class ElysiumCore implements ClientModInitializer {
     public void onInitializeClient() {
         ElysiumCoreConfig.init();
         registerStartupScreens();
+        registerMainMenuLayout();
+    }
+
+    private void registerMainMenuLayout() {
+        Identifier latePhase = Identifier.of(MOD_ID, "main_menu_layout");
+        ScreenEvents.AFTER_INIT.addPhaseOrdering(Event.DEFAULT_PHASE, latePhase);
+        ScreenEvents.AFTER_INIT.register(latePhase, (client, screen, w, h) -> {
+            if (screen instanceof TitleScreen) {
+                MainMenuLayout.apply(screen);
+            }
+        });
     }
 
     private void registerStartupScreens() {
