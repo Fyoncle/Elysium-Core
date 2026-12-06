@@ -4,7 +4,7 @@
   "compatibilityLevel": "JAVA_21",
   "plugin": "net.fyoncle.elysiumcore.mixin.ElysiumCoreMixinPlugin",
   "mixins": [
-    "compatibility.SuperbSteedEntityAttributesMixin",
+    "compatibility.SuperbSteedEntityAttributesFixMixin",
     "compatibility.WitherSkeletonHorseModifierMixin",
     "compatibility.UndrinkableDimensionalTearsMixin"
   ],
@@ -16,6 +16,7 @@
     "compatibility.BookshelfInspectorNoEnchantLevelsMixin",
     "compatibility.TideHookCullingFixMixin",
     "compatibility.IceologerRendererMixin",
+    "compatibility.HeldItemInfoNoBookEnchantLevelsMixin",
     "cosmetic.CustomIconMixin",
     "cosmetic.CustomMainMenuMixin",
     "cosmetic.CustomMainMenuLogoMixin",

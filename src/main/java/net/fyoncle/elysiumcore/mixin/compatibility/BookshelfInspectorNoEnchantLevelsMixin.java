@@ -11,7 +11,7 @@ import net.minecraft.component.type.ItemEnchantmentsComponent;
 import net.minecraft.enchantment.Enchantment;
 import net.minecraft.registry.entry.RegistryEntry;
 
-// Implements https://github.com/lukasabbe/bookshelf-inspector/issues/39
+// Implementing https://github.com/lukasabbe/bookshelf-inspector/issues/39
 @Mixin(targets = "com.lukasabbe.renderer.HudRenderer", remap = false)
 public abstract class BookshelfInspectorNoEnchantLevelsMixin {
 

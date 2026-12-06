@@ -75,12 +75,13 @@ Most features can be toggled in the config using [Fzzy Config](https://modrinth.
 - Adds compatibility between [Sortilege](https://modrinth.com/mod/sortilege) and [You're in Grave Danger](https://modrinth.com/mod/yigd)
 - Adds 1 secret tip for the [Tips](https://modrinth.com/mod/tips) mod
 - Adds feature mentioned in [#39](https://github.com/lukasabbe/bookshelf-inspector/issues/39) to [Bookshelf Inspector](https://modrinth.com/mod/bookshelf-inspector)
+- Adds feature mentioned in [#54](https://github.com/A5b84/held-item-info/issues/54) to [Held Item Info](https://modrinth.com/mod/held-item-info)
 - Adds a feature where your cape gets hidden if you're wearing an [Inmis](https://modrinth.com/mod/inmis) with [Trinkets](https://modrinth.com/mod/trinkets)
 - Fixes [Superb Steeds](https://modrinth.com/mod/superb-steeds)'s issue [#9](https://github.com/MoriyaShiine/superb-steeds/issues/9)
 - Fixes [Snow! Real Magic!](https://modrinth.com/mod/snow-real-magic)'s issues with some of their block tags
 - Fixes [Snow Pig](https://modrinth.com/mod/snowpig-fabric) compatibility with [Fresh Animations: Details](https://modrinth.com/resourcepack/fresh-animations-details)
 - Fixes [Ender Dragon Revamp](https://www.curseforge.com/minecraft/texture-packs/ender-dragon-revamp)'s inconsistencies with textures
-- Fixes [Particle Interactions](https://modrinth.com/mod/particle-interactions)' Z-Fighting Fix throwing a `ConcurrentModificationException` when particles tick async
+- Fixes [Particle Interactions](https://modrinth.com/mod/particle-interactions)' issue [#72](https://github.com/Enchanted-Games/block-place-particles/issues/72)
 - Fixes [Dimensional Tears](https://modrinth.com/mod/dimensional-tears) bottles still being drinkable regardless of the config value because they extend Honey Bottle
 - Fixes [InmisAddon](https://modrinth.com/mod/inmisaddon)'s issue [#20](https://github.com/Globox1997/InmisAddon/issues/20)
 - Fixes [Tide 2](https://modrinth.com/mod/tide)'s issue [#91](https://github.com/Lightning-64/Tide-2/issues/91)

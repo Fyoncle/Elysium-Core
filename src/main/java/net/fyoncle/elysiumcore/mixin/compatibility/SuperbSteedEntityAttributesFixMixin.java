@@ -15,7 +15,7 @@ import net.minecraft.entity.passive.AbstractHorseEntity;
 
 // Fixing https://github.com/MoriyaShiine/superb-steeds/issues/9
 @Mixin(value = AbstractHorseEntity.class, priority = 1500)
-public class SuperbSteedEntityAttributesMixin {
+public class SuperbSteedEntityAttributesFixMixin {
     @TargetHandler(mixin = "moriyashiine.superbsteeds.mixin.AbstractHorseEntityMixin", name = "superbsteeds$baseStats")
     @Definition(id = "horseAttributesComponent", local = @Local(type = HorseAttributesComponent.class))
     @Expression("horseAttributesComponent != null")

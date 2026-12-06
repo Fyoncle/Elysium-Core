@@ -12,11 +12,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import net.fyoncle.elysiumcore.ElysiumCoreConfig;
 import net.minecraft.client.particle.Particle;
 
-/**
- * Thread-safe replacement for Particle Interactions' z-fighting fix (MC-91873).
- * Original used level.random, which crashes/errors when particles tick
- * off-thread
- */
+// Fixing https://github.com/Enchanted-Games/block-place-particles/issues/72
 @Mixin(Particle.class)
 public abstract class ParticleInteractionsFixMixin {
     @Shadow
@@ -25,7 +21,6 @@ public abstract class ParticleInteractionsFixMixin {
     protected boolean collidesWithWorld;
     @Shadow
     private boolean stopped;
-
     @Unique
     private boolean elysiumcore$hasLanded;
 

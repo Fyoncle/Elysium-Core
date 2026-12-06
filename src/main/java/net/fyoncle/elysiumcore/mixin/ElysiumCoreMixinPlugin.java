@@ -14,11 +14,12 @@ public final class ElysiumCoreMixinPlugin implements IMixinConfigPlugin {
 
     private static final Map<String, List<String>> REQUIRED_MODS = Map.of(
             "compatibility.WitherSkeletonHorseModifierMixin", List.of("eternalnether"),
-            "compatibility.SuperbSteedEntityAttributesMixin", List.of("superbsteeds"),
+            "compatibility.SuperbSteedEntityAttributesFixMixin", List.of("superbsteeds"),
             "compatibility.ParticleInteractionsFixMixin", List.of("eg_particle_interactions"),
             "compatibility.InmisAddonTrinketsTintFixMixin", List.of("inmis", "inmisaddon", "trinkets"),
             "compatibility.UndrinkableDimensionalTearsMixin", List.of("dimensional_tears"),
             "compatibility.BookshelfInspectorNoEnchantLevelsMixin", List.of("bookshelfinspector", "penchant"),
+            "compatibility.HeldItemInfoNoBookEnchantLevelsMixin", List.of("held-item-info", "penchant"),
             "compatibility.TideHookCullingFixMixin", List.of("tide"),
             "compatibility.IceologerRendererMixin", List.of("friendsandfoes"),
             "cosmetic.BouncedHitboxMixin", List.of("bounced"));
