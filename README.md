@@ -85,6 +85,7 @@ Most features can be toggled in the config using [Fzzy Config](https://modrinth.
 - Fixes [InmisAddon](https://modrinth.com/mod/inmisaddon)'s issue [#20](https://github.com/Globox1997/InmisAddon/issues/20)
 - Fixes [Tide 2](https://modrinth.com/mod/tide)'s issue [#91](https://github.com/Lightning-64/Tide-2/issues/91)
 - Fixes a JEM issue with the Wither Skull when both [Better Mob Models](https://modrinth.com/resourcepack/better-mob-models) and [Darkest Ages Mobs + Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/darkest-ages-mobs-fresh-animations/files/all?page=1&pageSize=20&showAlphaFiles=hide) is used
+- Fixes [Drodi's Illagers FA](https://modrinth.com/resourcepack/drodis-illagers-fresh-animation) adding a duplicate iceologer alongside [Friends & Foes](https://modrinth.com/mod/friends-and-foes)
 - Rebalances [Eternal Nether](https://modrinth.com/mod/eternal-nether)'s Wither Skeleton Horses to work better with [Superb Steeds](https://modrinth.com/mod/superb-steeds)
 
 </details>

@@ -15,6 +15,7 @@
     "compatibility.InmisAddonTrinketsTintFixMixin",
     "compatibility.BookshelfInspectorNoEnchantLevelsMixin",
     "compatibility.TideHookCullingFixMixin",
+    "compatibility.IceologerRendererMixin",
     "cosmetic.CustomIconMixin",
     "cosmetic.CustomMainMenuMixin",
     "cosmetic.CustomMainMenuLogoMixin",

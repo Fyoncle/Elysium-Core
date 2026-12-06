@@ -5,12 +5,15 @@ import org.slf4j.LoggerFactory;
 
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
+import net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry;
 import net.fabricmc.fabric.api.client.screen.v1.ScreenEvents;
 import net.fabricmc.fabric.api.event.Event;
 import net.fyoncle.elysiumcore.custommenus.MainMenuLayout;
 import net.fyoncle.elysiumcore.custommenus.RamWarningMenu;
 import net.fyoncle.elysiumcore.custommenus.WelcomeMenu;
 import net.minecraft.client.gui.screen.TitleScreen;
+import net.minecraft.client.render.entity.model.EntityModelLayer;
+import net.minecraft.client.render.entity.model.IllagerEntityModel;
 import net.minecraft.util.Identifier;
 
 public class ElysiumCore implements ClientModInitializer {
@@ -23,9 +26,14 @@ public class ElysiumCore implements ClientModInitializer {
     private boolean ramWarningHandled = false;
     private boolean welcomeHandled = false;
 
+    public static final EntityModelLayer ICEOLOGER_REDIRECT = new EntityModelLayer(
+            Identifier.of("minecraft", "evoker2"), "main");
+
     @Override
     public void onInitializeClient() {
         ElysiumCoreConfig.init();
+        EntityModelLayerRegistry.registerModelLayer(
+                ICEOLOGER_REDIRECT, IllagerEntityModel::getTexturedModelData);
         registerStartupScreens();
         registerMainMenuLayout();
     }
