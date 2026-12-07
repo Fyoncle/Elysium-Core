@@ -36,6 +36,7 @@ public class ElysiumCoreConfig extends Config {
         public boolean inmisAddonTrinketsTintFix = true;
         public boolean bookshelfInspectorHideEnchantLevels = true;
         public boolean heldItemInfoHideBookEnchantLevels = true;
+        public boolean enchantmentInsightsHideBookEnchantLevels = true;
         public boolean tideHookCullingFix = true;
         public boolean turnFriendsAndFoesIceologerToDrodisIllagers = true;
     }

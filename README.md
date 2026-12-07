@@ -76,6 +76,7 @@ Most features can be toggled in the config using [Fzzy Config](https://modrinth.
 - Adds 1 secret tip for the [Tips](https://modrinth.com/mod/tips) mod
 - Adds feature mentioned in [#39](https://github.com/lukasabbe/bookshelf-inspector/issues/39) to [Bookshelf Inspector](https://modrinth.com/mod/bookshelf-inspector)
 - Adds feature mentioned in [#54](https://github.com/A5b84/held-item-info/issues/54) to [Held Item Info](https://modrinth.com/mod/held-item-info)
+- Adds feature mentioned in [#34](https://github.com/Fuzss/enchantment-insights/issues/34) to [Enchantment Insights](https://modrinth.com/mod/enchantment-insights)
 - Adds a feature where your cape gets hidden if you're wearing an [Inmis](https://modrinth.com/mod/inmis) with [Trinkets](https://modrinth.com/mod/trinkets)
 - Fixes [Superb Steeds](https://modrinth.com/mod/superb-steeds)'s issue [#9](https://github.com/MoriyaShiine/superb-steeds/issues/9)
 - Fixes [Snow! Real Magic!](https://modrinth.com/mod/snow-real-magic)'s issues with some of their block tags

@@ -12,17 +12,21 @@ import net.fabricmc.loader.api.FabricLoader;
 
 public final class ElysiumCoreMixinPlugin implements IMixinConfigPlugin {
 
-    private static final Map<String, List<String>> REQUIRED_MODS = Map.of(
-            "compatibility.WitherSkeletonHorseModifierMixin", List.of("eternalnether"),
-            "compatibility.SuperbSteedEntityAttributesFixMixin", List.of("superbsteeds"),
-            "compatibility.ParticleInteractionsFixMixin", List.of("eg_particle_interactions"),
-            "compatibility.InmisAddonTrinketsTintFixMixin", List.of("inmis", "inmisaddon", "trinkets"),
-            "compatibility.UndrinkableDimensionalTearsMixin", List.of("dimensional_tears"),
-            "compatibility.BookshelfInspectorNoEnchantLevelsMixin", List.of("bookshelfinspector", "penchant"),
-            "compatibility.HeldItemInfoNoBookEnchantLevelsMixin", List.of("held-item-info", "penchant"),
-            "compatibility.TideHookCullingFixMixin", List.of("tide"),
-            "compatibility.IceologerRendererMixin", List.of("friendsandfoes"),
-            "cosmetic.BouncedHitboxMixin", List.of("bounced"));
+    private static final Map<String, List<String>> REQUIRED_MODS = Map.ofEntries(
+            Map.entry("compatibility.WitherSkeletonHorseModifierMixin", List.of("eternalnether")),
+            Map.entry("compatibility.SuperbSteedEntityAttributesFixMixin", List.of("superbsteeds")),
+            Map.entry("compatibility.ParticleInteractionsFixMixin", List.of("eg_particle_interactions")),
+            Map.entry("compatibility.InmisAddonTrinketsTintFixMixin", List.of("inmis", "inmisaddon", "trinkets")),
+            Map.entry("compatibility.UndrinkableDimensionalTearsMixin", List.of("dimensional_tears")),
+            Map.entry("compatibility.BookshelfInspectorNoEnchantLevelsMixin",
+                    List.of("bookshelfinspector", "penchant")),
+            Map.entry("compatibility.HeldItemInfoNoBookEnchantLevelsMixin", List.of("held-item-info", "penchant")),
+            Map.entry("compatibility.EnchantmentInsightsBookTrackerMixin", List.of("enchantmentinsights", "penchant")),
+            Map.entry("compatibility.EnchantmentInsightsNoBookEnchantLevelsMixin",
+                    List.of("enchantmentinsights", "penchant")),
+            Map.entry("compatibility.TideHookCullingFixMixin", List.of("tide")),
+            Map.entry("compatibility.IceologerRendererMixin", List.of("friendsandfoes")),
+            Map.entry("cosmetic.BouncedHitboxMixin", List.of("bounced")));
 
     private String mixinPackagePrefix = "";
 
