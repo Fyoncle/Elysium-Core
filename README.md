@@ -21,34 +21,35 @@ Most features can be toggled in the config using [Fzzy Config](https://modrinth.
 - [Fzzy Config](https://modrinth.com/mod/fzzy-config)
 
 ### Optional Dependencies:
+- [Bookshelf Inspector](https://modrinth.com/mod/bookshelf-inspector)
+- [Bounced](https://modrinth.com/mod/bounced)
+- [Datapatched](https://modrinth.com/mod/datapatched)
 - [Dimensional Tears](https://modrinth.com/mod/dimensional-tears)
 - [EMI](https://modrinth.com/mod/emi)
+- [Enchantment Insights](https://modrinth.com/mod/enchantment-insights)
 - [End Remastered](https://modrinth.com/mod/endrem)
 - [Eternal Nether](https://modrinth.com/mod/eternal-nether)
+- [Field Guide](https://modrinth.com/mod/field-guide)
 - [Grindy Elytras](https://modrinth.com/mod/grindy-elytras)
+- [Held Item Info](https://modrinth.com/mod/held-item-info)
+- [InmisAddon](https://modrinth.com/mod/inmisaddon)
 - [Modern World Creation](https://modrinth.com/mod/modern-world-creation)
 - [More Delight](https://modrinth.com/mod/more-delight) & [Rustic Delight](https://modrinth.com/mod/rustic-delight)
 - [Particle Interactions](https://modrinth.com/mod/particle-interactions)
+- [Simple Armor Hud](https://modrinth.com/mod/simple-armor-hud)
 - [Snow Pig](https://modrinth.com/mod/snowpig-fabric)
 - [Snow! Real Magic!](https://modrinth.com/mod/snow-real-magic)
 - [Sortilege](https://modrinth.com/mod/sortilege) & [You're in Grave Danger](https://modrinth.com/mod/yigd)
 - [Superb Steeds](https://modrinth.com/mod/superb-steeds)
 - [The Lost Castle](https://modrinth.com/mod/the-lost-castle)
+- [Tide 2](https://modrinth.com/mod/tide)
 - [Tips](https://modrinth.com/mod/tips)
 - [Vanilla Backport](https://modrinth.com/mod/vanillabackport)
-- [Datapatched](https://modrinth.com/mod/datapatched)
-- [InmisAddon](https://modrinth.com/mod/inmisaddon)
-- [Bounced](https://modrinth.com/mod/bounced)
-- [Bookshelf Inspector](https://modrinth.com/mod/bookshelf-inspector)
-- [Held Item Info](https://modrinth.com/mod/held-item-info)
-- [Enchantment Insights](https://modrinth.com/mod/enchantment-insights)
-- [Tide 2](https://modrinth.com/mod/tide)
-- [Field Guide](https://modrinth.com/mod/field-guide)
 
 ### Optional Resource Packs:
+- [Better Mob Models](https://modrinth.com/resourcepack/better-mob-models) & [Darkest Ages Mobs + Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/darkest-ages-mobs-fresh-animations/files/all?page=1&pageSize=20&showAlphaFiles=hide)
 - [Ender Dragon Revamp](https://www.curseforge.com/minecraft/texture-packs/ender-dragon-revamp)
 - [Fresh Animations: Details](https://modrinth.com/resourcepack/fresh-animations-details)
-- [Better Mob Models](https://modrinth.com/resourcepack/better-mob-models) & [Darkest Ages Mobs + Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/darkest-ages-mobs-fresh-animations/files/all?page=1&pageSize=20&showAlphaFiles=hide)
 
 ***
 
@@ -90,6 +91,7 @@ Most features can be toggled in the config using [Fzzy Config](https://modrinth.
 - Fixes [Dimensional Tears](https://modrinth.com/mod/dimensional-tears) bottles still being drinkable regardless of the config value because they extend Honey Bottle
 - Fixes [InmisAddon](https://modrinth.com/mod/inmisaddon)'s issue [#20](https://github.com/Globox1997/InmisAddon/issues/20)
 - Fixes [Tide 2](https://modrinth.com/mod/tide)'s issue [#91](https://github.com/Lightning-64/Tide-2/issues/91)
+- Fixes [Simple Armor Hud](https://modrinth.com/mod/simple-armor-hud)'s issue [#78](https://github.com/legoraft/simple-armor-hud/issues/78)
 - Fixes a JEM issue with the Wither Skull when both [Better Mob Models](https://modrinth.com/resourcepack/better-mob-models) and [Darkest Ages Mobs + Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/darkest-ages-mobs-fresh-animations/files/all?page=1&pageSize=20&showAlphaFiles=hide) is used
 - Fixes [Drodi's Illagers FA](https://modrinth.com/resourcepack/drodis-illagers-fresh-animation) adding a duplicate iceologer alongside [Friends & Foes](https://modrinth.com/mod/friends-and-foes)
 - Rebalances [Eternal Nether](https://modrinth.com/mod/eternal-nether)'s Wither Skeleton Horses to work better with [Superb Steeds](https://modrinth.com/mod/superb-steeds)
@@ -103,7 +105,7 @@ Most features can be toggled in the config using [Fzzy Config](https://modrinth.
 
 <img src="https://github.com/Fyoncle/Elysium-Days/blob/main/heart.png?raw=true" alt="Heart">
 
-Special thanks to [VipCoder](https://github.com/VipCoder8), [Lancet-crow](https://github.com/Lancet-crow) and [Shizotoaster](https://github.com/shizotoaster) for their contributions while making this mod, without them it wouldn't be possible.
+Special thanks to [Vipryx](https://github.com/VipCoder8), [Lancet-crow](https://github.com/Lancet-crow) and [Shizotoaster](https://github.com/shizotoaster) for their contributions while making this mod, without them it wouldn't be possible.
 
 And many thanks to [Vixel](https://modrinth.com/user/Vixel) for letting me use his pixel arts in this mod! His pixel art is used with permission and remains licensed under CC BY-NC-SA 4.0.
 

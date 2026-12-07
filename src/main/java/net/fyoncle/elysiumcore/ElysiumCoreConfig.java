@@ -34,11 +34,12 @@ public class ElysiumCoreConfig extends Config {
         public boolean superbSteedsAttributesFix = true;
         public boolean witherSkeletonHorseModifier = true;
         public boolean inmisAddonTrinketsTintFix = true;
+        public boolean simpleArmorHudHideTrinkets = true;
+        public boolean tideHookCullingFix = true;
+        public boolean turnFriendsAndFoesIceologerToDrodisIllagers = true;
         public boolean bookshelfInspectorHideEnchantLevels = true;
         public boolean heldItemInfoHideBookEnchantLevels = true;
         public boolean enchantmentInsightsHideBookEnchantLevels = true;
-        public boolean tideHookCullingFix = true;
-        public boolean turnFriendsAndFoesIceologerToDrodisIllagers = true;
     }
 
     public static class State extends ConfigSection {

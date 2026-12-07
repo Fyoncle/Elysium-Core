@@ -13,6 +13,7 @@
     "ResourcePackPin",
     "compatibility.ParticleInteractionsFixMixin",
     "compatibility.InmisAddonTrinketsTintFixMixin",
+    "compatibility.SimpleArmorHudHideTrinketsMixin",
     "compatibility.BookshelfInspectorNoEnchantLevelsMixin",
     "compatibility.HeldItemInfoNoBookEnchantLevelsMixin",
     "compatibility.EnchantmentInsightsNoBookEnchantLevelsMixin",
