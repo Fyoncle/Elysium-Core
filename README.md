@@ -40,7 +40,10 @@ Most features can be toggled in the config using [Fzzy Config](https://modrinth.
 - [InmisAddon](https://modrinth.com/mod/inmisaddon)
 - [Bounced](https://modrinth.com/mod/bounced)
 - [Bookshelf Inspector](https://modrinth.com/mod/bookshelf-inspector)
+- [Held Item Info](https://modrinth.com/mod/held-item-info)
+- [Enchantment Insights](https://modrinth.com/mod/enchantment-insights)
 - [Tide 2](https://modrinth.com/mod/tide)
+- [Field Guide](https://modrinth.com/mod/field-guide)
 
 ### Optional Resource Packs:
 - [Ender Dragon Revamp](https://www.curseforge.com/minecraft/texture-packs/ender-dragon-revamp)
@@ -66,6 +69,7 @@ Most features can be toggled in the config using [Fzzy Config](https://modrinth.
 ### Compatibility & Fixes
 
 - Adds [EMI](https://modrinth.com/mod/emi) configurations for tweaks
+- Adds [Field Guide](https://modrinth.com/mod/field-guide) configuration for tweaks
 - Adds custom Eye of Ender warning translations for [End Remastered](https://modrinth.com/mod/endrem) mod to ensure compatibility with [The Lost Castle](https://modrinth.com/mod/the-lost-castle)
 - Adds 2 Loot Tables for [End Remastered](https://modrinth.com/mod/endrem) eyes for injection with [Datapatched](https://modrinth.com/mod/datapatched)
 - Adds [Ender Dragon Revamp](https://www.curseforge.com/minecraft/texture-packs/ender-dragon-revamp) compatibility for [Grindy Elytras](https://modrinth.com/mod/grindy-elytras) fragment texture
