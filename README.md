@@ -36,6 +36,7 @@ Most features can be toggled in the config using [Fzzy Config](https://modrinth.
 - [Modern World Creation](https://modrinth.com/mod/modern-world-creation)
 - [More Delight](https://modrinth.com/mod/more-delight) & [Rustic Delight](https://modrinth.com/mod/rustic-delight)
 - [Particle Interactions](https://modrinth.com/mod/particle-interactions)
+- [Plasmo Voice](https://modrinth.com/mod/plasmo-voice)
 - [Simple Armor Hud](https://modrinth.com/mod/simple-armor-hud)
 - [Snow Pig](https://modrinth.com/mod/snowpig-fabric)
 - [Snow! Real Magic!](https://modrinth.com/mod/snow-real-magic)

@@ -39,6 +39,8 @@ public class ElysiumCoreConfig extends Config {
         public boolean turnFriendsAndFoesIceologerToDrodisIllagers = true;
         public boolean bookshelfInspectorHideEnchantLevels = true;
         public boolean heldItemInfoHideBookEnchantLevels = true;
+        public int heldItemInfoMountedVerticalOffset = 20;
+        public int plasmoVoiceCreativeIconOffset = 0;
         public boolean enchantmentInsightsHideBookEnchantLevels = true;
     }
 

@@ -16,6 +16,8 @@
     "compatibility.SimpleArmorHudHideTrinketsMixin",
     "compatibility.BookshelfInspectorNoEnchantLevelsMixin",
     "compatibility.HeldItemInfoNoBookEnchantLevelsMixin",
+    "compatibility.HeldItemInfoMountedOffsetMixin",
+    "compatibility.PlasmoVoiceCreativeIconOffsetMixin",
     "compatibility.EnchantmentInsightsNoBookEnchantLevelsMixin",
     "compatibility.EnchantmentInsightsBookTrackerMixin",
     "compatibility.EnchantmentInsightsNoBookEnchantLevelsMixin",

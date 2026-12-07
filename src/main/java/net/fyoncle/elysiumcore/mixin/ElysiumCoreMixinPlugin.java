@@ -24,6 +24,8 @@ public final class ElysiumCoreMixinPlugin implements IMixinConfigPlugin {
             Map.entry("compatibility.BookshelfInspectorNoEnchantLevelsMixin",
                     List.of("bookshelfinspector", "penchant")),
             Map.entry("compatibility.HeldItemInfoNoBookEnchantLevelsMixin", List.of("held-item-info", "penchant")),
+            Map.entry("compatibility.HeldItemInfoMountedOffsetMixin", List.of("held-item-info")),
+            Map.entry("compatibility.PlasmoVoiceCreativeIconOffsetMixin", List.of("plasmovoice")),
             Map.entry("compatibility.EnchantmentInsightsBookTrackerMixin", List.of("enchantmentinsights", "penchant")),
             Map.entry("compatibility.EnchantmentInsightsNoBookEnchantLevelsMixin",
                     List.of("enchantmentinsights", "penchant")),
