@@ -2,11 +2,11 @@
     "replace": false,
 	"values": [
 		{
-			"id": "#vertigo:vertical_slabs",
+			"id": "#shapegen:panels",
 			"required": false
 		},
 		{
-			"id": "#vertigo:steps",
+			"id": "#shapegen:steps",
 			"required": false
 		}
 	]
