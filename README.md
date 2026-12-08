@@ -66,6 +66,7 @@ Most features can be toggled in the config using [Fzzy Config](https://modrinth.
 - Adds a New Panorama
 - Adds Kinetic Hosting Button
 - Adds prettier banners for [Modern World Creation](https://modrinth.com/mod/modern-world-creation)
+- Adds the ability to configure the place of the recipe book
 - Centers the Main Menu
 
 ### Compatibility & Fixes

@@ -17,16 +17,16 @@
     "compatibility.BookshelfInspectorNoEnchantLevelsMixin",
     "compatibility.HeldItemInfoNoBookEnchantLevelsMixin",
     "compatibility.HeldItemInfoMountedOffsetMixin",
-    "compatibility.PlasmoVoiceCreativeIconOffsetMixin",
     "compatibility.EnchantmentInsightsNoBookEnchantLevelsMixin",
     "compatibility.EnchantmentInsightsBookTrackerMixin",
-    "compatibility.EnchantmentInsightsNoBookEnchantLevelsMixin",
     "compatibility.TideHookCullingFixMixin",
     "compatibility.IceologerRendererMixin",
+    "compatibility.PlasmoVoiceCreativeIconOffsetMixin",
     "cosmetic.CustomIconMixin",
     "cosmetic.CustomMainMenuMixin",
     "cosmetic.CustomMainMenuLogoMixin",
     "cosmetic.CustomWindowTitleMixin",
+    "cosmetic.RecipeBookPositionMixin",
     "cosmetic.BouncedHitboxMixin"
   ],
   "injectors": {

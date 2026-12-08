@@ -27,6 +27,8 @@ public class ElysiumCoreConfig extends Config {
         public boolean doCustomMainMenuButtons = true;
         public boolean doCustomWindowTitle = true;
         public boolean doAffiliateButton = true;
+        public int recipeButtonX = 0;
+        public int recipeButtonY = 0;
     }
 
     public static class Compatibility extends ConfigSection {
