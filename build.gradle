@@ -13,12 +13,17 @@ base {
 repositories {
     // Modrinth Maven
     maven { url = "https://api.modrinth.com/maven" }
-    // MixinSquared
-    maven { url = "https://maven.bawnorton.com/releases" }
+    maven {
+        url = "https://maven.bawnorton.com/releases"
+        content { includeGroup "com.github.bawnorton.mixinsquared" }
+    }
     // Sponge / Mixin
     maven { url = "https://repo.spongepowered.org/repository/maven-public/" }
     // Fzzy Maven
-    maven { url = "https://maven.fzzyhmstrs.me/" }
+    maven {
+        url = "https://maven.fzzyhmstrs.me/"
+        content { includeGroup "me.fzzyhmstrs" }
+    }
 }
 
 dependencies {
