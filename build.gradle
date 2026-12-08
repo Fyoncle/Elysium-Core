@@ -45,6 +45,9 @@ dependencies {
     // Inmis
     modCompileOnly "maven.modrinth:I0UYcPa0:${project.inmisVersion}"
 
+    // EMI
+    modCompileOnly "maven.modrinth:emi:${project.emiVersion}"
+
     // Mixin Squared (library)
     include(implementation(annotationProcessor("com.github.bawnorton.mixinsquared:mixinsquared-fabric:0.3.7-beta.1")))
 

@@ -27,6 +27,9 @@
     ],
     "client": [
       "net.fyoncle.elysiumcore.ElysiumCore"
+    ],
+    "emi": [
+      "net.fyoncle.elysiumcore.compatibility.ElysiumEmiPlugin"
     ]
   },
   "mixins": [
