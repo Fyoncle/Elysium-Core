@@ -1,0 +1,9 @@
+{
+  "moredelight.advancement.diced_potatoes_with.desc": "Combine potato slices with chicken, beef, or porkchop to create a delicious dish of cooked potato slices",
+
+  "moredelight.advancement.mashed_potatoes.desc": "Transform potato slices into creamy mashed potatoes with milk",
+
+  "item.moredelight.diced_potatoes_with_chicken_cuts": "Potato Slices with Chicken Cuts",
+  "item.moredelight.diced_potatoes_with_beef": "Potato Slices with Beef",
+  "item.moredelight.diced_potatoes_with_porkchop": "Potato Slices with Porkchop"
+}

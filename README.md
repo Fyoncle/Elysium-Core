@@ -77,6 +77,7 @@ Most features can be toggled in the config using [Fzzy Config](https://modrinth.
 - Adds 2 Loot Tables for [End Remastered](https://modrinth.com/mod/endrem) eyes for injection with [Datapatched](https://modrinth.com/mod/datapatched)
 - Adds [Ender Dragon Revamp](https://www.curseforge.com/minecraft/texture-packs/ender-dragon-revamp) compatibility for [Grindy Elytras](https://modrinth.com/mod/grindy-elytras) fragment texture
 - Adds a warning message for [Dimensional Tears](https://modrinth.com/mod/dimensional-tears)
+- Adds compatibility between [Rustic Delight](https://modrinth.com/mod/rustic-delight) and [More Delight](https://modrinth.com/mod/more-delight)
 - Adds compatibility for [Vanilla Backport](https://modrinth.com/mod/vanillabackport)'s swimming horses feature with Skeleton Horses and [Eternal Nether](https://modrinth.com/mod/eternal-nether)
 - Adds compatibility between [Sortilege](https://modrinth.com/mod/sortilege) and [You're in Grave Danger](https://modrinth.com/mod/yigd)
 - Adds 1 secret tip for the [Tips](https://modrinth.com/mod/tips) mod
