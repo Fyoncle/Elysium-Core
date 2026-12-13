@@ -10,7 +10,6 @@
   ],
   "client": [
     "MixinClientPackSource",
-    "ResourcePackPin",
     "compatibility.ParticleInteractionsFixMixin",
     "compatibility.InmisAddonTrinketsTintFixMixin",
     "compatibility.SimpleArmorHudHideTrinketsMixin",
