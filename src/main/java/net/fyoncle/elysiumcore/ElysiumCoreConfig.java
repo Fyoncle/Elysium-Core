@@ -27,6 +27,7 @@ public class ElysiumCoreConfig extends Config {
         public boolean doCustomMainMenuLogo = true;
         public boolean doCustomMainMenuButtons = true;
         public boolean doCustomWindowTitle = true;
+        public boolean doCustomCreateWorldLayout = true;
         public boolean doAffiliateButton = true;
         public int recipeButtonX = 0;
         public int recipeButtonY = 0;

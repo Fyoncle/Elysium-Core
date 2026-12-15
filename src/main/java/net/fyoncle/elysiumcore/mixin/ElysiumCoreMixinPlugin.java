@@ -29,6 +29,7 @@ public final class ElysiumCoreMixinPlugin implements IMixinConfigPlugin {
             Map.entry("compatibility.EnchantmentInsightsBookTrackerMixin", List.of("enchantmentinsights", "penchant")),
             Map.entry("compatibility.EnchantmentInsightsNoBookEnchantLevelsMixin",
                     List.of("enchantmentinsights", "penchant")),
+            Map.entry("cosmetic.CreateWorldLayoutMixin", List.of("modernworldcreation")),
             Map.entry("cosmetic.BouncedHitboxMixin", List.of("bounced")));
 
     private String mixinPackagePrefix = "";

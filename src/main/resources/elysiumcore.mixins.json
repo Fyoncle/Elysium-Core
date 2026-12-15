@@ -26,6 +26,7 @@
     "cosmetic.CustomMainMenuLogoMixin",
     "cosmetic.CustomWindowTitleMixin",
     "cosmetic.RecipeBookPositionMixin",
+    "cosmetic.CreateWorldLayoutMixin",
     "cosmetic.BouncedHitboxMixin"
   ],
   "injectors": {
