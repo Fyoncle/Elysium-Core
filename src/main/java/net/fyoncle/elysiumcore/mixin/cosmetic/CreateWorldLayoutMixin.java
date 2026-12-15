@@ -24,6 +24,7 @@ import net.minecraft.client.gui.tab.TabManager;
 import net.minecraft.client.gui.widget.ClickableWidget;
 import net.minecraft.client.gui.widget.CyclingButtonWidget;
 import net.minecraft.client.gui.widget.TabNavigationWidget;
+import net.minecraft.client.gui.widget.ThreePartsLayoutWidget;
 import net.minecraft.text.Text;
 import net.minecraft.text.TranslatableTextContent;
 
@@ -31,18 +32,27 @@ import net.minecraft.text.TranslatableTextContent;
 public abstract class CreateWorldLayoutMixin extends Screen {
 
     @Unique
-    private static final int ELYSIUMCORE$BUTTON_WIDTH = 150;
-    @Unique
     private static final int ELYSIUMCORE$GAP = 8;
+    @Unique
+    private static final int ELYSIUMCORE$MARGIN = 4;
+    @Unique
+    private static final int ELYSIUMCORE$LIFT = 12;
 
     @Shadow
     @Final
     private TabManager tabManager;
+    @Shadow
+    @Final
+    private ThreePartsLayoutWidget layout;
 
     @Unique
     private ClickableWidget elysiumcore$gameRules;
     @Unique
     private ClickableWidget elysiumcore$dataPacks;
+    @Unique
+    private Tab elysiumcore$lastTab;
+    @Unique
+    private int elysiumcore$lastAnchorY = Integer.MIN_VALUE;
 
     protected CreateWorldLayoutMixin(Text title) {
         super(title);
@@ -72,38 +82,93 @@ public abstract class CreateWorldLayoutMixin extends Screen {
 
         this.elysiumcore$gameRules = buttons.getFirst();
         this.elysiumcore$dataPacks = buttons.getLast();
-        for (ClickableWidget button : List.of(this.elysiumcore$gameRules, this.elysiumcore$dataPacks)) {
-            button.setWidth(ELYSIUMCORE$BUTTON_WIDTH);
-            this.addDrawableChild(button);
-        }
+        this.elysiumcore$lastAnchorY = Integer.MIN_VALUE;
+        this.addDrawableChild(this.elysiumcore$gameRules);
+        this.addDrawableChild(this.elysiumcore$dataPacks);
         return true;
     }
 
     @Inject(method = "render", at = @At("HEAD"))
-    private void elysiumcore$placeButtons(DrawContext context, int mouseX, int mouseY, float delta,
-            CallbackInfo ci) {
-        if (this.elysiumcore$gameRules == null || this.elysiumcore$dataPacks == null)
+    private void elysiumcore$layout(DrawContext context, int mouseX, int mouseY, float delta, CallbackInfo ci) {
+        if (!ElysiumCoreConfig.config.cosmetic.doCustomCreateWorldLayout)
             return;
 
         Tab current = this.tabManager.getCurrentTab();
-        int bottom = -1;
-        if (current != null && this.elysiumcore$isTab(current, "createWorld.tab.game.title")) {
-            for (Element child : this.children()) {
-                if (child instanceof CyclingButtonWidget<?> button && button.visible)
-                    bottom = Math.max(bottom, button.getY() + button.getHeight());
+        if (current != this.elysiumcore$lastTab) {
+            this.elysiumcore$lastTab = current;
+            this.elysiumcore$lastAnchorY = Integer.MIN_VALUE;
+        }
+
+        int headerBottom = this.layout.getHeaderHeight();
+        int footerTop = this.height - this.layout.getFooterHeight();
+        boolean gameTab = current != null && this.elysiumcore$isTab(current, "createWorld.tab.game.title");
+        boolean haveButtons = this.elysiumcore$gameRules != null && this.elysiumcore$dataPacks != null;
+
+        List<ClickableWidget> content = new ArrayList<>();
+        ClickableWidget left = null;
+        ClickableWidget right = null;
+        int rowY = Integer.MIN_VALUE;
+        for (Element child : this.children()) {
+            if (!(child instanceof ClickableWidget widget) || !widget.visible)
+                continue;
+            if (widget == this.elysiumcore$gameRules || widget == this.elysiumcore$dataPacks)
+                continue;
+            if (widget.getY() < headerBottom || widget.getY() >= footerTop)
+                continue;
+            content.add(widget);
+
+            if (gameTab && widget instanceof CyclingButtonWidget<?>) {
+                if (widget.getY() > rowY) {
+                    rowY = widget.getY();
+                    left = widget;
+                    right = widget;
+                } else if (widget.getY() == rowY) {
+                    if (widget.getX() < left.getX())
+                        left = widget;
+                    if (widget.getX() > right.getX())
+                        right = widget;
+                }
             }
         }
 
-        boolean show = bottom >= 0;
-        this.elysiumcore$gameRules.visible = show;
-        this.elysiumcore$dataPacks.visible = show;
-        if (!show)
+        if (haveButtons) {
+            boolean show = gameTab && left != null && left != right;
+            this.elysiumcore$gameRules.visible = show;
+            this.elysiumcore$dataPacks.visible = show;
+            if (show) {
+                int y = left.getY() + left.getHeight() + ELYSIUMCORE$GAP;
+                this.elysiumcore$gameRules.setWidth(left.getWidth());
+                this.elysiumcore$gameRules.setPosition(left.getX(), y);
+                this.elysiumcore$dataPacks.setWidth(right.getWidth());
+                this.elysiumcore$dataPacks.setPosition(right.getX(), y);
+                content.add(this.elysiumcore$gameRules);
+                content.add(this.elysiumcore$dataPacks);
+            }
+        }
+
+        if (content.isEmpty())
             return;
 
-        int x = this.width / 2 - ELYSIUMCORE$BUTTON_WIDTH / 2;
-        int y = bottom + ELYSIUMCORE$GAP;
-        this.elysiumcore$gameRules.setPosition(x, y);
-        this.elysiumcore$dataPacks.setPosition(x, y + this.elysiumcore$gameRules.getHeight() + ELYSIUMCORE$GAP);
+        int top = Integer.MAX_VALUE;
+        int bottom = Integer.MIN_VALUE;
+        for (ClickableWidget widget : content) {
+            top = Math.min(top, widget.getY());
+            bottom = Math.max(bottom, widget.getY() + widget.getHeight());
+        }
+        if (top == this.elysiumcore$lastAnchorY)
+            return;
+
+        int free = footerTop - headerBottom;
+        int blockHeight = bottom - top;
+        int target = blockHeight + 2 * ELYSIUMCORE$MARGIN >= free
+                ? headerBottom + ELYSIUMCORE$MARGIN
+                : headerBottom + (free - blockHeight) / 2 - ELYSIUMCORE$LIFT;
+        int dy = target - top;
+        if (dy != 0) {
+            for (ClickableWidget widget : content)
+                widget.setY(widget.getY() + dy);
+        }
+        this.elysiumcore$lastAnchorY = top + dy;
     }
 
     @Unique
