@@ -1,7 +1,7 @@
 package net.fyoncle.elysiumcore.resource;
 
 import static java.util.Objects.requireNonNull;
-import static net.fyoncle.elysiumcore.ElysiumCore.MOD_ID;
+import static net.fyoncle.elysiumcore.ElysiumCoreClient.MOD_ID;
 
 import java.nio.file.Path;
 import java.util.List;
@@ -25,21 +25,21 @@ import net.minecraft.resource.ResourceType;
 import net.minecraft.text.Text;
 import net.minecraft.util.Identifier;
 
-public final class ElysiumCorePackProvider implements ResourcePackProvider {
-    public static final String PACK_ID = "elysiumcore:elysiumcore";
-    private static final Logger LOGGER = LoggerFactory.getLogger(ElysiumCorePackProvider.class);
+public final class ElysiumCoreResourcePackProvider implements ResourcePackProvider {
+    public static final String PACK_ID = "elysiumcore:elysiumcore_resourcepack";
+    private static final Logger LOGGER = LoggerFactory.getLogger(ElysiumCoreResourcePackProvider.class);
 
-    public ElysiumCorePackProvider() {
+    public ElysiumCoreResourcePackProvider() {
     }
 
     @Override
     public void register(Consumer<ResourcePackProfile> profileAdder) {
-        if (!ElysiumCoreConfig.config.registerElysiumCorePack)
+        if (!ElysiumCoreConfig.config.registerElysiumCoreResourcePack)
             return;
         requireNonNull(profileAdder, "Pack consumer cannot be null");
 
         FabricLoader.getInstance().getModContainer(MOD_ID).ifPresent(modContainer -> {
-            Identifier id = Identifier.of(MOD_ID, MOD_ID);
+            Identifier id = Identifier.of(PACK_ID);
             String subPath = "resourcepacks/" + id.getPath();
             List<Path> paths = modContainer.getRootPaths();
             String separator = paths.get(0).getFileSystem().getSeparator();

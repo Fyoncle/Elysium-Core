@@ -16,7 +16,7 @@ import net.minecraft.client.render.entity.model.EntityModelLayer;
 import net.minecraft.client.render.entity.model.IllagerEntityModel;
 import net.minecraft.util.Identifier;
 
-public class ElysiumCore implements ClientModInitializer {
+public class ElysiumCoreClient implements ClientModInitializer {
 
     public static final String MOD_ID = "elysiumcore";
     public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);

@@ -8,7 +8,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-import net.fyoncle.elysiumcore.resource.ElysiumCorePackProvider;
+import net.fyoncle.elysiumcore.resource.ElysiumCoreResourcePackProvider;
 import net.minecraft.client.resource.DefaultClientResourcePackProvider;
 import net.minecraft.resource.ResourcePackProfile;
 import net.minecraft.resource.VanillaResourcePackProvider;
@@ -16,7 +16,7 @@ import net.minecraft.resource.VanillaResourcePackProvider;
 @Mixin(value = VanillaResourcePackProvider.class, priority = 1100)
 public class MixinClientPackSource {
     @Unique
-    private ElysiumCorePackProvider elysiumCorePackProvider;
+    private ElysiumCoreResourcePackProvider elysiumCorePackProvider;
 
     public MixinClientPackSource() {
         super();
@@ -26,7 +26,7 @@ public class MixinClientPackSource {
     private void paxi_loadPaxiPacksClientFabric(Consumer<ResourcePackProfile> consumer, CallbackInfo callback) {
         if (this.thisIsClientPackProvider(this)) {
             if (this.elysiumCorePackProvider == null) {
-                this.elysiumCorePackProvider = new ElysiumCorePackProvider();
+                this.elysiumCorePackProvider = new ElysiumCoreResourcePackProvider();
             }
 
             this.elysiumCorePackProvider.register(consumer);

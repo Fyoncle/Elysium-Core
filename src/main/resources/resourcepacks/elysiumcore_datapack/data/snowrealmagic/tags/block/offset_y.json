@@ -2,7 +2,10 @@
     "replace": false,
 	"values": [
 		"minecraft:pink_petals",
-        "minecraft:wildflowers",
+		{
+			"id": "minecraft:wildflowers",
+			"required": false
+		},
 		{
 			"id": "bountifulfares:chamomile_flowers",
 			"required": false

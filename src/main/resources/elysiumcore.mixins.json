@@ -21,7 +21,6 @@
     "compatibility.EnchantmentInsightsBookTrackerMixin",
     "compatibility.TideHookCullingFixMixin",
     "compatibility.IceologerRendererMixin",
-    "compatibility.PlasmoVoiceCreativeIconOffsetMixin",
     "cosmetic.CustomIconMixin",
     "cosmetic.CustomMainMenuMixin",
     "cosmetic.CustomMainMenuLogoMixin",

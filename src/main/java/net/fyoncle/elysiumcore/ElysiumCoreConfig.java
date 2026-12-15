@@ -15,10 +15,11 @@ public class ElysiumCoreConfig extends Config {
     public State state = new State();
 
     public ElysiumCoreConfig() {
-        super(Identifier.of(ElysiumCore.MOD_ID, "config"));
+        super(Identifier.of(ElysiumCoreClient.MOD_ID, "config"));
     }
 
-    public boolean registerElysiumCorePack = true;
+    public boolean registerElysiumCoreResourcePack = true;
+    public boolean registerElysiumCoreDataPack = true;
 
     public static class Cosmetic extends ConfigSection {
         public boolean doCustomTaskbarIcon = true;
@@ -42,7 +43,6 @@ public class ElysiumCoreConfig extends Config {
         public boolean bookshelfInspectorHideEnchantLevels = true;
         public boolean heldItemInfoHideBookEnchantLevels = true;
         public int heldItemInfoMountedVerticalOffset = 20;
-        public int plasmoVoiceCreativeIconOffset = 0;
         public boolean enchantmentInsightsHideBookEnchantLevels = true;
     }
 

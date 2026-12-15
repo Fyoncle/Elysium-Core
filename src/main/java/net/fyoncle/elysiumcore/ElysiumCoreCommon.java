@@ -3,14 +3,20 @@ package net.fyoncle.elysiumcore;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.event.player.UseBlockCallback;
 import net.fabricmc.loader.api.FabricLoader;
+import net.fyoncle.elysiumcore.resource.ElysiumCoreDataPackProvider;
 import net.minecraft.block.Blocks;
 import net.minecraft.item.Items;
 import net.minecraft.text.Text;
 import net.minecraft.util.ActionResult;
 
-public class PortalWarn implements ModInitializer {
+public class ElysiumCoreCommon implements ModInitializer {
     @Override
     public void onInitialize() {
+        ElysiumCoreDataPackProvider.register();
+        registerPortalWarn();
+    }
+
+    private void registerPortalWarn() {
         if (!FabricLoader.getInstance().isModLoaded("dimensional_tears"))
             return;
         UseBlockCallback.EVENT.register((player, world, hand, hitResult) -> {

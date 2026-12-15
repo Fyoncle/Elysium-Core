@@ -5,7 +5,7 @@ import org.spongepowered.asm.mixin.Pseudo;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Redirect;
 
-import net.fyoncle.elysiumcore.ElysiumCore;
+import net.fyoncle.elysiumcore.ElysiumCoreClient;
 import net.fyoncle.elysiumcore.ElysiumCoreConfig;
 import net.minecraft.client.model.ModelPart;
 import net.minecraft.client.render.entity.EntityRendererFactory;
@@ -19,7 +19,7 @@ public class IceologerRendererMixin {
         if (!ElysiumCoreConfig.config.compatibility.turnFriendsAndFoesIceologerToDrodisIllagers) {
             return ctx.getPart(original);
         }
-        ModelPart root = ctx.getPart(ElysiumCore.ICEOLOGER_REDIRECT);
+        ModelPart root = ctx.getPart(ElysiumCoreClient.ICEOLOGER_REDIRECT);
         if (root.hasChild("arms") && root.getChild("arms").hasChild("left_shoulder")) {
             root.getChild("arms").getChild("left_shoulder").visible = false;
         }

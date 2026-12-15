@@ -11,7 +11,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
-import net.fyoncle.elysiumcore.ElysiumCore;
+import net.fyoncle.elysiumcore.ElysiumCoreClient;
 import net.fyoncle.elysiumcore.ElysiumCoreConfig;
 import net.fyoncle.elysiumcore.utility.constants.Textures;
 import net.minecraft.client.util.Icons;
@@ -25,14 +25,15 @@ public class CustomIconMixin {
     private static InputSupplier<InputStream> loadIcon(String path) {
         try (InputStream stream = CustomIconMixin.class.getClassLoader().getResourceAsStream(path)) {
             if (stream == null) {
-                ElysiumCore.LOGGER.warn("Custom icon '{}' not found in the mod jar, using the default icon", path);
+                ElysiumCoreClient.LOGGER.warn("Custom icon '{}' not found in the mod jar, using the default icon",
+                        path);
                 return null;
             }
 
             byte[] data = stream.readAllBytes();
             return () -> new ByteArrayInputStream(data);
         } catch (IOException e) {
-            ElysiumCore.LOGGER.warn("Failed to read custom icon '{}', using the default icon", path, e);
+            ElysiumCoreClient.LOGGER.warn("Failed to read custom icon '{}', using the default icon", path, e);
             return null;
         }
     }

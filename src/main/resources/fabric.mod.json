@@ -23,10 +23,10 @@
   "environment": "*",
   "entrypoints": {
     "main": [
-      "net.fyoncle.elysiumcore.PortalWarn"
+      "net.fyoncle.elysiumcore.ElysiumCoreCommon"
     ],
     "client": [
-      "net.fyoncle.elysiumcore.ElysiumCore"
+      "net.fyoncle.elysiumcore.ElysiumCoreClient"
     ],
     "emi": [
       "net.fyoncle.elysiumcore.compatibility.ElysiumEmiPlugin"

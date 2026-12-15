@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:skeleton_horse",
+    {
+      "id": "eternalnether:wither_skeleton_horse",
+      "required": false
+    }
+  ]
+}

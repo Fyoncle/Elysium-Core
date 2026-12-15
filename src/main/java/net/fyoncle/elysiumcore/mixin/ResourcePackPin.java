@@ -13,7 +13,7 @@ import net.minecraft.resource.ResourcePackProfile;
 public abstract class ResourcePackPin {
     @Unique
     private final String[] PINNED_RPS = {
-            "elysiumcore:elysiumcore"
+            "elysiumcore:elysiumcore_resourcepack"
     };
 
     @Shadow

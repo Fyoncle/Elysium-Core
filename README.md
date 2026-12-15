@@ -36,7 +36,6 @@ Most features can be toggled in the config using [Fzzy Config](https://modrinth.
 - [Modern World Creation](https://modrinth.com/mod/modern-world-creation)
 - [More Delight](https://modrinth.com/mod/more-delight) & [Rustic Delight](https://modrinth.com/mod/rustic-delight)
 - [Particle Interactions](https://modrinth.com/mod/particle-interactions)
-- [Plasmo Voice](https://modrinth.com/mod/plasmo-voice)
 - [Simple Armor Hud](https://modrinth.com/mod/simple-armor-hud)
 - [Snow Pig](https://modrinth.com/mod/snowpig-fabric)
 - [Snow! Real Magic!](https://modrinth.com/mod/snow-real-magic)
@@ -46,6 +45,9 @@ Most features can be toggled in the config using [Fzzy Config](https://modrinth.
 - [Tide 2](https://modrinth.com/mod/tide)
 - [Tips](https://modrinth.com/mod/tips)
 - [Vanilla Backport](https://modrinth.com/mod/vanillabackport)
+- [Shield Expansion](https://modrinth.com/mod/shield-expansion)
+- [Guarding](https://modrinth.com/mod/guarding)
+- [ReArm](https://modrinth.com/mod/rearm)
 
 ### Optional Resource Packs:
 - [Better Mob Models](https://modrinth.com/resourcepack/better-mob-models) & [Darkest Ages Mobs + Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/darkest-ages-mobs-fresh-animations/files/all?page=1&pageSize=20&showAlphaFiles=hide)
@@ -95,6 +97,7 @@ Most features can be toggled in the config using [Fzzy Config](https://modrinth.
 - Fixes [Tide 2](https://modrinth.com/mod/tide)'s issue [#91](https://github.com/Lightning-64/Tide-2/issues/91)
 - Fixes [Simple Armor Hud](https://modrinth.com/mod/simple-armor-hud)'s issue [#78](https://github.com/legoraft/simple-armor-hud/issues/78)
 - Fixes a JEM issue with the Wither Skull when both [Better Mob Models](https://modrinth.com/resourcepack/better-mob-models) and [Darkest Ages Mobs + Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/darkest-ages-mobs-fresh-animations/files/all?page=1&pageSize=20&showAlphaFiles=hide) is used
+- Fixes [Shield Expansion](https://modrinth.com/mod/shield-expansion)'s shields not being compatible with the enchantments of [Guarding](https://modrinth.com/mod/guarding) and [ReArm](https://modrinth.com/mod/rearm)
 - Fixes [Drodi's Illagers FA](https://modrinth.com/resourcepack/drodis-illagers-fresh-animation) adding a duplicate iceologer alongside [Friends & Foes](https://modrinth.com/mod/friends-and-foes)
 - Rebalances [Eternal Nether](https://modrinth.com/mod/eternal-nether)'s Wither Skeleton Horses to work better with [Superb Steeds](https://modrinth.com/mod/superb-steeds)
 
