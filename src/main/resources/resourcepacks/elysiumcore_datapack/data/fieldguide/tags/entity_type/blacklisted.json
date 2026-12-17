@@ -28,6 +28,10 @@
     {
       "id": "crittersandcompanions:snail",
       "required": false
+    },
+    {
+      "id": "variantsandventures:gelid",
+      "required": false
     }
   ]
 }
