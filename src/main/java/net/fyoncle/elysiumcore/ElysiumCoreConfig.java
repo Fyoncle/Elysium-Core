@@ -30,6 +30,8 @@ public class ElysiumCoreConfig extends Config {
         public boolean doCustomCreateWorldLayout = true;
         public boolean doAffiliateButton = true;
         public boolean doCenteredScreens = true;
+        public boolean doEntityOutlines = true;
+        public boolean doGlowingFlowers = true;
         public int recipeButtonX = 0;
         public int recipeButtonY = 0;
     }

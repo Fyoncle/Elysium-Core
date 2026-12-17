@@ -34,6 +34,7 @@ public class ElysiumCoreClient implements ClientModInitializer {
         ElysiumCoreConfig.init();
         EntityModelLayerRegistry.registerModelLayer(
                 ICEOLOGER_REDIRECT, IllagerEntityModel::getTexturedModelData);
+        GlowingFlowers.apply();
         registerStartupScreens();
         registerMainMenuLayout();
     }

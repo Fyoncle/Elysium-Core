@@ -10,6 +10,7 @@
   ],
   "client": [
     "accessor.EntryListWidgetAccessor",
+    "accessor.AbstractBlockStateAccessor",
     "MixinClientPackSource",
     "ResourcePackPin",
     "compatibility.ParticleInteractionsFixMixin",
@@ -31,7 +32,8 @@
     "cosmetic.OptionsLayoutMixin",
     "cosmetic.CreditsLayoutMixin",
     "cosmetic.OptionListLayoutMixin",
-    "cosmetic.BouncedHitboxMixin"
+    "cosmetic.BouncedHitboxMixin",
+    "cosmetic.EntityOutlineMixin"
   ],
   "injectors": {
     "defaultRequire": 1

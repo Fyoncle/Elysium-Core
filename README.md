@@ -5,8 +5,6 @@
 ***
 This mod is the core mod of [Elysium Days](https://modrinth.com/modpack/elysium-days) modpack for fixing issues with mods, adding compatibility, and more.
 
-Support requests outside the Elysium Days modpack will not be considered.
-
 Most features can be toggled in the config using [Fzzy Config](https://modrinth.com/mod/fzzy-config).
 
 <a href="https://discord.gg/WFpDr7zY8Z" rel="noopener nofollow ugc">
@@ -50,6 +48,7 @@ Most features can be toggled in the config using [Fzzy Config](https://modrinth.
 - [ReArm](https://modrinth.com/mod/rearm)
 
 ### Optional Resource Packs:
+- [GUI Revision](https://modrinth.com/resourcepack/gui-revision)
 - [Better Mob Models](https://modrinth.com/resourcepack/better-mob-models) & [Darkest Ages Mobs + Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/darkest-ages-mobs-fresh-animations/files/all?page=1&pageSize=20&showAlphaFiles=hide)
 - [Ender Dragon Revamp](https://www.curseforge.com/minecraft/texture-packs/ender-dragon-revamp)
 - [Fresh Animations: Details](https://modrinth.com/resourcepack/fresh-animations-details)
@@ -61,46 +60,46 @@ Most features can be toggled in the config using [Fzzy Config](https://modrinth.
 
 ### Features & Aesthetics
 
-- Adds the Elysium Days Logo on the Main Menu and the Taskbar Icon
-- Adds a Wiki and Discord Button on the main menu
-- Adds a RAM Warning Screen
-- Adds a Welcome Screen
-- Adds a New Panorama
-- Adds Kinetic Hosting Button
-- Adds prettier banners for [Modern World Creation](https://modrinth.com/mod/modern-world-creation)
-- Adds the ability to configure the place of the recipe book
-- Rearranges the Create New World Screen
-- Centers most GUIs in the game with GUI Scale 2 and 3
+| Area | What it adds |
+|---|---|
+| Main Menu | Elysium Days logo, Wiki and Discord buttons, Kinetic Hosting button, and a new panorama. |
+| Taskbar / Window | Elysium Days icon on the taskbar. |
+| Startup Screens | A RAM warning screen and a welcome screen. |
+| Create New World Screen | A rearranged layout, plus prettier banners for [Modern World Creation](https://modrinth.com/mod/modern-world-creation). |
+| Inventory | A configurable position for the recipe book. |
+| GUI Layout | Centers most GUIs at GUI Scale 2 and 3. |
+| Targeting | A selection outline when looking at entities (armor stands, item frames, paintings, end crystals and more). |
+| Flowers | Torchflowers and Eye Blossoms now actually cast light. |
 
 ### Compatibility & Fixes
 
-- Adds [EMI](https://modrinth.com/mod/emi) configurations for tweaks
-- Adds [Field Guide](https://modrinth.com/mod/field-guide) configuration for tweaks
-- Adds custom Eye of Ender warning translations for [End Remastered](https://modrinth.com/mod/endrem) mod to ensure compatibility with [The Lost Castle](https://modrinth.com/mod/the-lost-castle)
-- Adds 2 Loot Tables for [End Remastered](https://modrinth.com/mod/endrem) eyes for injection with [Datapatched](https://modrinth.com/mod/datapatched)
-- Adds [Ender Dragon Revamp](https://www.curseforge.com/minecraft/texture-packs/ender-dragon-revamp) compatibility for [Grindy Elytras](https://modrinth.com/mod/grindy-elytras) fragment texture
-- Adds a warning message for [Dimensional Tears](https://modrinth.com/mod/dimensional-tears)
-- Adds compatibility between [Rustic Delight](https://modrinth.com/mod/rustic-delight) and [More Delight](https://modrinth.com/mod/more-delight)
-- Adds compatibility for [Vanilla Backport](https://modrinth.com/mod/vanillabackport)'s swimming horses feature with Skeleton Horses and [Eternal Nether](https://modrinth.com/mod/eternal-nether)
-- Adds compatibility between [Sortilege](https://modrinth.com/mod/sortilege) and [You're in Grave Danger](https://modrinth.com/mod/yigd)
-- Adds 1 secret tip for the [Tips](https://modrinth.com/mod/tips) mod
-- Adds feature mentioned in [#39](https://github.com/lukasabbe/bookshelf-inspector/issues/39) to [Bookshelf Inspector](https://modrinth.com/mod/bookshelf-inspector)
-- Adds feature mentioned in [#54](https://github.com/A5b84/held-item-info/issues/54) to [Held Item Info](https://modrinth.com/mod/held-item-info)
-- Adds feature mentioned in [#34](https://github.com/Fuzss/enchantment-insights/issues/34) to [Enchantment Insights](https://modrinth.com/mod/enchantment-insights)
-- Adds a feature where your cape gets hidden if you're wearing an [Inmis](https://modrinth.com/mod/inmis) with [Trinkets](https://modrinth.com/mod/trinkets)
-- Fixes [Superb Steeds](https://modrinth.com/mod/superb-steeds)'s issue [#9](https://github.com/MoriyaShiine/superb-steeds/issues/9)
-- Fixes [Snow! Real Magic!](https://modrinth.com/mod/snow-real-magic)'s issues with some of their block tags
-- Fixes [Snow Pig](https://modrinth.com/mod/snowpig-fabric) compatibility with [Fresh Animations: Details](https://modrinth.com/resourcepack/fresh-animations-details)
-- Fixes [Ender Dragon Revamp](https://www.curseforge.com/minecraft/texture-packs/ender-dragon-revamp)'s inconsistencies with textures
-- Fixes [Particle Interactions](https://modrinth.com/mod/particle-interactions)' issue [#72](https://github.com/Enchanted-Games/block-place-particles/issues/72)
-- Fixes [Dimensional Tears](https://modrinth.com/mod/dimensional-tears) bottles still being drinkable regardless of the config value because they extend Honey Bottle
-- Fixes [InmisAddon](https://modrinth.com/mod/inmisaddon)'s issue [#20](https://github.com/Globox1997/InmisAddon/issues/20)
-- Fixes [Tide 2](https://modrinth.com/mod/tide)'s issue [#91](https://github.com/Lightning-64/Tide-2/issues/91)
-- Fixes [Simple Armor Hud](https://modrinth.com/mod/simple-armor-hud)'s issue [#78](https://github.com/legoraft/simple-armor-hud/issues/78)
-- Fixes a JEM issue with the Wither Skull when both [Better Mob Models](https://modrinth.com/resourcepack/better-mob-models) and [Darkest Ages Mobs + Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/darkest-ages-mobs-fresh-animations/files/all?page=1&pageSize=20&showAlphaFiles=hide) is used
-- Fixes [Shield Expansion](https://modrinth.com/mod/shield-expansion)'s shields not being compatible with the enchantments of [Guarding](https://modrinth.com/mod/guarding) and [ReArm](https://modrinth.com/mod/rearm)
-- Fixes [Drodi's Illagers FA](https://modrinth.com/resourcepack/drodis-illagers-fresh-animation) adding a duplicate iceologer alongside [Friends & Foes](https://modrinth.com/mod/friends-and-foes)
-- Rebalances [Eternal Nether](https://modrinth.com/mod/eternal-nether)'s Wither Skeleton Horses to work better with [Superb Steeds](https://modrinth.com/mod/superb-steeds)
+| Mod(s) | Type | What it does |
+|---|---|---|
+| [EMI](https://modrinth.com/mod/emi) | Compat | Adds EMI configuration tweaks for the modpack. |
+| [Field Guide](https://modrinth.com/mod/field-guide) | Compat | Adds Field Guide configuration tweaks (entity blacklist). |
+| [End Remastered](https://modrinth.com/mod/endrem) + [The Lost Castle](https://modrinth.com/mod/the-lost-castle) | Compat | Adds custom Eye of Ender warning translations so both mods work together. |
+| [End Remastered](https://modrinth.com/mod/endrem) + [Datapatched](https://modrinth.com/mod/datapatched) | Feature | Adds 2 loot tables for End Remastered eyes, injected through Datapatched. |
+| [Ender Dragon Revamp](https://www.curseforge.com/minecraft/texture-packs/ender-dragon-revamp) + [Grindy Elytras](https://modrinth.com/mod/grindy-elytras) | Compat | Makes the Grindy Elytras fragment texture match the Ender Dragon Revamp look. |
+| [Ender Dragon Revamp](https://www.curseforge.com/minecraft/texture-packs/ender-dragon-revamp) | Fix | Fixes texture inconsistencies in the resource pack. |
+| [Dimensional Tears](https://modrinth.com/mod/dimensional-tears) | Compat / Fix | Adds a warning message. Fixes the bottles still being drinkable regardless of the config, because they extend Honey Bottle. |
+| [Rustic Delight](https://modrinth.com/mod/rustic-delight) + [More Delight](https://modrinth.com/mod/more-delight) | Compat | Makes the two Delight addons work together. |
+| [Vanilla Backport](https://modrinth.com/mod/vanillabackport) + [Eternal Nether](https://modrinth.com/mod/eternal-nether) | Compat | Lets Skeleton Horses and Eternal Nether horses use Vanilla Backport's swimming horses feature. |
+| [Eternal Nether](https://modrinth.com/mod/eternal-nether) + [Superb Steeds](https://modrinth.com/mod/superb-steeds) | Fix | Rebalances Wither Skeleton Horses so they work better with Superb Steeds. |
+| [Superb Steeds](https://modrinth.com/mod/superb-steeds) | Fix | Fixes the entity attributes issue [#9](https://github.com/MoriyaShiine/superb-steeds/issues/9). |
+| [Sortilege](https://modrinth.com/mod/sortilege) + [You're in Grave Danger](https://modrinth.com/mod/yigd) | Compat | Makes Sortilege's soulbound enchantment work with the grave mod. |
+| [Tips](https://modrinth.com/mod/tips) | Feature | Adds 1 secret tip. |
+| [Bookshelf Inspector](https://modrinth.com/mod/bookshelf-inspector) + [Penchant](https://modrinth.com/mod/penchant) | Feature | Implements [#39](https://github.com/lukasabbe/bookshelf-inspector/issues/39), hiding book enchantment levels in favor of [Penchant](https://modrinth.com/mod/penchant). |
+| [Enchantment Insights](https://modrinth.com/mod/enchantment-insights) + [Penchant](https://modrinth.com/mod/penchant) | Feature | Implements [#34](https://github.com/Fuzss/enchantment-insights/issues/34), hiding book enchantment levels in favor of [Penchant](https://modrinth.com/mod/penchant). |
+| [Held Item Info](https://modrinth.com/mod/held-item-info) | Feature | Implements [#54](https://github.com/A5b84/held-item-info/issues/54), adding a vertical offset while mounted. Also hides book enchantment levels in favor of [Penchant](https://modrinth.com/mod/penchant). |
+| [InmisAddon](https://modrinth.com/mod/inmisaddon) | Fix | Fixes issue [#20](https://github.com/Globox1997/InmisAddon/issues/20), a tint problem with trinkets. |
+| [Snow! Real Magic!](https://modrinth.com/mod/snow-real-magic) | Fix | Fixes problems with some of its block tags. |
+| [Snow Pig](https://modrinth.com/mod/snowpig-fabric) + [Fresh Animations: Details](https://modrinth.com/resourcepack/fresh-animations-details) | Fix | Fixes Snow Pig's textures when used with Fresh Animations: Details. |
+| [Particle Interactions](https://modrinth.com/mod/particle-interactions) | Fix | Fixes issue [#72](https://github.com/Enchanted-Games/block-place-particles/issues/72), as their z-fight mixin is not thread-safe. |
+| [Tide 2](https://modrinth.com/mod/tide) | Fix | Fixes issue [#91](https://github.com/Lightning-64/Tide-2/issues/91), the fishing hook culling bug. |
+| [Simple Armor Hud](https://modrinth.com/mod/simple-armor-hud) | Fix | Fixes issue [#78](https://github.com/legoraft/simple-armor-hud/issues/78), hiding trinkets in the armor HUD. |
+| [Better Mob Models](https://modrinth.com/resourcepack/better-mob-models) + [Darkest Ages Mobs + Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/darkest-ages-mobs-fresh-animations/files/all?page=1&pageSize=20&showAlphaFiles=hide) | Fix | Fixes a JEM issue with the Wither Skull when both packs are used. |
+| [Shield Expansion](https://modrinth.com/mod/shield-expansion) + [Guarding](https://modrinth.com/mod/guarding) + [ReArm](https://modrinth.com/mod/rearm) | Fix | Makes Shield Expansion's shields compatible with the enchantments from Guarding and ReArm. |
+| [Drodi's Illagers FA](https://modrinth.com/resourcepack/drodis-illagers-fresh-animation) + [Friends & Foes](https://modrinth.com/mod/friends-and-foes) | Fix | Removes the duplicate Iceologer that Drodi's pack adds, and applies Drodi's models and textures to the Friends & Foes Iceologer instead. |
 
 </details>
 <div align="center">
@@ -111,7 +110,7 @@ Most features can be toggled in the config using [Fzzy Config](https://modrinth.
 
 <img src="https://github.com/Fyoncle/Elysium-Days/blob/main/heart.png?raw=true" alt="Heart">
 
-Special thanks to [Vipryx](https://github.com/VipCoder8), [Lancet-crow](https://github.com/Lancet-crow) and [Shizotoaster](https://github.com/shizotoaster) for their contributions while making this mod, without them it wouldn't be possible.
+Special thanks to [Lancet-crow](https://github.com/Lancet-crow) and [Shizotoaster](https://github.com/shizotoaster) for their contributions while making this mod, without them it wouldn't be possible.
 
 And many thanks to [Vixel](https://modrinth.com/user/Vixel) for letting me use his pixel arts in this mod! His pixel art is used with permission and remains licensed under CC BY-NC-SA 4.0.
 
@@ -120,7 +119,7 @@ And credits to [Snow Pig](https://modrinth.com/mod/snowpig-fabric) for their LGP
 ***
 
 ### License
-Code is licensed under LGPL-3.0-only, except Vixel's pixel art (used with permission, CC BY-NC-SA 4.0).
+Code is licensed under LGPL-3.0-only, except Vixel's pixel art (used with permission, CC BY-NC-SA 4.0) and Crydigo's Elytra textures (modified and used with permission, ARR).
 
 ***
 
