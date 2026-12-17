@@ -99,15 +99,31 @@ public final class MainMenuLayout {
             return;
 
         int blockTop = singleplayer.getY();
-        int top = blockTop - MainMenu.LOGO_BLOCK;
         int bottom = Math.max(options.getY() + options.getHeight(), quit.getY() + quit.getHeight());
 
-        int dy = Math.min((int) ((screen.height - (bottom - top)) * MainMenu.TOP_BIAS) - top,
-                screen.height - MainMenu.BOTTOM_MARGIN - bottom);
-        if (dy <= 0)
+        int maxDy = screen.height - MainMenu.BOTTOM_MARGIN - bottom;
+        int bestDy = 0;
+        int bestDiff = Integer.MAX_VALUE;
+        for (int dy = 0; dy <= maxDy; dy++) {
+            int top = logoTop(blockTop + dy);
+            int target = (int) ((screen.height - (bottom + dy - top)) * MainMenu.TOP_BIAS);
+            int diff = Math.abs(top - target);
+            if (diff < bestDiff) {
+                bestDiff = diff;
+                bestDy = dy;
+            }
+        }
+        if (bestDy <= 0)
             return;
 
-        shift(screen, blockTop, bottom - 1, dy);
+        shift(screen, blockTop, bottom - 1, bestDy);
+    }
+
+    private static int logoTop(int buttonTop) {
+        int above = MainMenu.GAP + MainMenu.LIFT;
+        float scale = Math.max(0.3f, Math.min(1f, (buttonTop - above - MainMenu.TOP_MARGIN) / (float) MainMenu.LOGO_H));
+        int h = Math.round(MainMenu.LOGO_H * scale);
+        return Math.max(buttonTop - above - h, MainMenu.TOP_MARGIN);
     }
 
     private static void shift(Screen screen, int minY, int maxY, int dy) {

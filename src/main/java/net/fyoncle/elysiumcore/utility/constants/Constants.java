@@ -21,7 +21,7 @@ public class Constants {
         public static final int TOP_MARGIN = 4;
         public static final int BOTTOM_MARGIN = 14;
         public static final int VANILLA_LOGO_Y = 30;
-        public static final float TOP_BIAS = 0.35f;
+        public static final float TOP_BIAS = 0.4f;
 
         public static int lastLogoY = VANILLA_LOGO_Y;
         public static int lastLogoW = 310;

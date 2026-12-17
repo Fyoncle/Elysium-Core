@@ -90,7 +90,8 @@ public abstract class CreateWorldLayoutMixin extends Screen {
 
     @Inject(method = "render", at = @At("HEAD"))
     private void elysiumcore$layout(DrawContext context, int mouseX, int mouseY, float delta, CallbackInfo ci) {
-        if (!ElysiumCoreConfig.config.cosmetic.doCustomCreateWorldLayout)
+        boolean center = ElysiumCoreConfig.config.cosmetic.doCenteredScreens;
+        if (!center && this.elysiumcore$gameRules == null)
             return;
 
         Tab current = this.tabManager.getCurrentTab();
@@ -146,7 +147,7 @@ public abstract class CreateWorldLayoutMixin extends Screen {
             }
         }
 
-        if (content.isEmpty())
+        if (!center || content.isEmpty())
             return;
 
         int top = Integer.MAX_VALUE;

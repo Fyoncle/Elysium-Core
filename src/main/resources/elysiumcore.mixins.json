@@ -9,6 +9,7 @@
     "compatibility.UndrinkableDimensionalTearsMixin"
   ],
   "client": [
+    "accessor.EntryListWidgetAccessor",
     "MixinClientPackSource",
     "ResourcePackPin",
     "compatibility.ParticleInteractionsFixMixin",
@@ -27,6 +28,9 @@
     "cosmetic.CustomWindowTitleMixin",
     "cosmetic.RecipeBookPositionMixin",
     "cosmetic.CreateWorldLayoutMixin",
+    "cosmetic.OptionsLayoutMixin",
+    "cosmetic.CreditsLayoutMixin",
+    "cosmetic.OptionListLayoutMixin",
     "cosmetic.BouncedHitboxMixin"
   ],
   "injectors": {
