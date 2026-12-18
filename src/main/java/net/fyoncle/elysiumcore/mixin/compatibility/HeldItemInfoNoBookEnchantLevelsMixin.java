@@ -1,14 +1,19 @@
 package net.fyoncle.elysiumcore.mixin.compatibility;
 
+import java.util.function.Supplier;
+
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
-import org.spongepowered.asm.mixin.injection.Inject;
-import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
+import org.spongepowered.asm.mixin.injection.ModifyArg;
 
-import it.unimi.dsi.fastutil.objects.Object2IntMap;
+import com.llamalad7.mixinextras.injector.ModifyExpressionValue;
+import com.llamalad7.mixinextras.sugar.Local;
+import com.llamalad7.mixinextras.sugar.Share;
+import com.llamalad7.mixinextras.sugar.ref.LocalBooleanRef;
+
 import net.fyoncle.elysiumcore.ElysiumCoreConfig;
-import net.minecraft.client.MinecraftClient;
 import net.minecraft.enchantment.Enchantment;
+import net.minecraft.item.ItemStack;
 import net.minecraft.item.Items;
 import net.minecraft.registry.entry.RegistryEntry;
 import net.minecraft.registry.tag.EnchantmentTags;
@@ -22,30 +27,24 @@ import net.minecraft.util.Formatting;
 @Mixin(targets = "io.github.a5b84.helditeminfo.Appenders", remap = false)
 public abstract class HeldItemInfoNoBookEnchantLevelsMixin {
 
-    @Inject(method = "lambda$appendEnchantments$2", at = @At("HEAD"), cancellable = true)
-    private static void elysiumcore$orderedLine(
-            RegistryEntry<Enchantment> enchantment, int level, CallbackInfoReturnable<Text> cir) {
-        elysiumcore$hideLevel(enchantment, cir);
+    @ModifyExpressionValue(method = "appendEnchantments*", at = @At(value = "FIELD", target = "Lio/github/a5b84/helditeminfo/TooltipBuilder;stack"), require = 1)
+    private static ItemStack elysiumcore$checkBook(ItemStack stack, @Share("hideLevel") LocalBooleanRef hideLevel) {
+        hideLevel.set(ElysiumCoreConfig.config.compatibility.heldItemInfoHideBookEnchantLevels
+                && stack.isOf(Items.ENCHANTED_BOOK));
+        return stack;
     }
 
-    @Inject(method = "lambda$appendEnchantments$3", at = @At("HEAD"), cancellable = true)
-    private static void elysiumcore$remainingLine(
-            Object2IntMap.Entry<RegistryEntry<Enchantment>> mapEntry,
-            RegistryEntry<Enchantment> enchantment, CallbackInfoReturnable<Text> cir) {
-        elysiumcore$hideLevel(enchantment, cir);
-    }
+    @ModifyArg(method = "appendEnchantments*", index = 0, require = 2, at = @At(value = "INVOKE", target = "Lio/github/a5b84/helditeminfo/TooltipBuilder;append(Ljava/util/function/Supplier;)V"))
+    private static Supplier<Text> elysiumcore$bookLine(Supplier<Text> original,
+            @Local RegistryEntry<Enchantment> enchantment, @Share("hideLevel") LocalBooleanRef hideLevel) {
+        if (!hideLevel.get())
+            return original;
 
-    private static void elysiumcore$hideLevel(RegistryEntry<Enchantment> enchantment,
-            CallbackInfoReturnable<Text> cir) {
-        MinecraftClient client = MinecraftClient.getInstance();
-        if (!ElysiumCoreConfig.config.compatibility.heldItemInfoHideBookEnchantLevels
-                || client.player == null
-                || !client.player.getMainHandStack().isOf(Items.ENCHANTED_BOOK)) {
-            return;
-        }
-        MutableText name = enchantment.value().description().copy();
-        Texts.setStyleIfAbsent(name, Style.EMPTY.withColor(
-                enchantment.isIn(EnchantmentTags.CURSE) ? Formatting.RED : Formatting.GRAY));
-        cir.setReturnValue(name);
+        return () -> {
+            MutableText name = enchantment.value().description().copy();
+            Texts.setStyleIfAbsent(name, Style.EMPTY.withColor(
+                    enchantment.isIn(EnchantmentTags.CURSE) ? Formatting.RED : Formatting.GRAY));
+            return name;
+        };
     }
 }

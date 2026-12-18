@@ -67,7 +67,6 @@ public class RamWarningMenu extends Screen {
 
     @Override
     public void render(DrawContext context, int mouseX, int mouseY, float delta) {
-        renderBackground(context, mouseX, mouseY, delta);
         super.render(context, mouseX, mouseY, delta);
         this.warningText.drawCenterWithShadow(context, this.width / 2, this.height / 2 - 80, 20, Colors.RED);
     }

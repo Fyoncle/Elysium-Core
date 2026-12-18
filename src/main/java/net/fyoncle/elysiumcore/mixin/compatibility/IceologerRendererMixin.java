@@ -3,7 +3,9 @@ package net.fyoncle.elysiumcore.mixin.compatibility;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Pseudo;
 import org.spongepowered.asm.mixin.injection.At;
-import org.spongepowered.asm.mixin.injection.Redirect;
+
+import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
+import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 
 import net.fyoncle.elysiumcore.ElysiumCoreClient;
 import net.fyoncle.elysiumcore.ElysiumCoreConfig;
@@ -14,12 +16,13 @@ import net.minecraft.client.render.entity.model.EntityModelLayer;
 @Pseudo
 @Mixin(targets = "com.faboslav.friendsandfoes.common.client.render.entity.renderer.IceologerEntityRenderer")
 public class IceologerRendererMixin {
-    @Redirect(method = "<init>", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/render/entity/EntityRendererFactory$Context;getPart(Lnet/minecraft/client/render/entity/model/EntityModelLayer;)Lnet/minecraft/client/model/ModelPart;"))
-    private static ModelPart elysium$redirectLayer(EntityRendererFactory.Context ctx, EntityModelLayer original) {
+    @WrapOperation(method = "<init>", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/render/entity/EntityRendererFactory$Context;getPart(Lnet/minecraft/client/render/entity/model/EntityModelLayer;)Lnet/minecraft/client/model/ModelPart;"))
+    private static ModelPart elysiumcore$wrapLayer(EntityRendererFactory.Context ctx, EntityModelLayer layer,
+            Operation<ModelPart> original) {
         if (!ElysiumCoreConfig.config.compatibility.turnFriendsAndFoesIceologerToDrodisIllagers) {
-            return ctx.getPart(original);
+            return original.call(ctx, layer);
         }
-        ModelPart root = ctx.getPart(ElysiumCoreClient.ICEOLOGER_REDIRECT);
+        ModelPart root = original.call(ctx, ElysiumCoreClient.ICEOLOGER_REDIRECT);
         if (root.hasChild("arms") && root.getChild("arms").hasChild("left_shoulder")) {
             root.getChild("arms").getChild("left_shoulder").visible = false;
         }

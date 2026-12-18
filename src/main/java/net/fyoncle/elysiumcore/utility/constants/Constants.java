@@ -16,16 +16,11 @@ public class Constants {
         public static final int DIVIDER_COLOR = 0x66FFFFFF;
 
         public static final int GAP = 2 * DIVIDER_PAD + DIVIDER_THICKNESS;
-        public static final int LOGO_BLOCK = LOGO_H + GAP + LIFT;
 
         public static final int TOP_MARGIN = 4;
         public static final int BOTTOM_MARGIN = 14;
         public static final int VANILLA_LOGO_Y = 30;
         public static final float TOP_BIAS = 0.4f;
-
-        public static int lastLogoY = VANILLA_LOGO_Y;
-        public static int lastLogoW = 310;
-        public static int lastLogoH = 44;
 
         public static final int ICON_SIZE = 20;
         public static final int ICON_GAP = 4;

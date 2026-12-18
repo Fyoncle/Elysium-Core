@@ -25,14 +25,13 @@ public final class ElysiumCoreMixinPlugin implements IMixinConfigPlugin {
                     List.of("bookshelfinspector", "penchant")),
             Map.entry("compatibility.HeldItemInfoNoBookEnchantLevelsMixin", List.of("held-item-info", "penchant")),
             Map.entry("compatibility.HeldItemInfoMountedOffsetMixin", List.of("held-item-info")),
-            Map.entry("compatibility.PlasmoVoiceCreativeIconOffsetMixin", List.of("plasmovoice")),
             Map.entry("compatibility.EnchantmentInsightsBookTrackerMixin", List.of("enchantmentinsights", "penchant")),
             Map.entry("compatibility.EnchantmentInsightsNoBookEnchantLevelsMixin",
                     List.of("enchantmentinsights", "penchant")),
             Map.entry("cosmetic.CreateWorldLayoutMixin", List.of("modernworldcreation")),
             Map.entry("cosmetic.BouncedHitboxMixin", List.of("bounced")),
             Map.entry("cosmetic.WorldPlayTimeShadowMixin", List.of("worldplaytime")),
-            Map.entry("compatibility.EmiItemStackRenderMixin", List.of("emi")),
+            Map.entry("compatibility.EmiItemStackRenderMixin", List.of("emi", "snowyspirit")),
             Map.entry("compatibility.PenchantReliableRemoverMixin", List.of("penchant", "reliable_remover")));
 
     private String mixinPackagePrefix = "";

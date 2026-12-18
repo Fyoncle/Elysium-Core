@@ -13,6 +13,6 @@ public class SkullHurtOverlayMixin {
 
     @ModifyExpressionValue(method = "renderSkull", at = @At(value = "FIELD", target = "Lnet/minecraft/client/render/OverlayTexture;DEFAULT_UV:I"))
     private static int elysiumcore$hurtOverlay(int original) {
-        return HeadHurtState.active ? HeadHurtState.overlay : original;
+        return HeadHurtState.overlayOr(original);
     }
 }

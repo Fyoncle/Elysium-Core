@@ -7,6 +7,7 @@ import net.fyoncle.elysiumcore.ElysiumCoreConfig;
 import net.fyoncle.elysiumcore.utility.constants.Constants;
 import net.fyoncle.elysiumcore.utility.constants.Constants.MainMenu;
 import net.fyoncle.elysiumcore.utility.constants.Textures;
+import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gui.Element;
 import net.minecraft.client.gui.screen.ButtonTextures;
 import net.minecraft.client.gui.screen.ConfirmLinkScreen;
@@ -25,18 +26,28 @@ public final class MainMenuLayout {
     private MainMenuLayout() {
     }
 
-    public static void apply(Screen screen) {
-        if (!ElysiumCoreConfig.config.cosmetic.doCustomMainMenu)
-            return;
+    public interface LogoHost {
+        void elysiumcore$setLogo(LogoBounds bounds);
 
-        if (ElysiumCoreConfig.config.cosmetic.doCustomMainMenuButtons)
+        LogoBounds elysiumcore$getLogo();
+    }
+
+    public static LogoBounds currentLogo() {
+        return MinecraftClient.getInstance().currentScreen instanceof LogoHost host
+                ? host.elysiumcore$getLogo()
+                : null;
+    }
+
+    public static void apply(Screen screen) {
+        ElysiumCoreConfig.Cosmetic cfg = ElysiumCoreConfig.config.cosmetic;
+        if (cfg.doCustomMainMenu && cfg.doCustomMainMenuButtons)
             addLinkButtons(screen);
 
-        if (ElysiumCoreConfig.config.cosmetic.doAffiliateButton)
+        if (cfg.doCustomMainMenu && cfg.doAffiliateButton)
             addAffiliateRow(screen);
 
-        if (ElysiumCoreConfig.config.cosmetic.doCustomMainMenuLogo)
-            centerMenu(screen);
+        if (screen instanceof LogoHost host)
+            host.elysiumcore$setLogo(cfg.doCustomMainMenu && cfg.doCustomMainMenuLogo ? centerMenu(screen) : null);
     }
 
     private static void addLinkButtons(Screen screen) {
@@ -91,39 +102,31 @@ public final class MainMenuLayout {
         add(screen, button);
     }
 
-    private static void centerMenu(Screen screen) {
+    private static LogoBounds centerMenu(Screen screen) {
         ButtonWidget singleplayer = find(screen, "menu.singleplayer");
         ButtonWidget options = find(screen, "menu.options");
         ButtonWidget quit = find(screen, "menu.quit");
+        int blockTop = singleplayer == null ? screen.height / 4 + 48 : singleplayer.getY();
+        LogoBounds best = LogoBounds.above(blockTop);
         if (singleplayer == null || options == null || quit == null)
-            return;
+            return best;
 
-        int blockTop = singleplayer.getY();
         int bottom = Math.max(options.getY() + options.getHeight(), quit.getY() + quit.getHeight());
-
         int maxDy = screen.height - MainMenu.BOTTOM_MARGIN - bottom;
         int bestDy = 0;
         int bestDiff = Integer.MAX_VALUE;
         for (int dy = 0; dy <= maxDy; dy++) {
-            int top = logoTop(blockTop + dy);
-            int target = (int) ((screen.height - (bottom + dy - top)) * MainMenu.TOP_BIAS);
-            int diff = Math.abs(top - target);
+            LogoBounds logo = LogoBounds.above(blockTop + dy);
+            int target = (int) ((screen.height - (bottom + dy - logo.y())) * MainMenu.TOP_BIAS);
+            int diff = Math.abs(logo.y() - target);
             if (diff < bestDiff) {
+                best = logo;
                 bestDiff = diff;
                 bestDy = dy;
             }
         }
-        if (bestDy <= 0)
-            return;
-
         shift(screen, blockTop, bottom - 1, bestDy);
-    }
-
-    private static int logoTop(int buttonTop) {
-        int above = MainMenu.GAP + MainMenu.LIFT;
-        float scale = Math.max(0.3f, Math.min(1f, (buttonTop - above - MainMenu.TOP_MARGIN) / (float) MainMenu.LOGO_H));
-        int h = Math.round(MainMenu.LOGO_H * scale);
-        return Math.max(buttonTop - above - h, MainMenu.TOP_MARGIN);
+        return best;
     }
 
     private static void shift(Screen screen, int minY, int maxY, int dy) {

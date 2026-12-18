@@ -1,8 +1,22 @@
 package net.fyoncle.elysiumcore;
 
 public final class RecipeViewerState {
-    public static boolean active;
+    private static boolean active;
 
     private RecipeViewerState() {
+    }
+
+    public static boolean isActive() {
+        return active;
+    }
+
+    public static void render(Runnable draw) {
+        boolean previous = active;
+        active = true;
+        try {
+            draw.run();
+        } finally {
+            active = previous;
+        }
     }
 }

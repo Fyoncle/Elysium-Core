@@ -51,6 +51,9 @@ dependencies {
     // Reliable Remover
     modCompileOnly "maven.modrinth:pLxsKvNt:${project.reliableRemoverVersion}"
 
+    // Held Item Info
+    modCompileOnly "maven.modrinth:held-item-info:${project.heldItemInfoVersion}"
+
     // Mixin Squared (library)
     include(implementation(annotationProcessor("com.github.bawnorton.mixinsquared:mixinsquared-fabric:0.3.7-beta.1")))
 

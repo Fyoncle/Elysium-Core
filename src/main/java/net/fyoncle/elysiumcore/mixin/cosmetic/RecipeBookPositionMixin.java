@@ -3,44 +3,39 @@ package net.fyoncle.elysiumcore.mixin.cosmetic;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
-import org.spongepowered.asm.mixin.injection.Inject;
-import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
+
+import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
+import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 
 import net.fyoncle.elysiumcore.ElysiumCoreConfig;
-import net.minecraft.client.gui.Element;
-import net.minecraft.client.gui.screen.ingame.AbstractInventoryScreen;
+import net.minecraft.client.gui.screen.ButtonTextures;
 import net.minecraft.client.gui.screen.ingame.InventoryScreen;
+import net.minecraft.client.gui.screen.recipebook.RecipeBookWidget;
+import net.minecraft.client.gui.widget.ButtonWidget;
 import net.minecraft.client.gui.widget.TexturedButtonWidget;
-import net.minecraft.entity.player.PlayerInventory;
-import net.minecraft.screen.PlayerScreenHandler;
-import net.minecraft.text.Text;
 
 @Mixin(InventoryScreen.class)
-public abstract class RecipeBookPositionMixin extends AbstractInventoryScreen<PlayerScreenHandler> {
+public abstract class RecipeBookPositionMixin {
 
-    @Unique
-    private static final int ELYSIUMCORE$BUTTON_X = 104;
+    @WrapOperation(method = "init", at = @At(value = "NEW", target = "(IIIILnet/minecraft/client/gui/screen/ButtonTextures;Lnet/minecraft/client/gui/widget/ButtonWidget$PressAction;)Lnet/minecraft/client/gui/widget/TexturedButtonWidget;"))
+    private TexturedButtonWidget elysiumcore$recipeButton(int x, int y, int width, int height, ButtonTextures textures,
+            ButtonWidget.PressAction action, Operation<TexturedButtonWidget> original) {
+        if (textures != RecipeBookWidget.BUTTON_TEXTURES)
+            return original.call(x, y, width, height, textures, action);
 
-    protected RecipeBookPositionMixin(PlayerScreenHandler handler, PlayerInventory inventory, Text title) {
-        super(handler, inventory, title);
+        ButtonWidget.PressAction toggle = button -> {
+            action.onPress(button);
+            elysiumcore$offsetButton(button);
+        };
+        TexturedButtonWidget button = original.call(x, y, width, height, textures, toggle);
+        elysiumcore$offsetButton(button);
+        return button;
     }
 
-    @Inject(method = "render", at = @At("HEAD"))
-    private void elysiumcore$moveRecipeButton(CallbackInfo ci) {
+    @Unique
+    private static void elysiumcore$offsetButton(ButtonWidget button) {
         ElysiumCoreConfig.Cosmetic cfg = ElysiumCoreConfig.config.cosmetic;
-
-        if (cfg.recipeButtonX == 0 && cfg.recipeButtonY == 0)
-            return;
-
-        for (Element child : this.children()) {
-            if (child instanceof TexturedButtonWidget button
-                    && button.getWidth() == 20
-                    && button.getHeight() == 18) {
-                button.setPosition(
-                        this.x + ELYSIUMCORE$BUTTON_X + cfg.recipeButtonX,
-                        this.height / 2 - 22 + cfg.recipeButtonY);
-                break;
-            }
-        }
+        if (cfg.recipeButtonX != 0 || cfg.recipeButtonY != 0)
+            button.setPosition(button.getX() + cfg.recipeButtonX, button.getY() + cfg.recipeButtonY);
     }
 }

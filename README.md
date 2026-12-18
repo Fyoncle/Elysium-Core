@@ -19,41 +19,7 @@ Most features can be toggled in the config using [Fzzy Config](https://modrinth.
 - [Fzzy Config](https://modrinth.com/mod/fzzy-config)
 
 ### Optional Dependencies:
-- [Bookshelf Inspector](https://modrinth.com/mod/bookshelf-inspector)
-- [Bounced](https://modrinth.com/mod/bounced)
-- [Datapatched](https://modrinth.com/mod/datapatched)
-- [Dimensional Tears](https://modrinth.com/mod/dimensional-tears)
-- [EMI](https://modrinth.com/mod/emi)
-- [Enchantment Insights](https://modrinth.com/mod/enchantment-insights)
-- [End Remastered](https://modrinth.com/mod/endrem)
-- [Eternal Nether](https://modrinth.com/mod/eternal-nether)
-- [Field Guide](https://modrinth.com/mod/field-guide)
-- [Grindy Elytras](https://modrinth.com/mod/grindy-elytras)
-- [Guarding](https://modrinth.com/mod/guarding)
-- [Held Item Info](https://modrinth.com/mod/held-item-info)
-- [InmisAddon](https://modrinth.com/mod/inmisaddon)
-- [Modern World Creation](https://modrinth.com/mod/modern-world-creation)
-- [More Delight](https://modrinth.com/mod/more-delight) & [Rustic Delight](https://modrinth.com/mod/rustic-delight)
-- [Particle Interactions](https://modrinth.com/mod/particle-interactions)
-- [Penchant](https://modrinth.com/mod/penchant)
-- [ReArm](https://modrinth.com/mod/rearm)
-- [Shield Expansion](https://modrinth.com/mod/shield-expansion)
-- [Simple Armor Hud](https://modrinth.com/mod/simple-armor-hud)
-- [Snow Pig](https://modrinth.com/mod/snowpig-fabric)
-- [Snow! Real Magic!](https://modrinth.com/mod/snow-real-magic)
-- [Sortilege](https://modrinth.com/mod/sortilege) & [You're in Grave Danger](https://modrinth.com/mod/yigd)
-- [Superb Steeds](https://modrinth.com/mod/superb-steeds)
-- [The Lost Castle](https://modrinth.com/mod/the-lost-castle)
-- [Tide 2](https://modrinth.com/mod/tide)
-- [Tips](https://modrinth.com/mod/tips)
-- [Vanilla Backport](https://modrinth.com/mod/vanillabackport)
-- [World Play Time](https://modrinth.com/mod/world-play-time)
-
-### Optional Resource Packs:
-- [GUI Revision](https://modrinth.com/resourcepack/gui-revision)
-- [Better Mob Models](https://modrinth.com/resourcepack/better-mob-models) & [Darkest Ages Mobs + Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/darkest-ages-mobs-fresh-animations/files/all?page=1&pageSize=20&showAlphaFiles=hide)
-- [Ender Dragon Revamp](https://www.curseforge.com/minecraft/texture-packs/ender-dragon-revamp)
-- [Fresh Animations: Details](https://modrinth.com/resourcepack/fresh-animations-details)
+Everything else is optional and only gets registered conditionally. Full list of changes below.
 
 ***
 
