@@ -13,6 +13,7 @@ public class ElysiumCoreCommon implements ModInitializer {
     @Override
     public void onInitialize() {
         ElysiumCoreDataPackProvider.register();
+        GlowingFlowers.apply();
         registerPortalWarn();
     }
 

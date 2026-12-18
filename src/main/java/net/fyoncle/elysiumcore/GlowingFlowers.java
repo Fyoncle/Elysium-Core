@@ -1,6 +1,5 @@
 package net.fyoncle.elysiumcore;
 
-import java.util.List;
 import java.util.function.ToIntFunction;
 
 import net.fyoncle.elysiumcore.mixin.accessor.AbstractBlockStateAccessor;
@@ -12,34 +11,25 @@ import net.minecraft.registry.Registries;
 import net.minecraft.util.Identifier;
 
 public final class GlowingFlowers {
-    private static final List<String> NAMESPACES = List.of("minecraft", "vanillabackport");
-
     private GlowingFlowers() {
     }
 
     public static void apply() {
         if (!ElysiumCoreConfig.config.cosmetic.doGlowingFlowers)
             return;
+
         set(Blocks.TORCHFLOWER, s -> 12);
         set(Blocks.POTTED_TORCHFLOWER, s -> 14);
-        set(Blocks.TORCHFLOWER_CROP, s -> switch (s.get(TorchflowerBlock.AGE)) {
-            case 0 -> 3;
-            case 1 -> 7;
-            default -> 0;
-        });
+        set(Blocks.TORCHFLOWER_CROP, s -> s.get(TorchflowerBlock.AGE) == 0 ? 3 : 7);
 
-        setById("open_eyeblossom", 4);
-        setById("closed_eyeblossom", 1);
-        setById("potted_open_eyeblossom", 13);
-        setById("potted_closed_eyeblossom", 3);
-    }
-
-    private static void setById(String path, int level) {
-        for (String ns : NAMESPACES) {
-            Identifier id = Identifier.of(ns, path);
-            if (Registries.BLOCK.containsId(id)) {
-                set(Registries.BLOCK.get(id), s -> level);
-                return;
+        for (Identifier id : Registries.BLOCK.getIds()) {
+            switch (id.getPath()) {
+                case "open_eyeblossom" -> set(Registries.BLOCK.get(id), s -> 4);
+                case "closed_eyeblossom" -> set(Registries.BLOCK.get(id), s -> 1);
+                case "potted_open_eyeblossom" -> set(Registries.BLOCK.get(id), s -> 13);
+                case "potted_closed_eyeblossom" -> set(Registries.BLOCK.get(id), s -> 3);
+                default -> {
+                }
             }
         }
     }

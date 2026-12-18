@@ -68,8 +68,9 @@ Most features can be toggled in the config using [Fzzy Config](https://modrinth.
 | Create New World Screen | A rearranged layout, plus prettier banners for [Modern World Creation](https://modrinth.com/mod/modern-world-creation). |
 | Inventory | A configurable position for the recipe book. |
 | GUI Layout | Centers most GUIs at GUI Scale 2 and 3. |
-| Targeting | A selection outline when looking at entities (armor stands, item frames, paintings, end crystals and more). |
+| Outlines | A selection outline when looking at entities (armor stands, item frames, paintings, end crystals and cushions). |
 | Flowers | Torchflowers and Eye Blossoms now actually cast light. |
+| Hurt Overlay | Worn heads now show the flashing hurt overlay too. |
 
 ### Compatibility & Fixes
 
@@ -110,11 +111,19 @@ Most features can be toggled in the config using [Fzzy Config](https://modrinth.
 
 <img src="https://github.com/Fyoncle/Elysium-Days/blob/main/heart.png?raw=true" alt="Heart">
 
-Special thanks to [Lancet-crow](https://github.com/Lancet-crow) and [Shizotoaster](https://github.com/shizotoaster) for their contributions while making this mod, without them it wouldn't be possible.
+</div>
 
-And many thanks to [Vixel](https://modrinth.com/user/Vixel) for letting me use his pixel arts in this mod! His pixel art is used with permission and remains licensed under CC BY-NC-SA 4.0.
+[Lancet-crow](https://github.com/Lancet-crow) and [Shizotoaster](https://github.com/shizotoaster) for their contributions while making this mod, without them it wouldn't be possible.
 
-And credits to [Snow Pig](https://modrinth.com/mod/snowpig-fabric) for their LGPL-3.0-only textures, modified here under the same license for compatibility with [Fresh Animations: Details](https://modrinth.com/resourcepack/fresh-animations-details).
+[Vixel](https://modrinth.com/user/Vixel) for letting me use his pixel arts in this mod! His pixel art is used with permission and remains licensed under CC BY-NC-SA 4.0.
+
+[Snow Pig](https://modrinth.com/mod/snowpig-fabric) for their LGPL-3.0-only textures, modified here under the same license for compatibility with [Fresh Animations: Details](https://modrinth.com/resourcepack/fresh-animations-details).
+
+And credits to these mods for the ideas behind some features, all reimplemented from scratch in this mod:
+
+- [Entity Selection Outlines](https://modrinth.com/mod/entity-outlines)
+- [Heads Hurt Too!](https://modrinth.com/mod/heads-hurt-too)
+- [Glowing Torchflower](https://modrinth.com/mod/glowing-torchflower) and [Glowing Eyeblossom](https://modrinth.com/mod/glowing-eyeblossom)
 
 ***
 
@@ -124,5 +133,3 @@ Code is licensed under LGPL-3.0-only, except Vixel's pixel art (used with permis
 ***
 
 [![Kinetic Hosting](https://raw.githubusercontent.com/Fyoncle/Elysium-Days/main/kinetic_banner.png)](https://www.kinetichosting.com/modpacks/elysium-days/order)
-
-</div>

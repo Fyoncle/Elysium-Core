@@ -6,11 +6,11 @@
   "mixins": [
     "compatibility.SuperbSteedEntityAttributesFixMixin",
     "compatibility.WitherSkeletonHorseModifierMixin",
-    "compatibility.UndrinkableDimensionalTearsMixin"
+    "compatibility.UndrinkableDimensionalTearsMixin",
+    "accessor.AbstractBlockStateAccessor"
   ],
   "client": [
     "accessor.EntryListWidgetAccessor",
-    "accessor.AbstractBlockStateAccessor",
     "MixinClientPackSource",
     "ResourcePackPin",
     "compatibility.ParticleInteractionsFixMixin",
@@ -26,14 +26,16 @@
     "cosmetic.CustomIconMixin",
     "cosmetic.CustomMainMenuMixin",
     "cosmetic.CustomMainMenuLogoMixin",
+    "cosmetic.BouncedHitboxMixin",
     "cosmetic.CustomWindowTitleMixin",
     "cosmetic.RecipeBookPositionMixin",
     "cosmetic.CreateWorldLayoutMixin",
     "cosmetic.OptionsLayoutMixin",
     "cosmetic.CreditsLayoutMixin",
     "cosmetic.OptionListLayoutMixin",
-    "cosmetic.BouncedHitboxMixin",
-    "cosmetic.EntityOutlineMixin"
+    "cosmetic.EntityOutlineMixin",
+    "cosmetic.EntityHeadHurtMixin",
+    "cosmetic.SkullHurtOverlayMixin"
   ],
   "injectors": {
     "defaultRequire": 1
