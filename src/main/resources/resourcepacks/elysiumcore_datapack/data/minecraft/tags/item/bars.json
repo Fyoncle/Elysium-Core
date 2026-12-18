@@ -1,0 +1,6 @@
+{
+  "replace": false,
+  "values": [
+    {"id": "supplementaries:gold_bars", "required": false}
+  ]
+}

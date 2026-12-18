@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    {"id": "farmersdelight:rope_fence_gate", "required": false},
+    {"id": "bountifulfares:walnut_fence_gate", "required": false}
+  ]
+}

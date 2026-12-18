@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    {"id": "naturalist:azure_froglass", "required": false},
+    {"id": "naturalist:verdant_froglass", "required": false},
+    {"id": "naturalist:crimson_froglass", "required": false},
+    {"id": "netherdepthsupgrade:lava_glass", "required": false},
+    {"id": "bountifulfares:tinged_glass", "required": false}
+  ]
+}

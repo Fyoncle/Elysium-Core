@@ -48,6 +48,9 @@ dependencies {
     // EMI
     modCompileOnly "maven.modrinth:emi:${project.emiVersion}"
 
+    // Reliable Remover
+    modCompileOnly "maven.modrinth:pLxsKvNt:${project.reliableRemoverVersion}"
+
     // Mixin Squared (library)
     include(implementation(annotationProcessor("com.github.bawnorton.mixinsquared:mixinsquared-fabric:0.3.7-beta.1")))
 

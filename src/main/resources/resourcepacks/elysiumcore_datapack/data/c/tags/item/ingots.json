@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {"id": "advancednetherite:netherite_iron_ingot", "required": false},
+    {"id": "advancednetherite:netherite_gold_ingot", "required": false},
+    {"id": "advancednetherite:netherite_emerald_ingot", "required": false},
+    {"id": "advancednetherite:netherite_diamond_ingot", "required": false}
+  ]
+}

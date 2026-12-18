@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    {"id": "minecraft:straw_bed", "required": false},
+    {"id": "bountifulfares:coir_bed", "required": false}
+  ]
+}

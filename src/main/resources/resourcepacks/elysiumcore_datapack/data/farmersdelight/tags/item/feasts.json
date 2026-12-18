@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {"id": "rusticdelight:rice_roll_royale", "required": false},
+    {"id": "rusticdelight:bell_pepper_medley", "required": false},
+    {"id": "rusticdelight:pale_bell_pepper_medley", "required": false},
+    {"id": "rusticdelight:dark_bell_pepper_medley", "required": false}
+  ]
+}

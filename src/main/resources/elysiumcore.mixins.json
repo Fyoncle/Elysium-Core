@@ -23,6 +23,8 @@
     "compatibility.EnchantmentInsightsBookTrackerMixin",
     "compatibility.TideHookCullingFixMixin",
     "compatibility.IceologerRendererMixin",
+    "compatibility.EmiItemStackRenderMixin",
+    "compatibility.PenchantReliableRemoverMixin",
     "cosmetic.CustomIconMixin",
     "cosmetic.CustomMainMenuMixin",
     "cosmetic.CustomMainMenuLogoMixin",
@@ -30,12 +32,16 @@
     "cosmetic.CustomWindowTitleMixin",
     "cosmetic.RecipeBookPositionMixin",
     "cosmetic.CreateWorldLayoutMixin",
+    "cosmetic.LevelSummaryVersionMixin",
+    "cosmetic.WorldEntryColorMixin",
     "cosmetic.OptionsLayoutMixin",
     "cosmetic.CreditsLayoutMixin",
     "cosmetic.OptionListLayoutMixin",
+    "cosmetic.PauseMenuLayoutMixin",
     "cosmetic.EntityOutlineMixin",
     "cosmetic.EntityHeadHurtMixin",
-    "cosmetic.SkullHurtOverlayMixin"
+    "cosmetic.SkullHurtOverlayMixin",
+    "cosmetic.WorldPlayTimeShadowMixin"
   ],
   "injectors": {
     "defaultRequire": 1

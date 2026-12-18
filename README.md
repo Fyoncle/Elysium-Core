@@ -29,11 +29,15 @@ Most features can be toggled in the config using [Fzzy Config](https://modrinth.
 - [Eternal Nether](https://modrinth.com/mod/eternal-nether)
 - [Field Guide](https://modrinth.com/mod/field-guide)
 - [Grindy Elytras](https://modrinth.com/mod/grindy-elytras)
+- [Guarding](https://modrinth.com/mod/guarding)
 - [Held Item Info](https://modrinth.com/mod/held-item-info)
 - [InmisAddon](https://modrinth.com/mod/inmisaddon)
 - [Modern World Creation](https://modrinth.com/mod/modern-world-creation)
 - [More Delight](https://modrinth.com/mod/more-delight) & [Rustic Delight](https://modrinth.com/mod/rustic-delight)
 - [Particle Interactions](https://modrinth.com/mod/particle-interactions)
+- [Penchant](https://modrinth.com/mod/penchant)
+- [ReArm](https://modrinth.com/mod/rearm)
+- [Shield Expansion](https://modrinth.com/mod/shield-expansion)
 - [Simple Armor Hud](https://modrinth.com/mod/simple-armor-hud)
 - [Snow Pig](https://modrinth.com/mod/snowpig-fabric)
 - [Snow! Real Magic!](https://modrinth.com/mod/snow-real-magic)
@@ -43,9 +47,7 @@ Most features can be toggled in the config using [Fzzy Config](https://modrinth.
 - [Tide 2](https://modrinth.com/mod/tide)
 - [Tips](https://modrinth.com/mod/tips)
 - [Vanilla Backport](https://modrinth.com/mod/vanillabackport)
-- [Shield Expansion](https://modrinth.com/mod/shield-expansion)
-- [Guarding](https://modrinth.com/mod/guarding)
-- [ReArm](https://modrinth.com/mod/rearm)
+- [World Play Time](https://modrinth.com/mod/world-play-time)
 
 ### Optional Resource Packs:
 - [GUI Revision](https://modrinth.com/resourcepack/gui-revision)
@@ -65,7 +67,7 @@ Most features can be toggled in the config using [Fzzy Config](https://modrinth.
 | Main Menu | Elysium Days logo, Wiki and Discord buttons, Kinetic Hosting button, and a new panorama. |
 | Taskbar / Window | Elysium Days icon on the taskbar. |
 | Startup Screens | A RAM warning screen and a welcome screen. |
-| Create New World Screen | A rearranged layout, plus prettier banners for [Modern World Creation](https://modrinth.com/mod/modern-world-creation). |
+| Create World Screen | A rearranged layout, hidden world versions, better colors, better readability, plus prettier banners for [Modern World Creation](https://modrinth.com/mod/modern-world-creation). |
 | Inventory | A configurable position for the recipe book. |
 | GUI Layout | Centers most GUIs at GUI Scale 2 and 3. |
 | Outlines | A selection outline when looking at entities (armor stands, item frames, paintings, end crystals and cushions). |
@@ -89,6 +91,7 @@ Most features can be toggled in the config using [Fzzy Config](https://modrinth.
 | [Superb Steeds](https://modrinth.com/mod/superb-steeds) | Fix | Fixes the entity attributes issue [#9](https://github.com/MoriyaShiine/superb-steeds/issues/9). |
 | [Sortilege](https://modrinth.com/mod/sortilege) + [You're in Grave Danger](https://modrinth.com/mod/yigd) | Compat | Makes Sortilege's soulbound enchantment work with the grave mod. |
 | [Tips](https://modrinth.com/mod/tips) | Feature | Adds 1 secret tip. |
+| [Penchant](https://modrinth.com/mod/penchant) + [Reliable Remover](https://modrinth.com/mod/reliable-remover) | Compat | Hides enchantments removed by Reliable Remover from Penchant's enchanting table. |
 | [Bookshelf Inspector](https://modrinth.com/mod/bookshelf-inspector) + [Penchant](https://modrinth.com/mod/penchant) | Feature | Implements [#39](https://github.com/lukasabbe/bookshelf-inspector/issues/39), hiding book enchantment levels in favor of [Penchant](https://modrinth.com/mod/penchant). |
 | [Enchantment Insights](https://modrinth.com/mod/enchantment-insights) + [Penchant](https://modrinth.com/mod/penchant) | Feature | Implements [#34](https://github.com/Fuzss/enchantment-insights/issues/34), hiding book enchantment levels in favor of [Penchant](https://modrinth.com/mod/penchant). |
 | [Held Item Info](https://modrinth.com/mod/held-item-info) | Feature | Implements [#54](https://github.com/A5b84/held-item-info/issues/54), adding a vertical offset while mounted. Also hides book enchantment levels in favor of [Penchant](https://modrinth.com/mod/penchant). |
@@ -101,6 +104,9 @@ Most features can be toggled in the config using [Fzzy Config](https://modrinth.
 | [Better Mob Models](https://modrinth.com/resourcepack/better-mob-models) + [Darkest Ages Mobs + Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/darkest-ages-mobs-fresh-animations/files/all?page=1&pageSize=20&showAlphaFiles=hide) | Fix | Fixes a JEM issue with the Wither Skull when both packs are used. |
 | [Shield Expansion](https://modrinth.com/mod/shield-expansion) + [Guarding](https://modrinth.com/mod/guarding) + [ReArm](https://modrinth.com/mod/rearm) | Fix | Makes Shield Expansion's shields compatible with the enchantments from Guarding and ReArm. |
 | [Drodi's Illagers FA](https://modrinth.com/resourcepack/drodis-illagers-fresh-animation) + [Friends & Foes](https://modrinth.com/mod/friends-and-foes) | Fix | Removes the duplicate Iceologer that Drodi's pack adds, and applies Drodi's models and textures to the Friends & Foes Iceologer instead. |
+| [World Play Time](https://modrinth.com/mod/world-play-time) | Feature | Adds drop shadow to the world play time text for better readability. |
+| [Snowy Spirit](https://modrinth.com/mod/snowy-spirit) | Fix | Fixes an issue where the cookie variants flicker on recipe viewers such as [EMI](https://modrinth.com/mod/emi) |
+| Several Mods | Fix | Fixes many mods not properly utilizing tags |
 
 </details>
 <div align="center">

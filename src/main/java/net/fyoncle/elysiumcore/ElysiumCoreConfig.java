@@ -33,6 +33,8 @@ public class ElysiumCoreConfig extends Config {
         public boolean doEntityOutlines = true;
         public boolean doGlowingFlowers = true;
         public boolean doHeadHurtFlash = true;
+        public boolean doHideWorldVersion = true;
+        public boolean doWorldListColors = true;
         public int recipeButtonX = 0;
         public int recipeButtonY = 0;
     }
@@ -49,6 +51,8 @@ public class ElysiumCoreConfig extends Config {
         public boolean heldItemInfoHideBookEnchantLevels = true;
         public int heldItemInfoMountedVerticalOffset = 20;
         public boolean enchantmentInsightsHideBookEnchantLevels = true;
+        public boolean snowySpiritCookieRecipeViewerFix = true;
+        public boolean penchantHideBlockedEnchantments = true;
     }
 
     public static class State extends ConfigSection {

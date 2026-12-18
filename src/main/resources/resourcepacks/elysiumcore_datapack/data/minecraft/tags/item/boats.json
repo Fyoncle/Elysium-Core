@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {"id": "bountifulfares:walnut_boat", "required": false},
+    {"id": "bountifulfares:walnut_chest_boat", "required": false},
+    {"id": "bountifulfares:hoary_boat", "required": false},
+    {"id": "bountifulfares:hoary_chest_boat", "required": false}
+  ]
+}

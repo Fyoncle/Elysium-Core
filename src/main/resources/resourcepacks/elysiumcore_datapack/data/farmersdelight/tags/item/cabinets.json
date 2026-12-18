@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    {"id": "farmersdelight:walnut_cabinet", "required": false},
+    {"id": "farmersdelight:hoary_cabinet", "required": false}
+  ]
+}

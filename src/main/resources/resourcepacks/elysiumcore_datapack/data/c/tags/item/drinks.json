@@ -1,0 +1,105 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "rusticdelight:coffee",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:dark_coffee",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:milk_coffee",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:chocolate_coffee",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:honey_coffee",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:syrup_coffee",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:pumpkin_coffee",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:cherry_blossom_coffee",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:syrup",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:cooking_oil",
+      "required": false
+    },
+    {
+      "id": "bountifulfares:elderberry_wine_bottle",
+      "required": false
+    },
+    {
+      "id": "bountifulfares:lapisberry_wine_bottle",
+      "required": false
+    },
+    {
+      "id": "bountifulfares:apple_cider_cup",
+      "required": false
+    },
+    {
+      "id": "bountifulfares:plum_cider_cup",
+      "required": false
+    },
+    {
+      "id": "bountifulfares:hoary_cider_cup",
+      "required": false
+    },
+    {
+      "id": "bountifulfares:coconut_milk_bottle",
+      "required": false
+    },
+    {
+      "id": "bountifulfares:mead_bottle",
+      "required": false
+    },
+    {
+      "id": "bountifulfares:water_cup",
+      "required": false
+    },
+    {
+      "id": "bountifulfares:green_tea_cup",
+      "required": false
+    },
+    {
+      "id": "bountifulfares:black_tea_cup",
+      "required": false
+    },
+    {
+      "id": "bountifulfares:chamomile_tea_cup",
+      "required": false
+    },
+    {
+      "id": "bountifulfares:honeysuckle_tea_cup",
+      "required": false
+    },
+    {
+      "id": "bountifulfares:bellflower_tea_cup",
+      "required": false
+    },
+    {
+      "id": "bountifulfares:torchflower_tea_cup",
+      "required": false
+    },
+    {
+      "id": "bountifulfares:mistletoe_tea_cup",
+      "required": false
+    }
+  ]
+}

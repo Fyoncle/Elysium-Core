@@ -6,6 +6,8 @@
     "item:ecologics:moss_layer",
     "item:ecologics:pale_moss_layer",
     "item:choppersdelight:decorated_cutting_board",
-    "fluid:streamsreflowing:stream"
+    "fluid:streamsreflowing:stream",
+    "mob_effect:rearm:backstep_effect",
+    "mob_effect:rearm:dragon_breath"
   ]
 }
