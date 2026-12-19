@@ -79,7 +79,6 @@ public class ElysiumCoreClient implements ClientModInitializer {
             if (!ramWarningHandled) {
                 ramWarningHandled = true;
                 if (shouldShowRamWarning()) {
-                    welcomeHandled = true;
                     client.setScreen(new RamWarningMenu(client.currentScreen));
                     return;
                 }
