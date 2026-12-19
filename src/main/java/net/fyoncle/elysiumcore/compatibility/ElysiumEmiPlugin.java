@@ -5,6 +5,7 @@ import dev.emi.emi.api.EmiRegistry;
 import dev.emi.emi.api.recipe.EmiWorldInteractionRecipe;
 import dev.emi.emi.api.stack.EmiStack;
 import net.fyoncle.elysiumcore.ElysiumCoreClient;
+import net.fyoncle.elysiumcore.ElysiumCoreConfig;
 import net.minecraft.item.Item;
 import net.minecraft.item.Items;
 import net.minecraft.registry.Registries;
@@ -18,7 +19,8 @@ public class ElysiumEmiPlugin implements EmiPlugin {
 
         @Override
         public void register(EmiRegistry registry) {
-                if (!Registries.ITEM.containsId(TEARS_BOTTLE)) {
+                if (!ElysiumCoreConfig.config.compatibility.dimensionalTearsEmiRecipes
+                                || !Registries.ITEM.containsId(TEARS_BOTTLE)) {
                         return;
                 }
 

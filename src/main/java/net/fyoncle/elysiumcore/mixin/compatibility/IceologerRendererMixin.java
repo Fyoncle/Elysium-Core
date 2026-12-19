@@ -19,7 +19,8 @@ public class IceologerRendererMixin {
     @WrapOperation(method = "<init>", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/render/entity/EntityRendererFactory$Context;getPart(Lnet/minecraft/client/render/entity/model/EntityModelLayer;)Lnet/minecraft/client/model/ModelPart;"))
     private static ModelPart elysiumcore$wrapLayer(EntityRendererFactory.Context ctx, EntityModelLayer layer,
             Operation<ModelPart> original) {
-        if (!ElysiumCoreConfig.config.compatibility.turnFriendsAndFoesIceologerToDrodisIllagers) {
+        if (!ElysiumCoreClient.iceologerLayerRegistered
+                || !ElysiumCoreConfig.config.compatibility.turnFriendsAndFoesIceologerToDrodisIllagers) {
             return original.call(ctx, layer);
         }
         ModelPart root = original.call(ctx, ElysiumCoreClient.ICEOLOGER_REDIRECT);

@@ -34,11 +34,17 @@ public class ElysiumCoreClient implements ClientModInitializer {
     public static final EntityModelLayer ICEOLOGER_REDIRECT = new EntityModelLayer(
             Identifier.of("minecraft", "evoker2"), "main");
 
+    public static boolean iceologerLayerRegistered = false;
+
     @Override
     public void onInitializeClient() {
         ElysiumCoreConfig.init();
-        EntityModelLayerRegistry.registerModelLayer(
-                ICEOLOGER_REDIRECT, IllagerEntityModel::getTexturedModelData);
+        if (ElysiumCoreConfig.config.compatibility.turnFriendsAndFoesIceologerToDrodisIllagers
+                && FabricLoader.getInstance().isModLoaded("friendsandfoes")) {
+            EntityModelLayerRegistry.registerModelLayer(
+                    ICEOLOGER_REDIRECT, IllagerEntityModel::getTexturedModelData);
+            iceologerLayerRegistered = true;
+        }
         ClientLifecycleEvents.CLIENT_STARTED.register(client -> GingerbreadCookieVariants.register());
         registerStartupScreens();
         registerMainMenuLayout();

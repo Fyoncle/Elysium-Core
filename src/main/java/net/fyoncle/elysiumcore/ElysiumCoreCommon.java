@@ -21,6 +21,8 @@ public class ElysiumCoreCommon implements ModInitializer {
         if (!FabricLoader.getInstance().isModLoaded("dimensional_tears"))
             return;
         UseBlockCallback.EVENT.register((player, world, hand, hitResult) -> {
+            if (!ElysiumCoreConfig.config.compatibility.dimensionalTearsPortalWarning)
+                return ActionResult.PASS;
             if (!player.getStackInHand(hand).isOf(Items.FLINT_AND_STEEL))
                 return ActionResult.PASS;
             if (!world.getBlockState(hitResult.getBlockPos()).isOf(Blocks.OBSIDIAN))

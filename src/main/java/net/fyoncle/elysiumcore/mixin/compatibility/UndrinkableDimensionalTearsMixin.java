@@ -6,6 +6,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
+import net.fyoncle.elysiumcore.ElysiumCoreConfig;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.item.HoneyBottleItem;
 import net.minecraft.item.ItemStack;
@@ -22,6 +23,9 @@ public abstract class UndrinkableDimensionalTearsMixin {
             PlayerEntity user,
             Hand hand,
             CallbackInfoReturnable<TypedActionResult<ItemStack>> cir) {
+        if (!ElysiumCoreConfig.config.compatibility.undrinkableDimensionalTears)
+            return;
+
         ItemStack stack = user.getStackInHand(hand);
 
         if (stack.getItem().getClass().getName().equals(

@@ -5,6 +5,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
+import net.fyoncle.elysiumcore.ElysiumCoreConfig;
 import net.fyoncle.elysiumcore.compatibility.ContainerBreakState;
 
 // Fixing https://github.com/alvaro842/AsyncLocator-Refined/issues/13
@@ -13,7 +14,8 @@ public abstract class AsyncLocatorBreakFixMixin {
 
     @Inject(method = "explorationMapEnabled", at = @At("HEAD"), cancellable = true)
     private void elysiumcore$syncOnBreak(CallbackInfoReturnable<Boolean> cir) {
-        if (ContainerBreakState.isDropping()) {
+        if (ElysiumCoreConfig.config.compatibility.asyncLocatorBrokenChestMapFix
+                && ContainerBreakState.isDropping()) {
             cir.setReturnValue(false);
         }
     }

@@ -53,6 +53,11 @@ public class ElysiumCoreConfig extends Config {
         public boolean enchantmentInsightsHideBookEnchantLevels = true;
         public boolean snowySpiritCookieRecipeViewerFix = true;
         public boolean penchantHideBlockedEnchantments = true;
+        public boolean penchantReArmEnchantments = true;
+        public boolean undrinkableDimensionalTears = true;
+        public boolean dimensionalTearsPortalWarning = true;
+        public boolean dimensionalTearsEmiRecipes = true;
+        public boolean asyncLocatorBrokenChestMapFix = true;
     }
 
     public static class State extends ConfigSection {
