@@ -25,6 +25,7 @@
     "compatibility.IceologerRendererMixin",
     "compatibility.EmiItemStackRenderMixin",
     "compatibility.PenchantReliableRemoverMixin",
+    "compatibility.PenchantReArmMixin",
     "cosmetic.CustomIconMixin",
     "cosmetic.CustomMainMenuMixin",
     "cosmetic.CustomMainMenuLogoMixin",

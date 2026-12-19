@@ -1,5 +1,5 @@
 plugins {
-    id 'fabric-loom' version '1.17-SNAPSHOT'
+    id 'fabric-loom' version "${loom_version}"
     id 'maven-publish'
 }
 
@@ -53,6 +53,9 @@ dependencies {
 
     // Held Item Info
     modCompileOnly "maven.modrinth:held-item-info:${project.heldItemInfoVersion}"
+
+    // ReArm
+    modCompileOnly "maven.modrinth:NHzN2FGz:${project.reArmVersion}"
 
     // Mixin Squared (library)
     include(implementation(annotationProcessor("com.github.bawnorton.mixinsquared:mixinsquared-fabric:0.3.7-beta.1")))

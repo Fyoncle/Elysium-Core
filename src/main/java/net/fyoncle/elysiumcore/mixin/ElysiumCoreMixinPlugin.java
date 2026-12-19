@@ -32,7 +32,8 @@ public final class ElysiumCoreMixinPlugin implements IMixinConfigPlugin {
             Map.entry("cosmetic.BouncedHitboxMixin", List.of("bounced")),
             Map.entry("cosmetic.WorldPlayTimeShadowMixin", List.of("worldplaytime")),
             Map.entry("compatibility.EmiItemStackRenderMixin", List.of("emi", "snowyspirit")),
-            Map.entry("compatibility.PenchantReliableRemoverMixin", List.of("penchant", "reliable_remover")));
+            Map.entry("compatibility.PenchantReliableRemoverMixin", List.of("penchant", "reliable_remover")),
+            Map.entry("compatibility.PenchantReArmMixin", List.of("penchant", "rearm")));
 
     private String mixinPackagePrefix = "";
 
