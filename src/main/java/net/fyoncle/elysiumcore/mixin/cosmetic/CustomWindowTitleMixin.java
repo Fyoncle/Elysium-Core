@@ -14,8 +14,12 @@ public class CustomWindowTitleMixin {
 
     @ModifyReturnValue(method = "getWindowTitle", at = @At("RETURN"))
     private String elysiumcore$windowTitle(String original) {
-        return ElysiumCoreConfig.config.cosmetic.doCustomWindowTitle
+        if (!ElysiumCoreConfig.config.cosmetic.doCustomWindowTitle)
+            return original;
+
+        int suffix = original.indexOf(" - ");
+        return suffix < 0
                 ? Constants.Core.ELYSIUM_DAYS_WINDOW_TITLE
-                : original;
+                : Constants.Core.ELYSIUM_DAYS_WINDOW_TITLE + original.substring(suffix);
     }
 }

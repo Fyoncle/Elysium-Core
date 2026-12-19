@@ -6,10 +6,13 @@ import org.slf4j.LoggerFactory;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientLifecycleEvents;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
+import net.fabricmc.fabric.api.client.item.v1.ItemTooltipCallback;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry;
 import net.fabricmc.fabric.api.client.screen.v1.ScreenEvents;
 import net.fabricmc.fabric.api.event.Event;
+import net.fabricmc.loader.api.FabricLoader;
 import net.fyoncle.elysiumcore.client.GingerbreadCookieVariants;
+import net.fyoncle.elysiumcore.compatibility.EnchantmentInsightsTooltipState;
 import net.fyoncle.elysiumcore.custommenus.MainMenuLayout;
 import net.fyoncle.elysiumcore.custommenus.RamWarningMenu;
 import net.fyoncle.elysiumcore.custommenus.WelcomeMenu;
@@ -39,6 +42,16 @@ public class ElysiumCoreClient implements ClientModInitializer {
         ClientLifecycleEvents.CLIENT_STARTED.register(client -> GingerbreadCookieVariants.register());
         registerStartupScreens();
         registerMainMenuLayout();
+        registerEnchantmentInsightsReset();
+    }
+
+    private void registerEnchantmentInsightsReset() {
+        if (!FabricLoader.getInstance().isModLoaded("enchantmentinsights"))
+            return;
+        Identifier latePhase = Identifier.of(MOD_ID, "enchantment_insights_reset");
+        ItemTooltipCallback.EVENT.addPhaseOrdering(Event.DEFAULT_PHASE, latePhase);
+        ItemTooltipCallback.EVENT.register(latePhase,
+                (stack, context, type, lines) -> EnchantmentInsightsTooltipState.reset());
     }
 
     private void registerMainMenuLayout() {

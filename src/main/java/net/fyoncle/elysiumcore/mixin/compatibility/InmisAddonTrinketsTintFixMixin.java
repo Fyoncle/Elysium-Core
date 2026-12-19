@@ -1,6 +1,7 @@
 package net.fyoncle.elysiumcore.mixin.compatibility;
 
 import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.ModifyVariable;
 
@@ -15,7 +16,8 @@ import net.minecraft.registry.tag.ItemTags;
 @Mixin(value = TrinketBackpackRenderer.class, priority = 500)
 public abstract class InmisAddonTrinketsTintFixMixin {
 
-    private static final int DEFAULT_LEATHER_RGB = 9723195;
+    @Unique
+    private static final int DEFAULT_LEATHER_RGB = 0x945D3B;
 
     @ModifyVariable(method = "render", at = @At("HEAD"), argsOnly = true)
     private ItemStack elysiumcore$fixLeatherTint(ItemStack stack) {

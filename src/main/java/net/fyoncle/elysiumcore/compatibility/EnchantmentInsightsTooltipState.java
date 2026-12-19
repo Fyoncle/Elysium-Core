@@ -6,4 +6,8 @@ public final class EnchantmentInsightsTooltipState {
 
     private EnchantmentInsightsTooltipState() {
     }
+
+    public static void reset() {
+        holdingBook = false;
+    }
 }
