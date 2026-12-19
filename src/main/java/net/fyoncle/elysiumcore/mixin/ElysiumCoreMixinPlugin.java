@@ -13,6 +13,8 @@ import net.fabricmc.loader.api.FabricLoader;
 public final class ElysiumCoreMixinPlugin implements IMixinConfigPlugin {
 
     private static final Map<String, List<String>> REQUIRED_MODS = Map.ofEntries(
+            Map.entry("compatibility.AsyncLocatorBreakDropScattererMixin", List.of("asynclocator")),
+            Map.entry("compatibility.AsyncLocatorBreakFixMixin", List.of("asynclocator")),
             Map.entry("compatibility.WitherSkeletonHorseModifierMixin", List.of("eternalnether")),
             Map.entry("compatibility.SuperbSteedEntityAttributesFixMixin", List.of("superbsteeds")),
             Map.entry("compatibility.ParticleInteractionsFixMixin", List.of("eg_particle_interactions")),

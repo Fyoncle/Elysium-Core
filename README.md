@@ -73,6 +73,7 @@ Everything else is optional and only gets registered conditionally. Full list of
 | [Drodi's Illagers FA](https://modrinth.com/resourcepack/drodis-illagers-fresh-animation) + [Friends & Foes](https://modrinth.com/mod/friends-and-foes) | Fix | Removes the duplicate Iceologer that Drodi's pack adds, and applies Drodi's models and textures to the Friends & Foes Iceologer instead. |
 | [World Play Time](https://modrinth.com/mod/world-play-time) | Feature | Adds drop shadow to the world play time text for better readability. |
 | [Snowy Spirit](https://modrinth.com/mod/snowy-spirit) | Fix | Fixes an issue where the cookie variants flicker on recipe viewers such as [EMI](https://modrinth.com/mod/emi) |
+| [Async Locator Refined](https://modrinth.com/mod/async-locator-refined) | Fix | Fixes issue [#13](https://github.com/alvaro842/AsyncLocator-Refined/issues/13), falling back to default locator if a container was broken with a unloaded map in it. |
 | Several Mods | Fix | Fixes many mods not properly utilizing tags |
 
 </details>
