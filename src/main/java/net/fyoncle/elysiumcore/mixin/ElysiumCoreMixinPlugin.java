@@ -20,7 +20,6 @@ public final class ElysiumCoreMixinPlugin implements IMixinConfigPlugin {
             Map.entry("compatibility.ParticleInteractionsFixMixin", List.of("eg_particle_interactions")),
             Map.entry("compatibility.InmisAddonTrinketsTintFixMixin", List.of("inmis", "inmisaddon", "trinkets")),
             Map.entry("compatibility.UndrinkableDimensionalTearsMixin", List.of("dimensional_tears")),
-            Map.entry("compatibility.SimpleArmorHudHideTrinketsMixin", List.of("simple-armor-hud", "trinkets")),
             Map.entry("compatibility.TideHookCullingFixMixin", List.of("tide")),
             Map.entry("compatibility.IceologerRendererMixin", List.of("friendsandfoes")),
             Map.entry("compatibility.BookshelfInspectorNoEnchantLevelsMixin",
