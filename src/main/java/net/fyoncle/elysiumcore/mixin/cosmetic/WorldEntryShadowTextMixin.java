@@ -8,7 +8,7 @@ import net.fyoncle.elysiumcore.ElysiumCoreConfig;
 import net.minecraft.client.gui.screen.world.WorldListWidget;
 
 @Mixin(WorldListWidget.WorldEntry.class)
-public class WorldEntryColorMixin {
+public class WorldEntryShadowTextMixin {
 
     @ModifyArg(method = "render", index = 5, at = @At(value = "INVOKE", target = "Lnet/minecraft/client/gui/DrawContext;drawText(Lnet/minecraft/client/font/TextRenderer;Ljava/lang/String;IIIZ)I"))
     private boolean elysiumcore$shadowString(boolean shadow) {

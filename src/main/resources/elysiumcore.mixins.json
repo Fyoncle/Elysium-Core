@@ -35,7 +35,7 @@
     "cosmetic.RecipeBookPositionMixin",
     "cosmetic.CreateWorldLayoutMixin",
     "cosmetic.LevelSummaryVersionMixin",
-    "cosmetic.WorldEntryColorMixin",
+    "cosmetic.WorldEntryShadowTextMixin",
     "cosmetic.OptionsLayoutMixin",
     "cosmetic.CreditsLayoutMixin",
     "cosmetic.OptionListLayoutMixin",
