@@ -9,6 +9,8 @@
     "compatibility.UndrinkableDimensionalTearsMixin",
     "compatibility.AsyncLocatorBreakDropScattererMixin",
     "compatibility.AsyncLocatorBreakFixMixin",
+    "compatibility.PenchantReArmMixin",
+    "compatibility.PenchantReliableRemoverMixin",
     "accessor.AbstractBlockStateAccessor"
   ],
   "client": [
@@ -25,8 +27,6 @@
     "compatibility.TideHookCullingFixMixin",
     "compatibility.IceologerRendererMixin",
     "compatibility.EmiItemStackRenderMixin",
-    "compatibility.PenchantReliableRemoverMixin",
-    "compatibility.PenchantReArmMixin",
     "cosmetic.CustomIconMixin",
     "cosmetic.CustomMainMenuMixin",
     "cosmetic.CustomMainMenuLogoMixin",
