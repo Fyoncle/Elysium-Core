@@ -4,6 +4,10 @@
     {"id": "bountifulfares:walnut_boat", "required": false},
     {"id": "bountifulfares:walnut_chest_boat", "required": false},
     {"id": "bountifulfares:hoary_boat", "required": false},
-    {"id": "bountifulfares:hoary_chest_boat", "required": false}
+    {"id": "bountifulfares:hoary_chest_boat", "required": false},
+    {"id": "subterrous:rootwood_boat", "required": false},
+    {"id": "subterrous:rootwood_chest_boat", "required": false},
+    {"id": "subterrous:virid_boat", "required": false},
+    {"id": "subterrous:virid_chest_boat", "required": false}
   ]
 }

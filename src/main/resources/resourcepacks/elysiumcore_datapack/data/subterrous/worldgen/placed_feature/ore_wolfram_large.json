@@ -1,0 +1,27 @@
+{
+  "feature": "subterrous:ore_wolfram_large",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 0
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:very_biased_to_bottom",
+        "max_inclusive": {
+          "above_bottom": 30
+        },
+        "min_inclusive": {
+          "above_bottom": -10
+        }
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

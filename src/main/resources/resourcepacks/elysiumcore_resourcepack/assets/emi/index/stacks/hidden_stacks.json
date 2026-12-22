@@ -3,8 +3,6 @@
   "removed": [
     "item:moonlight:placeable_item",
     "item:moonlight:spawn_box",
-    "item:ecologics:moss_layer",
-    "item:ecologics:pale_moss_layer",
     "item:choppersdelight:decorated_cutting_board",
     "fluid:streamsreflowing:stream",
     "fluid:brewinandchewin:milk",

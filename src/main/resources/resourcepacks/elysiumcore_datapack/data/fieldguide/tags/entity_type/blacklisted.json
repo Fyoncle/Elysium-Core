@@ -18,10 +18,6 @@
       "required": false
     },
     {
-      "id": "ecologics:penguin",
-      "required": false
-    },
-    {
       "id": "creeperoverhaul:ocean_creeper",
       "required": false
     },

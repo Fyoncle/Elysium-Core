@@ -9,6 +9,18 @@
 		{
 			"id": "bountifulfares:chamomile_flowers",
 			"required": false
-		}
+		},
+	    {
+            "id": "subterrous:pink_azalea_lilies",
+            "required": false
+        },
+        {
+            "id": "subterrous:yellow_azalea_lilies",
+            "required": false
+        },
+        {
+            "id": "subterrous:white_azalea_lilies",
+            "required": false
+        }
 	]
 }
