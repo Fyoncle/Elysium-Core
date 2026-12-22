@@ -1,14 +1,23 @@
 {
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "endrem",
+        "friendsandfoes"
+      ]
+    }
+  ],
   "type": "datapatched:add_pools",
-  "targets": "friendsandfoes:entities/wildfire",
+  "targets": "friendsandfoes:entities/iceologer",
   "pools": [
     {
       "rolls": 1,
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "endrem:nether_eye",
-          "weight": 40,
+          "name": "endrem:cold_eye",
+          "weight": 20,
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -18,7 +27,7 @@
         },
         {
           "type": "minecraft:empty",
-          "weight": 60
+          "weight": 80
         }
       ]
     }
