@@ -1,8 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    {"id": "naturalist:azure_froglass_pane", "required": false},
-    {"id": "naturalist:verdant_froglass_pane", "required": false},
-    {"id": "naturalist:crimson_froglass_pane", "required": false}
-  ]
-}
