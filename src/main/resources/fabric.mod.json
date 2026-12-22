@@ -31,7 +31,6 @@
       "net.fyoncle.elysiumcore.compatibility.ElysiumEmiPlugin"
     ]
   },
-  "accessWidener": "elysiumcore.accesswidener",
   "mixins": [
     "elysiumcore.mixins.json"
   ],

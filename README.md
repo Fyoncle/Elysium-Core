@@ -76,19 +76,6 @@ Everything else is optional and only gets registered conditionally. Full list of
 | [Subterrous](https://modrinth.com/mod/subterrous) | Tweak | Disables Wolfram ore generation and makes their axolotl variants spawn alongside [More Axolotl Variants](https://modrinth.com/mod/mavm) ones |
 | Several Mods | Fix | Fixes many mods not properly utilizing tags |
 
-### ModernFix Backports
-
-Ported to Fabric 1.21.1 from [ModernFix](https://github.com/embeddedt/ModernFix) by embeddedt (LGPL-3.0), which [no longer supports Fabric](https://github.com/embeddedt/ModernFix/commit/9c4da7fa).
-
-| Backport | What it does | Upstream commits |
-|---|---|---|
-| Dynamic Resources fix | Keeps models injected by other mods (such as tool trim mods) from going missing. Active only with [ModernFix](https://modrinth.com/mod/modernfix) installed and `dynamic_resources` enabled. | [`4afcb0cf`](https://github.com/embeddedt/ModernFix/commit/4afcb0cf) |
-| Faster surface biome lookup | Precomputes biome data per chunk during surface building. | [`22915a91`](https://github.com/embeddedt/ModernFix/commit/22915a91), [`dc3c3790`](https://github.com/embeddedt/ModernFix/commit/dc3c3790), [`292a6aea`](https://github.com/embeddedt/ModernFix/commit/292a6aea) |
-| Faster block column access | Reads each column once and skips unneeded updates while building the surface. | [`dbe9acb3`](https://github.com/embeddedt/ModernFix/commit/dbe9acb3), [`c64ca2e5`](https://github.com/embeddedt/ModernFix/commit/c64ca2e5) |
-| Biome condition optimizer | Skips biome checks whose result is already known for the chunk. | [`a6c03e99`](https://github.com/embeddedt/ModernFix/commit/a6c03e99), [`f8d24252`](https://github.com/embeddedt/ModernFix/commit/f8d24252), [`8385b0dd`](https://github.com/embeddedt/ModernFix/commit/8385b0dd) |
-
-The surface optimizations work without ModernFix. They have no config option; disable them with the JVM argument `-Delysiumcore.surfaceOpt=false`.
-
 </details>
 <div align="center">
 
