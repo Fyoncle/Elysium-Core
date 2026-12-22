@@ -9,13 +9,20 @@
     "compatibility.UndrinkableDimensionalTearsMixin",
     "compatibility.AsyncLocatorBreakDropScattererMixin",
     "compatibility.AsyncLocatorBreakFixMixin",
-    "accessor.AbstractBlockStateAccessor"
+    "accessor.AbstractBlockStateAccessor",
+    "worldgen.BiomeConditionSourceMixin",
+    "worldgen.BiomeAccessAccessor",
+    "worldgen.NoiseChunkGeneratorMixin",
+    "worldgen.MaterialRulesContextMixin",
+    "worldgen.SurfaceBuilderMixin",
+    "worldgen.PalettedContainerMixin"
   ],
   "client": [
     "accessor.EntryListWidgetAccessor",
     "MixinClientPackSource",
     "ResourcePackPin",
     "compatibility.ParticleInteractionsFixMixin",
+    "compatibility.ModernFixInjectedModelsMixin",
     "compatibility.InmisAddonTrinketsTintFixMixin",
     "compatibility.BookshelfInspectorNoEnchantLevelsMixin",
     "compatibility.HeldItemInfoNoBookEnchantLevelsMixin",

@@ -1,4 +1,4 @@
-package net.fyoncle.elysiumcore;
+package net.fyoncle.elysiumcore.compatibility;
 
 public final class RecipeViewerState {
     private static boolean active;
