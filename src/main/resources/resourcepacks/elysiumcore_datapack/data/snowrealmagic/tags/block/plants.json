@@ -6,14 +6,6 @@
 		"#minecraft:tall_flowers",
         "#minecraft:saplings",
 		"minecraft:sweet_berry_bush",
-		"minecraft:dead_bush",
-		{
-			"id": "#c:mushrooms",
-			"required": false
-		},
-		{
-			"id": "#c:bushes",
-			"required": false
-		}
+		"minecraft:dead_bush"
 	]
 }
