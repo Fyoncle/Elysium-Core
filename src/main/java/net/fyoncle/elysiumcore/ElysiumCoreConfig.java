@@ -19,7 +19,6 @@ public class ElysiumCoreConfig extends Config {
     }
 
     public boolean registerElysiumCoreResourcePack = true;
-    public boolean registerElysiumCoreDataPack = true;
 
     public static class Cosmetic extends ConfigSection {
         public boolean doCustomTaskbarIcon = true;
@@ -31,7 +30,6 @@ public class ElysiumCoreConfig extends Config {
         public boolean doAffiliateButton = true;
         public boolean doCenteredScreens = true;
         public boolean doEntityOutlines = true;
-        public boolean doGlowingFlowers = true;
         public boolean doHeadHurtFlash = true;
         public boolean doHideWorldVersion = true;
         public boolean doWorldListColors = true;
@@ -41,8 +39,6 @@ public class ElysiumCoreConfig extends Config {
 
     public static class Compatibility extends ConfigSection {
         public boolean particleInteractionsZFightFix = true;
-        public boolean superbSteedsAttributesFix = true;
-        public boolean witherSkeletonHorseModifier = true;
         public boolean inmisAddonTrinketsTintFix = true;
         public boolean tideHookCullingFix = true;
         public boolean turnFriendsAndFoesIceologerToDrodisIllagers = true;
@@ -51,12 +47,7 @@ public class ElysiumCoreConfig extends Config {
         public int heldItemInfoMountedVerticalOffset = 20;
         public boolean enchantmentInsightsHideBookEnchantLevels = true;
         public boolean snowySpiritCookieRecipeViewerFix = true;
-        public boolean penchantHideBlockedEnchantments = true;
-        public boolean penchantReArmEnchantments = true;
-        public boolean undrinkableDimensionalTears = true;
-        public boolean dimensionalTearsPortalWarning = true;
         public boolean dimensionalTearsEmiRecipes = true;
-        public boolean asyncLocatorBrokenChestMapFix = true;
     }
 
     public static class State extends ConfigSection {

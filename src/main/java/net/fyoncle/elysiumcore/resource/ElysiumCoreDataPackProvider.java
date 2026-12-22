@@ -1,11 +1,11 @@
 package net.fyoncle.elysiumcore.resource;
 
-import static net.fyoncle.elysiumcore.ElysiumCoreClient.MOD_ID;
+import static net.fyoncle.elysiumcore.ElysiumCoreCommon.MOD_ID;
 
 import net.fabricmc.fabric.api.resource.ResourceManagerHelper;
 import net.fabricmc.fabric.api.resource.ResourcePackActivationType;
 import net.fabricmc.loader.api.FabricLoader;
-import net.fyoncle.elysiumcore.ElysiumCoreConfig;
+import net.fyoncle.elysiumcore.ElysiumCoreCommonConfig;
 import net.minecraft.text.Text;
 import net.minecraft.util.Identifier;
 
@@ -16,7 +16,7 @@ public final class ElysiumCoreDataPackProvider {
     }
 
     public static void register() {
-        if (!ElysiumCoreConfig.config.registerElysiumCoreDataPack)
+        if (!ElysiumCoreCommonConfig.config.registerElysiumCoreDataPack)
             return;
 
         FabricLoader.getInstance().getModContainer(MOD_ID).ifPresent(container -> ResourceManagerHelper

@@ -6,7 +6,7 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 import fuzs.eternalnether.world.entity.animal.horse.WitherSkeletonHorse;
-import net.fyoncle.elysiumcore.ElysiumCoreConfig;
+import net.fyoncle.elysiumcore.ElysiumCoreCommonConfig;
 import net.minecraft.entity.EntityType;
 import net.minecraft.entity.attribute.EntityAttributes;
 import net.minecraft.entity.mob.SkeletonHorseEntity;
@@ -21,7 +21,7 @@ public class WitherSkeletonHorseModifierMixin extends SkeletonHorseEntity {
 
     @Inject(at = @At("RETURN"), method = "initAttributes")
     public void initAttributes(Random random, CallbackInfo ci) {
-        if (!ElysiumCoreConfig.config.compatibility.witherSkeletonHorseModifier)
+        if (!ElysiumCoreCommonConfig.config.compatibility.witherSkeletonHorseModifier)
             return;
 
         this.getAttributeInstance(EntityAttributes.GENERIC_MAX_HEALTH).setBaseValue(32.0F);

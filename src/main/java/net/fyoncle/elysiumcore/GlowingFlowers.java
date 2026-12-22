@@ -15,7 +15,7 @@ public final class GlowingFlowers {
     }
 
     public static void apply() {
-        if (!ElysiumCoreConfig.config.cosmetic.doGlowingFlowers)
+        if (!ElysiumCoreCommonConfig.config.doGlowingFlowers)
             return;
 
         set(Blocks.TORCHFLOWER, s -> 12);

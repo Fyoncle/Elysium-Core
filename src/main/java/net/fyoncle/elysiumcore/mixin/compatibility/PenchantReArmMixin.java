@@ -7,7 +7,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import com.llamalad7.mixinextras.injector.ModifyReturnValue;
 
 import me.pajic.rearm.ReArm;
-import net.fyoncle.elysiumcore.ElysiumCoreConfig;
+import net.fyoncle.elysiumcore.ElysiumCoreCommonConfig;
 import net.minecraft.enchantment.Enchantment;
 import net.minecraft.enchantment.Enchantments;
 import net.minecraft.item.ItemStack;
@@ -22,7 +22,7 @@ public abstract class PenchantReArmMixin {
     private static boolean elysiumcore$applyReArmEnchantments(
             boolean original, ItemStack stack, RegistryEntry<Enchantment> enchantment) {
 
-        if (!ElysiumCoreConfig.config.compatibility.penchantReArmEnchantments)
+        if (!ElysiumCoreCommonConfig.config.compatibility.penchantReArmEnchantments)
             return original;
 
         var config = ReArm.CONFIG;

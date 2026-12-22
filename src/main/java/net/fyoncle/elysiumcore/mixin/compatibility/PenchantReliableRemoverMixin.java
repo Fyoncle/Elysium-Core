@@ -9,7 +9,7 @@ import com.evandev.reliable_remover.api.ReliableRemoverAPI;
 import com.llamalad7.mixinextras.injector.ModifyExpressionValue;
 import com.llamalad7.mixinextras.sugar.Local;
 
-import net.fyoncle.elysiumcore.ElysiumCoreConfig;
+import net.fyoncle.elysiumcore.ElysiumCoreCommonConfig;
 import net.minecraft.enchantment.Enchantment;
 import net.minecraft.item.ItemStack;
 import net.minecraft.registry.entry.RegistryEntry;
@@ -21,7 +21,7 @@ public abstract class PenchantReliableRemoverMixin {
             "method_7609" }, at = @At(value = "INVOKE", target = "Ljava/util/stream/Stream;filter(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;", ordinal = 0))
     private Stream<RegistryEntry<Enchantment>> elysiumcore$filterBlockedEnchantments(
             Stream<RegistryEntry<Enchantment>> enchantments, @Local ItemStack stack) {
-        if (!ElysiumCoreConfig.config.compatibility.penchantHideBlockedEnchantments)
+        if (!ElysiumCoreCommonConfig.config.compatibility.penchantHideBlockedEnchantments)
             return enchantments;
 
         return enchantments.filter(enchantment -> !ReliableRemoverAPI.isEnchantmentBlocked(stack, enchantment));

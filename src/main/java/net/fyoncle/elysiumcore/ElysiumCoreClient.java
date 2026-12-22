@@ -23,7 +23,7 @@ import net.minecraft.util.Identifier;
 
 public class ElysiumCoreClient implements ClientModInitializer {
 
-    public static final String MOD_ID = "elysiumcore";
+    public static final String MOD_ID = ElysiumCoreCommon.MOD_ID;
     public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
     private static final float MIN_RECOMMENDED_RAM = 5.0f;
