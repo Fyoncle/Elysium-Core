@@ -11,6 +11,7 @@
     "compatibility.AsyncLocatorBreakFixMixin",
     "compatibility.PenchantReArmMixin",
     "compatibility.PenchantReliableRemoverMixin",
+    "compatibility.FarmersKnivesItemSettingsMixin",
     "accessor.AbstractBlockStateAccessor"
   ],
   "client": [

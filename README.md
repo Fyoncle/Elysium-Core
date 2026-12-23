@@ -78,6 +78,7 @@ Everything else is optional and only gets registered conditionally. Full list of
 | [Exposure](https://modrinth.com/mod/exposure) | Compatibility | Adds support for Better Archeology brushes in photograph aging and displays the recipe in EMI. |
 | [Horseman](https://modrinth.com/mod/horseman) | Compatibility | Displays the copper horn crafting recipe in EMI. |
 | [Punchy!](https://modrinth.com/mod/punchy-fpa) | Compatibility | Adds compatibility for Better Archeology brushes, Supplementaries slingshots and lunch baskets, Farmer's Delight skillets, Horseman and It Takes a Pillage horns, and modded lantern physics. |
+| [Farmer's Knives](https://modrinth.com/mod/farmers-knives) | Fix | Fixes knives missing from the creative tab and restores fire resistance for Advanced Netherite knives on Fabric. |
 | Several Mods | Fix | Fixes many mods not properly utilizing tags |
 
 </details>

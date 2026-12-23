@@ -38,6 +38,9 @@ public class ElysiumCoreCommonConfig extends Config {
         public boolean undrinkableDimensionalTears = true;
         public boolean dimensionalTearsPortalWarning = true;
         public boolean asyncLocatorBrokenChestMapFix = true;
+
+        @RequiresAction(action = Action.RESTART)
+        public boolean farmersKnivesItemSettingsFix = true;
     }
 
     public static void init() {
