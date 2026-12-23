@@ -1,0 +1,34 @@
+{
+  "customGroups": [
+    {
+      "name": "elysiumcore_modded_knives",
+      "items": [
+        "moredelight:wooden_knife",
+        "moredelight:stone_knife",
+        "farmersknives:copper_knife",
+        "farmersknives:netherite_iron_knife",
+        "farmersknives:netherite_gold_knife",
+        "farmersknives:netherite_emerald_knife",
+        "farmersknives:netherite_diamond_knife"
+      ]
+    }
+  ],
+  "item": {
+    "elysiumcore_modded_knives": {
+      "kind": "SWORD",
+      "armKind": "SWORD",
+      "customAnimation": [
+        { "type": "attack", "var_1": "attack_1", "var_2": "attack_2" },
+        { "type": "mining_v2", "start": "new_mining_st_start", "looping": "new_mining_st_loop", "end": "new_mining_st_end" },
+        { "type": "useItem", "name": "throw_item" },
+        { "type": "inspect", "name": "new_inspect" },
+        { "type": "triggerable", "name": "sword_inspect_rework", "key": "G" },
+        { "type": "triggerable", "name": "sword_inspect_old", "key": "J" }
+      ],
+      "transforms": {
+        "right": { "scale": 1.1, "offZ": 0.052, "offY": 0.02 },
+        "left": { "scale": 1.1, "offZ": 0.052, "offY": 0.02 }
+      }
+    }
+  }
+}
