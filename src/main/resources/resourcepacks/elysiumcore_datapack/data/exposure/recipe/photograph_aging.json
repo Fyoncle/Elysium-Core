@@ -1,0 +1,23 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": ["exposure"]
+    }
+  ],
+  "type": "exposure:photograph_aging",
+  "photograph": {
+    "item": "exposure:photograph"
+  },
+  "ingredients": [
+    {
+      "tag": "exposure:photo_agers"
+    },
+    {
+      "tag": "c:tools/brush"
+    }
+  ],
+  "result": {
+    "id": "exposure:aged_photograph"
+  }
+}
