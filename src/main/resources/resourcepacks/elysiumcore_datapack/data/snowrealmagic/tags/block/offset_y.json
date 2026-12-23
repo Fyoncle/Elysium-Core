@@ -10,6 +10,10 @@
 			"id": "bountifulfares:chamomile_flowers",
 			"required": false
 		},
+		{
+			"id": "bountifulfares:purple_posies",
+			"required": false
+		},
 	    {
             "id": "subterrous:pink_azalea_lilies",
             "required": false
