@@ -1,0 +1,19 @@
+{
+  "id": "elysiumcore/modded_lanterns",
+  "requires_api": 3,
+  "kind": [
+    {
+      "as": "LANTERN",
+      "items": [
+        "subterrous:redstone_lantern",
+        "bountifulfares:feldspar_lantern",
+        "bountifulfares:mistletoe_lantern",
+        "ribbits:swamp_lantern",
+        "suppsquared:brass_lantern",
+        "suppsquared:copper_lantern",
+        "suppsquared:crimson_lantern",
+        "natures_spirit:*paper_lantern"
+      ]
+    }
+  ]
+}

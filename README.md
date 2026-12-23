@@ -77,6 +77,7 @@ Everything else is optional and only gets registered conditionally. Full list of
 | [NiftyCarts](https://modrinth.com/mod/niftycarts) | Compatibility | Adds seed drill support for crops from Farmer's Delight, Rustic Delight and Bountiful Fares. |
 | [Exposure](https://modrinth.com/mod/exposure) | Compatibility | Adds support for Better Archeology brushes in photograph aging and displays the recipe in EMI. |
 | [Horseman](https://modrinth.com/mod/horseman) | Compatibility | Displays the copper horn crafting recipe in EMI. |
+| [Punchy!](https://modrinth.com/mod/punchy-fpa) | Compatibility | Adds compatibility for Better Archeology brushes, Supplementaries slingshots and lunch baskets, Farmer's Delight skillets, Horseman and It Takes a Pillage horns, and modded lantern physics. |
 | Several Mods | Fix | Fixes many mods not properly utilizing tags |
 
 </details>

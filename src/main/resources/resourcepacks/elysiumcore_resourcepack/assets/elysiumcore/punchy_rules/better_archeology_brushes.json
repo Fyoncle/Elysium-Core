@@ -1,0 +1,11 @@
+{
+  "id": "elysiumcore/better_archeology_brushes",
+  "requires_api": 2,
+  "leave_to_minecraft": {
+    "items": [
+      "betterarcheology:iron_brush",
+      "betterarcheology:diamond_brush",
+      "betterarcheology:netherite_brush"
+    ]
+  }
+}

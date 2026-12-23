@@ -1,0 +1,16 @@
+{
+  "id": "elysiumcore/horn_display",
+  "requires_api": 3,
+  "item_display": [
+    {
+      "held": { "items": ["horseman:copper_horn"] },
+      "show": "horseman:copper_horn",
+      "when": "using_item"
+    },
+    {
+      "held": { "items": ["takesapillage:ravager_horn"] },
+      "show": "takesapillage:ravager_horn",
+      "when": "using_item"
+    }
+  ]
+}

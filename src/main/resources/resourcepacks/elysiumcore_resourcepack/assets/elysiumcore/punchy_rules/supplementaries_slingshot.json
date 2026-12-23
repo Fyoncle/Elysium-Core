@@ -1,0 +1,22 @@
+{
+  "id": "elysiumcore/supplementaries_slingshot",
+  "requires_api": 3,
+  "leave_hands_to_minecraft": [
+    {
+      "hand": "both",
+      "when": "using_main_hand",
+      "held": {
+        "hand": "main",
+        "items": ["supplementaries:slingshot"]
+      }
+    },
+    {
+      "hand": "both",
+      "when": "using_off_hand",
+      "held": {
+        "hand": "off",
+        "items": ["supplementaries:slingshot"]
+      }
+    }
+  ]
+}

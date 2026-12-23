@@ -1,0 +1,22 @@
+{
+  "id": "elysiumcore/lunch_basket",
+  "requires_api": 3,
+  "leave_hands_to_minecraft": [
+    {
+      "hand": "main",
+      "when": "using_main_hand",
+      "held": {
+        "hand": "main",
+        "items": ["supplementaries:lunch_basket"]
+      }
+    },
+    {
+      "hand": "off",
+      "when": "using_off_hand",
+      "held": {
+        "hand": "off",
+        "items": ["supplementaries:lunch_basket"]
+      }
+    }
+  ]
+}

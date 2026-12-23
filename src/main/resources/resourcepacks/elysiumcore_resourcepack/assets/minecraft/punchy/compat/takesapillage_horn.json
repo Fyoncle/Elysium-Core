@@ -1,0 +1,18 @@
+{
+  "itemSpecific": {
+    "takesapillage:ravager_horn": {
+      "kind": "INGREDIENT",
+      "customAnimation": [
+        { "type": "useItem", "name": "use_horn" },
+        { "type": "inspect", "name": "use_horn" }
+      ]
+    },
+    "horseman:copper_horn": {
+      "kind": "INGREDIENT",
+      "customAnimation": [
+        { "type": "useItem", "name": "use_horn" },
+        { "type": "inspect", "name": "use_horn" }
+      ]
+    }
+  }
+}
