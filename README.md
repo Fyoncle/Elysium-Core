@@ -74,6 +74,7 @@ Everything else is optional and only gets registered conditionally. Full list of
 | [Snowy Spirit](https://modrinth.com/mod/snowy-spirit) | Fix | Fixes an issue where the cookie variants flicker on recipe viewers such as [EMI](https://modrinth.com/mod/emi) |
 | [Async Locator Refined](https://modrinth.com/mod/async-locator-refined) | Fix | Fixes issue [#13](https://github.com/alvaro842/AsyncLocator-Refined/issues/13), falling back to default locator if a container was broken with a unloaded map in it. |
 | [Subterrous](https://modrinth.com/mod/subterrous) | Tweak | Disables Wolfram ore generation and makes their axolotl variants spawn alongside [More Axolotl Variants](https://modrinth.com/mod/mavm) ones |
+| [NiftyCarts](https://modrinth.com/mod/niftycarts) | Compatibility | Adds seed drill support for crops from Farmer's Delight, Rustic Delight and Bountiful Fares. |
 | Several Mods | Fix | Fixes many mods not properly utilizing tags |
 
 </details>

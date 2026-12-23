@@ -1,9 +1,6 @@
 {
   "filters": [
     {
-      "id": "bhar:saddle"
-    },
-    {
       "id": "rme:campfire_leather/rotten_flesh"
     }
   ]
