@@ -33,6 +33,7 @@ public class ElysiumCoreConfig extends Config {
         public boolean doHeadHurtFlash = true;
         public boolean doHideWorldVersion = true;
         public boolean doWorldListColors = true;
+        public boolean hidePaxiResourcePacks = true;
         public int recipeButtonX = 0;
         public int recipeButtonY = 0;
     }
@@ -48,6 +49,8 @@ public class ElysiumCoreConfig extends Config {
         public boolean enchantmentInsightsHideBookEnchantLevels = true;
         public boolean snowySpiritCookieRecipeViewerFix = true;
         public boolean dimensionalTearsEmiRecipes = true;
+        public boolean paxiExtraResourcePackOrderFix = true;
+        public boolean unchangedResourcePackReloadFix = true;
     }
 
     public static class State extends ConfigSection {

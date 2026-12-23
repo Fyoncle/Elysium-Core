@@ -57,6 +57,9 @@ dependencies {
     // ReArm
     modCompileOnly "maven.modrinth:NHzN2FGz:${project.reArmVersion}"
 
+    // Paxi
+    modCompileOnly "maven.modrinth:CU0PAyzb:${project.paxiVersion}"
+
     // Mixin Squared (library)
     include(implementation(annotationProcessor("com.github.bawnorton.mixinsquared:mixinsquared-fabric:0.3.7-beta.1")))
 

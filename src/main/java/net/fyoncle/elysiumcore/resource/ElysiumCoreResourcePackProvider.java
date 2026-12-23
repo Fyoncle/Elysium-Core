@@ -78,7 +78,7 @@ public final class ElysiumCoreResourcePackProvider implements ResourcePackProvid
             ResourcePackPosition position = new ResourcePackPosition(
                     true,
                     ResourcePackProfile.InsertionPosition.TOP,
-                    true);
+                    false);
 
             ResourcePackProfile pack = ResourcePackProfile.create(
                     info,

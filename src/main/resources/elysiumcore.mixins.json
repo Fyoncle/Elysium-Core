@@ -12,12 +12,14 @@
     "compatibility.PenchantReArmMixin",
     "compatibility.PenchantReliableRemoverMixin",
     "compatibility.FarmersKnivesItemSettingsMixin",
+    "compatibility.SolLibSignBlockEntityTypeMixin",
     "accessor.AbstractBlockStateAccessor"
   ],
   "client": [
-    "accessor.EntryListWidgetAccessor",
     "MixinClientPackSource",
-    "ResourcePackPin",
+    "accessor.EntryListWidgetAccessor",
+    "compatibility.UnchangedResourcePackReloadMixin",
+    "compatibility.PaxiExtraResourcePackOrderMixin",
     "compatibility.ParticleInteractionsFixMixin",
     "compatibility.InmisAddonTrinketsTintFixMixin",
     "compatibility.BookshelfInspectorNoEnchantLevelsMixin",
@@ -44,7 +46,8 @@
     "cosmetic.EntityOutlineMixin",
     "cosmetic.EntityHeadHurtMixin",
     "cosmetic.SkullHurtOverlayMixin",
-    "cosmetic.WorldPlayTimeShadowMixin"
+    "cosmetic.WorldPlayTimeShadowMixin",
+    "cosmetic.HidePaxiResourcePacksMixin"
   ],
   "injectors": {
     "defaultRequire": 1

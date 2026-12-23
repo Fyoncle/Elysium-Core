@@ -41,6 +41,9 @@ public class ElysiumCoreCommonConfig extends Config {
 
         @RequiresAction(action = Action.RESTART)
         public boolean farmersKnivesItemSettingsFix = true;
+
+        @RequiresAction(action = Action.RESTART)
+        public boolean solLibSignBlockEntityTypeFix = true;
     }
 
     public static void init() {
