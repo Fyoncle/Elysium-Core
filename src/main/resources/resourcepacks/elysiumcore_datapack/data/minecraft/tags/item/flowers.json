@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    {"id": "bountifulfares:purple_posies", "required": false},
+    {"id": "bountifulfares:flowering_spruce_leaves", "required": false}
+  ]
+}

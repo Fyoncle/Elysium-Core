@@ -1,73 +1,8 @@
 {
   "replace": false,
   "values": [
-    {
-      "id": "farmersdelight:tomato_seeds",
-      "required": false
-    },
-    {
-      "id": "farmersdelight:rice",
-      "required": false
-    },
-    {
-      "id": "farmersdelight:onion",
-      "required": false
-    },
-    {
-      "id": "farmersdelight:cabbage_seeds",
-      "required": false
-    },
-    {
-      "id": "rusticdelight:cotton_seeds",
-      "required": false
-    },
-    {
-      "id": "rusticdelight:bell_pepper_seeds",
-      "required": false
-    },
-    {
-      "id": "rusticdelight:pale_bell_pepper_seeds",
-      "required": false
-    },
-    {
-      "id": "rusticdelight:dark_bell_pepper_seeds",
-      "required": false
-    },
-    {
-      "id": "rusticdelight:coffee_beans",
-      "required": false
-    },
-    {
-      "id": "bountifulfares:leek_seeds",
-      "required": false
-    },
-    {
-      "id": "bountifulfares:maize_seeds",
-      "required": false
-    },
-    {
-      "id": "bountifulfares:turnip_seeds",
-      "required": false
-    },
-    {
-      "id": "bountifulfares:hoary_seeds",
-      "required": false
-    },
-    {
-      "id": "bountifulfares:spongekin_seeds",
-      "required": false
-    },
-    {
-      "id": "bountifulfares:scorchkin_seeds",
-      "required": false
-    },
-    {
-      "id": "bountifulfares:sweet_berry_pips",
-      "required": false
-    },
-    {
-      "id": "bountifulfares:tea_berries",
-      "required": false
-    }
+    {"id": "#c:seeds", "required": false},
+    {"id": "farmersdelight:onion", "required": false},
+    {"id": "bountifulfares:scorchkin_seeds", "required": false}
   ]
 }

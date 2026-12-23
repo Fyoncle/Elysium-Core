@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {"id": "natures_spirit:beach_grass", "required": false},
+    {"id": "natures_spirit:tall_beach_grass", "required": false},
+    {"id": "natures_spirit:frigid_grass", "required": false},
+    {"id": "natures_spirit:tall_frigid_grass", "required": false},
+    {"id": "natures_spirit:melic_grass", "required": false},
+    {"id": "natures_spirit:tall_melic_grass", "required": false},
+    {"id": "natures_spirit:oat_grass", "required": false},
+    {"id": "natures_spirit:tall_oat_grass", "required": false},
+    {"id": "natures_spirit:sedge_grass", "required": false},
+    {"id": "natures_spirit:tall_sedge_grass", "required": false},
+    {"id": "natures_spirit:scorched_grass", "required": false},
+    {"id": "natures_spirit:tall_scorched_grass", "required": false},
+    {"id": "natures_spirit:flaxen_fern", "required": false},
+    {"id": "natures_spirit:large_flaxen_fern", "required": false},
+    {"id": "natures_spirit:lush_fern", "required": false},
+    {"id": "natures_spirit:large_lush_fern", "required": false},
+    {"id": "minecraft:short_dry_grass", "required": false},
+    {"id": "minecraft:tall_dry_grass", "required": false},
+    {"id": "bountifulfares:saltgrass", "required": false},
+    {"id": "bountifulfares:dry_saltgrass", "required": false}
+  ]
+}
