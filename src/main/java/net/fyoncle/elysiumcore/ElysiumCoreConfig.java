@@ -1,5 +1,7 @@
 package net.fyoncle.elysiumcore;
 
+import me.fzzyhmstrs.fzzy_config.annotations.Action;
+import me.fzzyhmstrs.fzzy_config.annotations.RequiresAction;
 import me.fzzyhmstrs.fzzy_config.api.ConfigApiJava;
 import me.fzzyhmstrs.fzzy_config.api.RegisterType;
 import me.fzzyhmstrs.fzzy_config.config.Config;
@@ -42,7 +44,10 @@ public class ElysiumCoreConfig extends Config {
         public boolean particleInteractionsZFightFix = true;
         public boolean inmisAddonTrinketsTintFix = true;
         public boolean tideHookCullingFix = true;
+
+        @RequiresAction(action = Action.RESTART)
         public boolean turnFriendsAndFoesIceologerToDrodisIllagers = true;
+
         public boolean bookshelfInspectorHideEnchantLevels = true;
         public boolean heldItemInfoHideBookEnchantLevels = true;
         public int heldItemInfoMountedVerticalOffset = 20;

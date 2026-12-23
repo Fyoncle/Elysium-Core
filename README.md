@@ -81,6 +81,7 @@ Everything else is optional and only gets registered conditionally. Full list of
 | [Punchy!](https://modrinth.com/mod/punchy-fpa) | Compatibility | Adds compatibility for Better Archeology brushes, Supplementaries slingshots and lunch baskets, Farmer's Delight skillets, Horseman and It Takes a Pillage horns, and modded lantern physics. |
 | [Farmer's Knives](https://modrinth.com/mod/farmers-knives) | Fix | Fixes knives missing from the creative tab and restores fire resistance for Advanced Netherite knives on Fabric. |
 | [Paxi Extra](https://modrinth.com/mod/paxi-extra) | Fix | Fixes incorrect mod resource pack priority when using the `--user--` marker, restoring compatibility with resource packs such as Icons Compats. |
+| [Paxi Extra](https://modrinth.com/mod/paxi-extra) | Feature | Hides automatically managed resource packs from the selection screen while keeping them enabled. |
 | [SolLib](https://github.com/Lyof429/SolLib) | Fix | Fixes incorrect sign and hanging sign block entity validation, preventing repeated warnings and rendering compatibility issues with Optimised Block Entities. |
 | Several Mods | Fix | Fixes many mods not properly utilizing tags |
 
