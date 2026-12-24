@@ -83,7 +83,7 @@ Everything else is optional and only gets registered conditionally. Full list of
 | [Paxi Extra](https://modrinth.com/mod/paxi-extra) | Fix | Fixes incorrect mod resource pack priority when using the `--user--` marker, restoring compatibility with resource packs such as Icons Compats. |
 | [Paxi Extra](https://modrinth.com/mod/paxi-extra) | Feature | Hides automatically managed resource packs from the selection screen while keeping them enabled. |
 | [SolLib](https://github.com/Lyof429/SolLib) | Fix | Fixes incorrect sign and hanging sign block entity validation, preventing repeated warnings and rendering compatibility issues with Optimised Block Entities. |
-| [Streams Reflowing](https://modrinth.com/mod/streams-reflowing) + [Nature's Spirit](https://modrinth.com/mod/natures-spirit) | Compat | Uses pink sand and pink sandstone slab scenery along waterways in Drylands and Tropical Shores. |
+| [Streams Reflowing](https://modrinth.com/mod/streams-reflowing) + [Nature's Spirit](https://modrinth.com/mod/natures-spirit) | Compat | Generates pink sand and pink sandstone slab scenery in Drylands and Tropical Shores while preserving regular sandstone slab scenery on other beaches, also removes tropical trees. |
 | Several Mods | Fix | Fixes many mods not properly utilizing tags |
 
 </details>
