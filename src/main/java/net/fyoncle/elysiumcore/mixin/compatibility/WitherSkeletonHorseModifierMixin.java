@@ -5,7 +5,8 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-import fuzs.eternalnether.world.entity.animal.horse.WitherSkeletonHorse;
+import com.izofar.bygonenether.entity.WitherSkeletonHorse;
+
 import net.fyoncle.elysiumcore.ElysiumCoreCommonConfig;
 import net.minecraft.entity.EntityType;
 import net.minecraft.entity.attribute.EntityAttributes;
