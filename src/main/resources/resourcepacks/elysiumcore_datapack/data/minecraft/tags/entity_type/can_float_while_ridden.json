@@ -3,7 +3,7 @@
   "values": [
     "minecraft:skeleton_horse",
     {
-      "id": "eternalnether:wither_skeleton_horse",
+      "id": "bygonenether:wither_skeleton_horse",
       "required": false
     }
   ]

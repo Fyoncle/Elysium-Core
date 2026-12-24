@@ -30,14 +30,8 @@ dependencies {
     // Fzzy Config
     modImplementation "me.fzzyhmstrs:fzzy_config:${project.fzzyConfigVersion}"
 
-    // Eternal Nether
-    modCompileOnly "maven.modrinth:s6R4jmL8:${project.eternalNetherVersion}"
-
-    // Puzzles Lib
-    modCompileOnly "maven.modrinth:QAGBst4M:${project.puzzlesLibVersion}"
-
-    // Forge Config API Port
-    modCompileOnly "maven.modrinth:ohNO6lps:${forgeConfigApiPortVersion}"
+    // Bygone Nether
+    modCompileOnly "maven.modrinth:kt3BLgXB:${project.bygoneNetherVersion}"
 
     // Superb Steeds
     modCompileOnly "maven.modrinth:UIZkbR3j:${project.superbSteedsVersion}"

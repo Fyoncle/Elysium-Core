@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    {"id": "#supplementaries:column_shape_8x8", "required": false},
-    {"id": "eternalnether:withered_blackstone_wall", "required": false},
-    {"id": "eternalnether:cracked_withered_blackstone_wall", "required": false},
-    {"id": "eternalnether:warped_nether_brick_wall", "required": false}
-  ]
-}

@@ -4,9 +4,6 @@
     {"id": "suppsquared:daub_slab", "required": false},
     {"id": "suppsquared:daub_frame_slab", "required": false},
     {"id": "betterarcheology:cracked_mud_brick_slab", "required": false},
-    {"id": "eternalnether:withered_blackstone_slab", "required": false},
-    {"id": "eternalnether:cracked_withered_blackstone_slab", "required": false},
-    {"id": "eternalnether:warped_nether_brick_slab", "required": false},
     {"id": "gardens_of_the_dead:whistlecane_mosaic_slab", "required": false},
     {"id": "philipsruins:obsidian_brick_slab", "required": false},
     {"id": "natures_spirit:xeric_thatch_slab", "required": false}

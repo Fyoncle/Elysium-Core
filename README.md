@@ -53,8 +53,8 @@ Everything else is optional and only gets registered conditionally. Full list of
 | [Ender Dragon Revamp](https://www.curseforge.com/minecraft/texture-packs/ender-dragon-revamp) | Fix | Fixes texture inconsistencies in the resource pack. |
 | [Dimensional Tears](https://modrinth.com/mod/dimensional-tears) | Compat / Fix | Adds a warning message. Fixes the bottles still being drinkable regardless of the config, because they extend Honey Bottle. |
 | [Rustic Delight](https://modrinth.com/mod/rustic-delight) + [More Delight](https://modrinth.com/mod/more-delight) | Compat | Makes the two Delight addons work together. |
-| [Vanilla Backport](https://modrinth.com/mod/vanillabackport) + [Eternal Nether](https://modrinth.com/mod/eternal-nether) | Compat | Lets Skeleton Horses and Eternal Nether horses use Vanilla Backport's swimming horses feature. |
-| [Eternal Nether](https://modrinth.com/mod/eternal-nether) + [Superb Steeds](https://modrinth.com/mod/superb-steeds) | Fix | Rebalances Wither Skeleton Horses so they work better with Superb Steeds. |
+| [Vanilla Backport](https://modrinth.com/mod/vanillabackport) + [Bygone Nether](https://modrinth.com/mod/bygonenether) | Compat | Lets Skeleton Horses and Wither Skeleton Horses use Vanilla Backport's swimming horses feature. |
+| [Bygone Nether](https://modrinth.com/mod/bygonenether) + [Superb Steeds](https://modrinth.com/mod/superb-steeds) | Fix | Rebalances Wither Skeleton Horses so they work better with Superb Steeds. |
 | [Superb Steeds](https://modrinth.com/mod/superb-steeds) | Fix | Fixes the entity attributes issue [#9](https://github.com/MoriyaShiine/superb-steeds/issues/9). |
 | [Sortilege](https://modrinth.com/mod/sortilege) + [You're in Grave Danger](https://modrinth.com/mod/yigd) | Compat | Makes Sortilege's soulbound enchantment work with the grave mod. |
 | [Tips](https://modrinth.com/mod/tips) | Feature | Adds 1 secret tip. |
