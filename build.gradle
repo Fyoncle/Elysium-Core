@@ -13,12 +13,10 @@ base {
 repositories {
     // Modrinth Maven
     maven { url = "https://api.modrinth.com/maven" }
-    // Mixin Squared
-    maven { url = "https://maven.bawnorton.com/releases" }
-    // Sponge / Mixin
-    maven { url = "https://repo.spongepowered.org/repository/maven-public/" }
     // Fzzy Maven
     maven { url = "https://maven.fzzyhmstrs.me/" }
+    // Mixin Squared
+    maven { url = "https://maven.bawnorton.com/releases" }
 }
 
 dependencies {
@@ -59,6 +57,12 @@ dependencies {
 
     // Kiwi
     modCompileOnly "maven.modrinth:kiwi:${project.kiwiVersion}"
+
+    // Ping Wheel
+    modCompileOnly "maven.modrinth:QQXAdCzh:${project.pingWheelVersion}"
+
+    // Open Parties and Claims
+    modCompileOnly "maven.modrinth:gF3BGWvG:${project.openPartiesAndClaimsVersion}"
 
     // Mixin Squared (library)
     include(implementation(annotationProcessor("com.github.bawnorton.mixinsquared:mixinsquared-fabric:0.3.7-beta.1")))

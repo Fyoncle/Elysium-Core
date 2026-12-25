@@ -15,6 +15,7 @@
     "compatibility.PenchantReliableRemoverMixin",
     "compatibility.FarmersKnivesItemSettingsMixin",
     "compatibility.SolLibSignBlockEntityTypeMixin",
+    "compatibility.PingWheelPartyMixin",
     "accessor.AbstractBlockStateAccessor"
   ],
   "client": [

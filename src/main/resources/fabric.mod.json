@@ -29,6 +29,9 @@
     ],
     "emi": [
       "net.fyoncle.elysiumcore.compatibility.ElysiumEmiPlugin"
+    ],
+    "mixinsquared": [
+      "net.fyoncle.elysiumcore.compatibility.IcebergTooltipCanceller"
     ]
   },
   "mixins": [

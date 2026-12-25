@@ -48,6 +48,9 @@ public class ElysiumCoreConfig extends Config {
         @RequiresAction(action = Action.RESTART)
         public boolean turnFriendsAndFoesIceologerToDrodisIllagers = true;
 
+        @RequiresAction(action = Action.RESTART)
+        public boolean icebergTooltipIsolation = true;
+
         public boolean bookshelfInspectorHideEnchantLevels = true;
         public boolean heldItemInfoHideBookEnchantLevels = true;
         public int heldItemInfoMountedVerticalOffset = 20;
