@@ -54,6 +54,12 @@ dependencies {
     // Paxi
     modCompileOnly "maven.modrinth:CU0PAyzb:${project.paxiVersion}"
 
+    // Snow! Real Magic!
+    modCompileOnly "maven.modrinth:iJNje1E8:${project.snowRealMagicVersion}"
+
+    // Kiwi
+    modCompileOnly "maven.modrinth:kiwi:${project.kiwiVersion}"
+
     // Mixin Squared (library)
     include(implementation(annotationProcessor("com.github.bawnorton.mixinsquared:mixinsquared-fabric:0.3.7-beta.1")))
 

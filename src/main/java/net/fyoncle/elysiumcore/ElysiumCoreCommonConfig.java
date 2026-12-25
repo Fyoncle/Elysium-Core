@@ -31,6 +31,7 @@ public class ElysiumCoreCommonConfig extends Config {
     }
 
     public static class Compatibility extends ConfigSection {
+        public boolean snowUnderTrees = true;
         public boolean superbSteedsAttributesFix = true;
         public boolean witherSkeletonHorseModifier = true;
         public boolean penchantHideBlockedEnchantments = true;

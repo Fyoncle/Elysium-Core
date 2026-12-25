@@ -13,6 +13,8 @@ import net.fabricmc.loader.api.FabricLoader;
 public final class ElysiumCoreMixinPlugin implements IMixinConfigPlugin {
 
     private static final Map<String, List<String>> REQUIRED_MODS = Map.ofEntries(
+            Map.entry("compatibility.SnowUnderTreesGenerationMixin", List.of("snowrealmagic")),
+            Map.entry("compatibility.SnowUnderTreesWeatherMixin", List.of("snowrealmagic")),
             Map.entry("compatibility.AsyncLocatorBreakDropScattererMixin", List.of("asynclocator")),
             Map.entry("compatibility.AsyncLocatorBreakFixMixin", List.of("asynclocator")),
             Map.entry("compatibility.WitherSkeletonHorseModifierMixin", List.of("bygonenether")),

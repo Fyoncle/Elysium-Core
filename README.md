@@ -84,6 +84,7 @@ Everything else is optional and only gets registered conditionally. Full list of
 | [Paxi Extra](https://modrinth.com/mod/paxi-extra) | Feature | Hides automatically managed resource packs from the selection screen while keeping them enabled. |
 | [SolLib](https://github.com/Lyof429/SolLib) | Fix | Fixes incorrect sign and hanging sign block entity validation, preventing repeated warnings and rendering compatibility issues with Optimised Block Entities. |
 | [Streams Reflowing](https://modrinth.com/mod/streams-reflowing) + [Nature's Spirit](https://modrinth.com/mod/natures-spirit) | Compat | Generates pink sand and pink sandstone slab scenery in Drylands and Tropical Shores while preserving regular sandstone slab scenery on other beaches, also removes tropical trees. |
+| [Snow! Real Magic!](https://modrinth.com/mod/snow-real-magic) | Compat / Tweak | Adds snow under tree canopies during world generation and snowfall, using SRM's native snowlogging to preserve plants. Inspired by [Snow Under Trees](https://github.com/bl4ckscor3/SnowUnderTrees). |
 | Several Mods | Fix | Fixes many mods not properly utilizing tags |
 
 </details>
@@ -108,6 +109,7 @@ And credits to these mods for the ideas behind some features, all reimplemented 
 - [Entity Selection Outlines](https://modrinth.com/mod/entity-outlines)
 - [Heads Hurt Too!](https://modrinth.com/mod/heads-hurt-too)
 - [Glowing Torchflower](https://modrinth.com/mod/glowing-torchflower) and [Glowing Eyeblossom](https://modrinth.com/mod/glowing-eyeblossom)
+- [Snow Under Trees](https://github.com/bl4ckscor3/SnowUnderTrees)
 
 ***
 
