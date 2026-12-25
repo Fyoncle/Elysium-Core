@@ -1,5 +1,11 @@
 {
   "feature": "subterrous:ore_wolfram_small",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": ["subterrous"]
+    }
+  ],
   "placement": [
     {
       "type": "minecraft:count",

@@ -17,47 +17,46 @@ public final class ScreenCentering {
     private ScreenCentering() {
     }
 
-    public static final class State {
-        private ClickableWidget anchor;
-        private int anchorY;
+    public static int centeredTop(int header, int footer, int height) {
+        int space = footer - header - height;
+        if (space < 2 * MARGIN)
+            return header + Math.max(0, space / 2);
+        return header + Math.max(MARGIN, listPadding(space));
     }
 
-    public static void center(Screen screen, ThreePartsLayoutWidget layout, State state) {
+    public static int listPadding(int space) {
+        return Math.max(0, space / 2 - LIFT);
+    }
+
+    public static void center(Screen screen, ThreePartsLayoutWidget layout) {
         if (!ElysiumCoreConfig.config.cosmetic.doCenteredScreens)
             return;
 
-        int footerTop = screen.height - layout.getFooterHeight();
+        int footer = screen.height - layout.getFooterHeight();
         List<ClickableWidget> content = new ArrayList<>();
-        ClickableWidget anchor = null;
+        for (Element child : screen.children()) {
+            if (child instanceof ClickableWidget widget && widget.visible && widget.getY() < footer)
+                content.add(widget);
+        }
+        arrange(content, 0, footer, false);
+    }
+
+    public static void arrange(List<ClickableWidget> content, int header, int footer, boolean pause) {
+        if (content.isEmpty())
+            return;
         int top = Integer.MAX_VALUE;
         int bottom = Integer.MIN_VALUE;
-        for (Element child : screen.children()) {
-            if (child instanceof ClickableWidget widget && widget.visible && widget.getY() < footerTop) {
-                content.add(widget);
-                if (widget.getY() < top) {
-                    top = widget.getY();
-                    anchor = widget;
-                }
-                bottom = Math.max(bottom, widget.getY() + widget.getHeight());
-            }
+        for (ClickableWidget widget : content) {
+            top = Math.min(top, widget.getY());
+            bottom = Math.max(bottom, widget.getY() + widget.getHeight());
         }
-        if (anchor == null)
+        int height = bottom - top;
+        if (pause && height > footer - header)
             return;
-        if (anchor == state.anchor && anchor.getY() == state.anchorY)
+        int target = pause ? header + (footer - header - height) / 2 : centeredTop(header, footer, height);
+        if (target == top)
             return;
-
-        int blockHeight = bottom - top;
-        if (blockHeight + 2 * MARGIN >= footerTop)
-            return;
-
-        int target = Math.max(MARGIN, (footerTop - blockHeight) / 2 - LIFT);
-        int dy = target - top;
-        if (dy <= 0)
-            return;
-
         for (ClickableWidget widget : content)
-            widget.setY(widget.getY() + dy);
-        state.anchor = anchor;
-        state.anchorY = anchor.getY();
+            widget.setY(widget.getY() + target - top);
     }
 }

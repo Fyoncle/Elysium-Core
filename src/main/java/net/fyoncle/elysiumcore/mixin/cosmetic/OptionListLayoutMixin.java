@@ -9,6 +9,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 import net.fyoncle.elysiumcore.ElysiumCoreConfig;
 import net.fyoncle.elysiumcore.mixin.accessor.EntryListWidgetAccessor;
+import net.fyoncle.elysiumcore.utility.ScreenCentering;
 import net.minecraft.client.gui.screen.Screen;
 import net.minecraft.client.gui.screen.option.GameOptionsScreen;
 import net.minecraft.client.gui.widget.OptionListWidget;
@@ -16,9 +17,6 @@ import net.minecraft.text.Text;
 
 @Mixin(GameOptionsScreen.class)
 public abstract class OptionListLayoutMixin extends Screen {
-
-    @Unique
-    private static final int ELYSIUMCORE$LIFT = 12;
 
     @Shadow
     protected OptionListWidget body;
@@ -39,20 +37,18 @@ public abstract class OptionListLayoutMixin extends Screen {
 
     @Unique
     private void elysiumcore$centerList() {
-        if (this.body == null)
+        if (this.body == null || !ElysiumCoreConfig.config.cosmetic.doCenteredScreens)
             return;
 
         EntryListWidgetAccessor list = (EntryListWidgetAccessor) (Object) this.body;
         list.elysiumcore$setHeaderHeight(0);
-        if (!ElysiumCoreConfig.config.cosmetic.doCenteredScreens)
-            return;
 
         int content = list.elysiumcore$getMaxPosition();
         int viewport = this.body.getHeight() - 4;
         if (content >= viewport)
             return;
 
-        int pad = Math.max(0, (viewport - content) / 2 - ELYSIUMCORE$LIFT);
+        int pad = ScreenCentering.listPadding(viewport - content);
         list.elysiumcore$setHeaderHeight(pad);
         this.body.setScrollAmount(0);
     }

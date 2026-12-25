@@ -1,5 +1,6 @@
 package net.fyoncle.elysiumcore.custommenus;
 
+import java.util.ArrayList;
 import java.util.List;
 
 import net.fabricmc.fabric.api.client.screen.v1.Screens;
@@ -40,20 +41,75 @@ public final class MainMenuLayout {
 
     public static void apply(Screen screen) {
         ElysiumCoreConfig.Cosmetic cfg = ElysiumCoreConfig.config.cosmetic;
-        if (cfg.doCustomMainMenu && cfg.doCustomMainMenuButtons)
-            addLinkButtons(screen);
+        if (!cfg.doCustomMainMenu) {
+            if (screen instanceof LogoHost host)
+                host.elysiumcore$setLogo(null);
+            return;
+        }
 
-        if (cfg.doCustomMainMenu && cfg.doAffiliateButton)
-            addAffiliateRow(screen);
+        List<ClickableWidget> widgets = new ArrayList<>();
+        ButtonWidget first = null, multiplayer = null, options = null, quit = null;
+        for (Element child : screen.children()) {
+            if (!(child instanceof ClickableWidget widget) || !widget.visible)
+                continue;
+            widgets.add(widget);
+            if (widget instanceof ButtonWidget button
+                    && button.getMessage().getContent() instanceof TranslatableTextContent text) {
+                switch (text.getKey()) {
+                    case "menu.singleplayer" -> first = button;
+                    case "menu.multiplayer" -> multiplayer = button;
+                    case "menu.options" -> options = button;
+                    case "menu.quit" -> quit = button;
+                }
+            }
+        }
 
+        int top = first == null ? screen.height / 4 + 48 : first.getY();
+        if (first != null && options != null && quit != null) {
+            ButtonWidget anchor = multiplayer == null ? first : multiplayer;
+            top = arrange(screen, widgets, top, anchor, options, quit, cfg);
+        }
         if (screen instanceof LogoHost host)
-            host.elysiumcore$setLogo(cfg.doCustomMainMenu && cfg.doCustomMainMenuLogo ? centerMenu(screen) : null);
+            host.elysiumcore$setLogo(cfg.doCustomMainMenuLogo ? LogoBounds.above(top) : null);
+        if (cfg.doCustomMainMenuButtons)
+            addLinkButtons(screen, options, quit);
     }
 
-    private static void addLinkButtons(Screen screen) {
-        ButtonWidget options = find(screen, "menu.options");
-        ButtonWidget quit = find(screen, "menu.quit");
+    private static int arrange(Screen screen, List<ClickableWidget> widgets, int top, ButtonWidget anchor,
+            ButtonWidget options, ButtonWidget quit, ElysiumCoreConfig.Cosmetic cfg) {
+        int anchorY = anchor.getY();
+        int last = Math.max(options.getY(), quit.getY());
+        int bottom = Math.max(options.getY() + options.getHeight(), quit.getY() + quit.getHeight());
+        if (anchorY < top || anchorY >= last)
+            return top;
 
+        int step = anchor.getHeight() + MainMenu.ROW_GAP;
+        int lift = Math.max(0, bottom + step + MainMenu.BOTTOM_MARGIN - screen.height);
+        boolean affiliate = cfg.doAffiliateButton && (lift == 0 || top - lift >= MainMenu.AFFILIATE_MIN_TOP);
+        int dy = affiliate ? -lift : 0;
+        if (cfg.doCustomMainMenuLogo)
+            dy += LogoBounds.offset(top + dy, bottom + dy + (affiliate ? step : 0), screen.height);
+
+        int padding = MainMenu.ICON_SIZE + MainMenu.ICON_GAP;
+        int left = Math.min(anchor.getX(), options.getX()) - padding;
+        int right = Math.max(anchor.getX() + anchor.getWidth(), quit.getX() + quit.getWidth()) + padding;
+        for (ClickableWidget widget : widgets) {
+            int y = widget.getY();
+            if (y < top || y > last || widget.getX() < left || widget.getX() + widget.getWidth() > right)
+                continue;
+            if (y == last || widget.getHeight() == anchor.getHeight())
+                widget.setY(y + dy + (affiliate && y > anchorY ? step : 0));
+        }
+        if (affiliate) {
+            add(screen, ButtonWidget.builder(Text.translatable("elysiumcore.affiliate"),
+                    b -> ConfirmLinkScreen.open(screen, Constants.Links.AFFILIATE_LINK))
+                    .dimensions(anchor.getX(), anchorY + dy + step, anchor.getWidth(), anchor.getHeight())
+                    .build());
+        }
+        return top + dy;
+    }
+
+    private static void addLinkButtons(Screen screen, ButtonWidget options, ButtonWidget quit) {
         if (options != null) {
             int x = options.getX() - 2 * (MainMenu.ICON_GAP + MainMenu.ICON_SIZE);
             addLinkButton(screen, x, options.getY(),
@@ -66,88 +122,6 @@ public final class MainMenuLayout {
                     Textures.DISCORD_BUTTON_UNFOCUSED_TEXTURE, Textures.DISCORD_BUTTON_FOCUSED_TEXTURE,
                     Constants.Links.DISCORD_LINK, "elysiumcore.tooltip.discord");
         }
-    }
-
-    private static void addAffiliateRow(Screen screen) {
-        ButtonWidget singleplayer = find(screen, "menu.singleplayer");
-        ButtonWidget anchor = find(screen, "menu.multiplayer");
-        ButtonWidget options = find(screen, "menu.options");
-        ButtonWidget quit = find(screen, "menu.quit");
-        if (anchor == null)
-            anchor = singleplayer;
-        if (singleplayer == null || anchor == null || options == null || quit == null)
-            return;
-
-        int step = anchor.getHeight() + MainMenu.ROW_GAP;
-        int firstY = singleplayer.getY();
-        int anchorY = anchor.getY();
-        int lastRowY = Math.max(options.getY(), quit.getY());
-        int bottomAfter = Math.max(options.getY() + options.getHeight(), quit.getY() + quit.getHeight()) + step;
-
-        int shiftUp = 0;
-        int deficit = bottomAfter - (screen.height - MainMenu.BOTTOM_MARGIN);
-        if (deficit > 0) {
-            if (firstY - deficit < MainMenu.AFFILIATE_MIN_TOP)
-                return;
-            shiftUp = deficit;
-        }
-
-        shift(screen, anchorY + 1, lastRowY, step);
-        shift(screen, firstY, lastRowY + step, -shiftUp);
-
-        ButtonWidget button = ButtonWidget.builder(Text.translatable("elysiumcore.affiliate"),
-                b -> ConfirmLinkScreen.open(screen, Constants.Links.AFFILIATE_LINK))
-                .dimensions(anchor.getX(), anchorY - shiftUp + step, anchor.getWidth(), anchor.getHeight())
-                .build();
-        add(screen, button);
-    }
-
-    private static LogoBounds centerMenu(Screen screen) {
-        ButtonWidget singleplayer = find(screen, "menu.singleplayer");
-        ButtonWidget options = find(screen, "menu.options");
-        ButtonWidget quit = find(screen, "menu.quit");
-        int blockTop = singleplayer == null ? screen.height / 4 + 48 : singleplayer.getY();
-        LogoBounds best = LogoBounds.above(blockTop);
-        if (singleplayer == null || options == null || quit == null)
-            return best;
-
-        int bottom = Math.max(options.getY() + options.getHeight(), quit.getY() + quit.getHeight());
-        int maxDy = screen.height - MainMenu.BOTTOM_MARGIN - bottom;
-        int bestDy = 0;
-        int bestDiff = Integer.MAX_VALUE;
-        for (int dy = 0; dy <= maxDy; dy++) {
-            LogoBounds logo = LogoBounds.above(blockTop + dy);
-            int target = (int) ((screen.height - (bottom + dy - logo.y())) * MainMenu.TOP_BIAS);
-            int diff = Math.abs(logo.y() - target);
-            if (diff < bestDiff) {
-                best = logo;
-                bestDiff = diff;
-                bestDy = dy;
-            }
-        }
-        shift(screen, blockTop, bottom - 1, bestDy);
-        return best;
-    }
-
-    private static void shift(Screen screen, int minY, int maxY, int dy) {
-        if (dy == 0)
-            return;
-        for (Element child : screen.children()) {
-            if (child instanceof ClickableWidget widget && widget.getY() >= minY && widget.getY() <= maxY) {
-                widget.setY(widget.getY() + dy);
-            }
-        }
-    }
-
-    private static ButtonWidget find(Screen screen, String translationKey) {
-        for (Element child : screen.children()) {
-            if (child instanceof ButtonWidget button
-                    && button.getMessage().getContent() instanceof TranslatableTextContent content
-                    && content.getKey().equals(translationKey)) {
-                return button;
-            }
-        }
-        return null;
     }
 
     private static void addLinkButton(Screen screen, int x, int y, Identifier unfocused, Identifier focused,

@@ -12,6 +12,7 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 import net.fyoncle.elysiumcore.ElysiumCoreConfig;
+import net.fyoncle.elysiumcore.utility.ScreenCentering;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.Element;
 import net.minecraft.client.gui.screen.GameMenuScreen;
@@ -55,25 +56,14 @@ public abstract class PauseMenuLayoutMixin extends Screen {
             return;
 
         List<ClickableWidget> content = new ArrayList<>();
-        int top = Integer.MAX_VALUE;
-        int bottom = Integer.MIN_VALUE;
+        // Mods such as Field Guide attach buttons outside the vanilla grid.
         for (Element child : this.children()) {
-            if (child instanceof ClickableWidget widget && !(widget instanceof AbstractTextWidget) && widget.visible) {
-                int middle = widget.getY() + widget.getHeight() / 2;
-                if (middle < this.height / 10 || middle > this.height * 9 / 10)
-                    continue;
+            if (!(child instanceof ClickableWidget widget) || !widget.visible || widget instanceof AbstractTextWidget)
+                continue;
+            int middle = widget.getY() + widget.getHeight() / 2;
+            if (middle >= this.height / 10 && middle <= this.height * 9 / 10)
                 content.add(widget);
-                top = Math.min(top, widget.getY());
-                bottom = Math.max(bottom, widget.getY() + widget.getHeight());
-            }
         }
-        if (content.isEmpty())
-            return;
-
-        int dy = (this.height - (bottom - top)) / 2 - top;
-        if (dy == 0)
-            return;
-        for (ClickableWidget widget : content)
-            widget.setY(widget.getY() + dy);
+        ScreenCentering.arrange(content, 0, this.height, true);
     }
 }

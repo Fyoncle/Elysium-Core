@@ -41,6 +41,7 @@ public final class ElysiumCoreMixinPlugin implements IMixinConfigPlugin {
             Map.entry("compatibility.PaxiExtraResourcePackOrderMixin", List.of("paxi", "paxiextra")),
             Map.entry("compatibility.SolLibSignBlockEntityTypeMixin", List.of("sollib")),
             Map.entry("compatibility.PingWheelPartyMixin", List.of("pingwheel", "openpartiesandclaims")),
+            Map.entry("compatibility.VanillaBackportHorseSwimmingMixin", List.of("vanillabackport")),
             Map.entry("cosmetic.HidePaxiResourcePacksMixin", List.of("paxi", "paxiextra")));
 
     private String mixinPackagePrefix = "";

@@ -16,6 +16,7 @@
     "compatibility.FarmersKnivesItemSettingsMixin",
     "compatibility.SolLibSignBlockEntityTypeMixin",
     "compatibility.PingWheelPartyMixin",
+    "compatibility.VanillaBackportHorseSwimmingMixin",
     "accessor.AbstractBlockStateAccessor"
   ],
   "client": [

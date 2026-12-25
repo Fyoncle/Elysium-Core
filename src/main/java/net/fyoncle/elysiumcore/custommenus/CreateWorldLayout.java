@@ -5,6 +5,7 @@ import java.util.Arrays;
 import java.util.List;
 import java.util.function.Consumer;
 
+import net.fyoncle.elysiumcore.utility.ScreenCentering;
 import net.minecraft.client.gui.Element;
 import net.minecraft.client.gui.tab.Tab;
 import net.minecraft.client.gui.widget.ClickableWidget;
@@ -19,16 +20,13 @@ public final class CreateWorldLayout {
     private static final int ROW_WIDTH = 308;
     private static final int GAP = 8;
     private static final int MARGIN = 4;
-    private static final int LIFT = 12;
 
     private final List<ClickableWidget> actions = new ArrayList<>();
-    private boolean customLayout;
     private Tab lastTab;
 
     public Tab[] prepare(Tab[] tabs, Consumer<ClickableWidget> add, int width, int height, boolean enabled) {
         invalidate();
         actions.clear();
-        customLayout = enabled;
         if (!enabled || width < ROW_WIDTH + 2 * MARGIN || height < 240
                 || Arrays.stream(tabs).noneMatch(tab -> GAME.equals(key(tab.getTitle()))))
             return tabs;
@@ -62,7 +60,7 @@ public final class CreateWorldLayout {
     }
 
     public void update(Tab tab, List<? extends Element> children, int width, int header, int footer, boolean center) {
-        if (tab == lastTab || (!center && !customLayout))
+        if (tab == lastTab || (!center && actions.isEmpty()))
             return;
         lastTab = tab;
         for (ClickableWidget action : actions)
@@ -74,7 +72,7 @@ public final class CreateWorldLayout {
         for (Element child : children) {
             if (!(child instanceof ClickableWidget widget) || !widget.visible)
                 continue;
-            if (customLayout && EXPERIMENTS.equals(key(widget.getMessage()))) {
+            if (!actions.isEmpty() && EXPERIMENTS.equals(key(widget.getMessage()))) {
                 widget.visible = false;
                 widget.active = false;
                 continue;
@@ -83,39 +81,33 @@ public final class CreateWorldLayout {
                 content.add(widget);
         }
 
-        int top = content.stream().mapToInt(ClickableWidget::getY).min().orElse(header);
-        int bottom = content.stream().mapToInt(widget -> widget.getY() + widget.getHeight()).max().orElse(top);
         boolean showActions = !actions.isEmpty() && GAME.equals(key(tab.getTitle()));
         if (showActions)
-            bottom = placeActions(content, width, bottom + GAP);
-
-        if (center || (showActions && bottom > footer - MARGIN)) {
-            int dy = targetTop(header, footer, bottom - top, center) - top;
-            for (ClickableWidget widget : content)
-                widget.setY(widget.getY() + dy);
-        }
+            placeActions(content, width, header, footer, center);
+        if (center)
+            ScreenCentering.arrange(content, header, footer, false);
     }
 
-    private int placeActions(List<ClickableWidget> content, int width, int y) {
+    private void placeActions(List<ClickableWidget> content, int width, int header, int footer, boolean center) {
+        int bottom = content.stream().mapToInt(widget -> widget.getY() + widget.getHeight()).max().orElse(header);
+        int y = bottom + GAP;
+        if (!center) {
+            int height = actions.stream().mapToInt(ClickableWidget::getHeight).max().orElse(0);
+            int top = content.stream().mapToInt(ClickableWidget::getY).min().orElse(header);
+            int lift = Math.clamp(y + height + MARGIN - footer, 0, top - header);
+            for (ClickableWidget widget : content)
+                widget.setY(widget.getY() - lift);
+            y -= lift;
+        }
         int buttonWidth = (ROW_WIDTH - GAP) / 2;
         int x = (width - ROW_WIDTH) / 2;
-        int bottom = y;
         for (ClickableWidget action : actions) {
             action.setWidth(buttonWidth);
             action.setPosition(x, y);
             action.visible = true;
             content.add(action);
-            bottom = Math.max(bottom, y + action.getHeight());
             x += buttonWidth + GAP;
         }
-        return bottom;
-    }
-
-    static int targetTop(int header, int footer, int height, boolean center) {
-        int space = footer - header - height;
-        if (space < 2 * MARGIN)
-            return header + Math.max(0, space / 2);
-        return center ? header + Math.max(MARGIN, space / 2 - LIFT) : footer - height - MARGIN;
     }
 
     private static String key(Text text) {

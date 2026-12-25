@@ -87,6 +87,7 @@ Everything else is optional and only gets registered conditionally. Full list of
 | [Snow! Real Magic!](https://modrinth.com/mod/snow-real-magic) | Compat / Tweak | Adds snow under tree canopies during world generation and snowfall, using SRM's native snowlogging to preserve plants. Inspired by [Snow Under Trees](https://github.com/bl4ckscor3/SnowUnderTrees). |
 | [Iceberg](https://modrinth.com/mod/iceberg) + [Item Highlighter](https://modrinth.com/mod/item-highlighter) | Compat | Disables Iceberg's unnecessary tooltip rendering hooks while preserving new-item highlighting, avoiding interference with other tooltip mods. |
 | [Ping Wheel](https://modrinth.com/mod/ping-wheel) + [Open Parties and Claims](https://modrinth.com/mod/open-parties-and-claims) | Compat | Restricts pings to the sender, their party members and their Simple Voice Chat group members, preventing public broadcasts. |
+| [Vanilla Backport](https://modrinth.com/mod/vanillabackport) | Compat / Fix | Allows floating mounts to swim without riders and prevents involuntary underwater dismounting. |
 | Several Mods | Fix | Fixes many mods not properly utilizing tags |
 
 </details>
