@@ -17,7 +17,6 @@
     "compatibility.PingWheelPartyMixin",
     "compatibility.ClassicFarlandsPrecisionMixin",
     "compatibility.ClassicFarlandsC2MEPerlinMixin",
-    "compatibility.DramaticDoorsEveryCompatMixin",
     "accessor.AbstractBlockStateAccessor",
     "accessor.PerlinNoiseSamplerInvoker"
   ],

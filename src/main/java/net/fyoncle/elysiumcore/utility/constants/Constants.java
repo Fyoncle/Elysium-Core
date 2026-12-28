@@ -29,13 +29,6 @@ public class Constants {
         public static final int AFFILIATE_MIN_TOP = 80;
     }
 
-    public static class Links {
-        public static final String DISCORD_LINK = "https://discord.gg/WFpDr7zY8Z";
-        public static final String WIKI_LINK = "https://wiki.fyoncle.com/Elysium-Days-Wiki/gettingstarted/home/";
-        public static final String RAM_GUIDE_LINK = "https://wiki.fyoncle.com/Elysium-Days-Wiki/guides/memoryallocation/";
-        public static final String AFFILIATE_LINK = "https://www.kinetichosting.com/modpacks/elysium-days/order";
-    }
-
     public static final String MOD_VERSION = FabricLoader.getInstance()
             .getModContainer("elysiumcore")
             .orElseThrow()

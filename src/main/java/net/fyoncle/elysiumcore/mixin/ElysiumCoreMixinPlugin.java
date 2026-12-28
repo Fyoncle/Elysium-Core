@@ -105,6 +105,9 @@ public final class ElysiumCoreMixinPlugin implements IMixinConfigPlugin {
         if (loader.isModLoaded("bygonenether")) {
             mixins.add("compatibility.WitherSkeletonHorseModifierMixin");
         }
+        if (loader.isModLoaded("dramaticdoors") && loader.isModLoaded("everycomp")) {
+            mixins.add("compatibility.DramaticDoorsEveryCompatMixin");
+        }
         return mixins;
     }
 

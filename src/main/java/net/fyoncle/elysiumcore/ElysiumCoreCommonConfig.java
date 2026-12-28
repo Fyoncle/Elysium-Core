@@ -50,6 +50,9 @@ public class ElysiumCoreCommonConfig extends Config {
 
         @RequiresAction(action = Action.RESTART)
         public boolean classicFarlandsC2meFix = true;
+
+        @RequiresAction(action = Action.RESTART)
+        public boolean dramaticDoorsEveryCompatFix = true;
     }
 
     public static void init() {

@@ -10,6 +10,7 @@ import com.google.gson.JsonObject;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 
+import net.fyoncle.elysiumcore.ElysiumCoreCommonConfig;
 import net.mehvahdjukaar.every_compat.api.SimpleModule;
 import net.mehvahdjukaar.every_compat.modules.fabric.dramatic_doors.DramaticDoorsModule;
 import net.mehvahdjukaar.moonlight.api.set.BlockType;
@@ -30,6 +31,10 @@ public abstract class DramaticDoorsEveryCompatMixin {
                 || !(blockType instanceof WoodType woodType)
                 || !(entrySetId.equals("dramaticdoors:short_door")
                         || entrySetId.equals("dramaticdoors:tall_door"))) {
+            return original.call(supportedMods, namespace);
+        }
+
+        if (!ElysiumCoreCommonConfig.config.compatibility.dramaticDoorsEveryCompatFix) {
             return original.call(supportedMods, namespace);
         }
 

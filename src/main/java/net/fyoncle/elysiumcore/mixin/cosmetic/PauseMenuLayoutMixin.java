@@ -55,15 +55,25 @@ public abstract class PauseMenuLayoutMixin extends Screen {
         if (!ElysiumCoreClientConfig.config.cosmetic.doCenteredScreens || !this.showMenu)
             return;
 
+        int header = 0;
         List<ClickableWidget> content = new ArrayList<>();
-        // Mods such as Field Guide attach buttons outside the vanilla grid.
+
         for (Element child : this.children()) {
-            if (!(child instanceof ClickableWidget widget) || !widget.visible || widget instanceof AbstractTextWidget)
+            if (!(child instanceof ClickableWidget widget) || !widget.visible)
                 continue;
+
+            if (widget instanceof AbstractTextWidget text) {
+                if (text.getMessage().equals(this.title)) {
+                    header = Math.max(header, text.getY() + text.getHeight() + 4);
+                }
+                continue;
+            }
+
             int middle = widget.getY() + widget.getHeight() / 2;
             if (middle >= this.height / 10 && middle <= this.height * 9 / 10)
                 content.add(widget);
         }
-        ScreenCentering.arrange(content, 0, this.height, true);
+
+        ScreenCentering.arrange(content, header, this.height, true);
     }
 }
