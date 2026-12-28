@@ -1,7 +1,7 @@
 {
   "replace": false,
   "values": [
-    {"id": "#endermanoverhaul:overhauled_endermen", "required": false},
+    {"id": "#endermanoverhaul:endermans", "required": false},
     {"id": "bygonenether:warped_enderman", "required": false}
   ]
 }

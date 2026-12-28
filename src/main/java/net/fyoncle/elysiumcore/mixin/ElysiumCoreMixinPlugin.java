@@ -38,10 +38,12 @@ public final class ElysiumCoreMixinPlugin implements IMixinConfigPlugin {
             Map.entry("compatibility.PenchantReliableRemoverMixin", List.of("penchant", "reliable_remover")),
             Map.entry("compatibility.PenchantReArmMixin", List.of("penchant", "rearm")),
             Map.entry("compatibility.FarmersKnivesItemSettingsMixin", List.of("farmersknives")),
-            Map.entry("compatibility.PaxiExtraResourcePackOrderMixin", List.of("paxi", "paxiextra")),
             Map.entry("compatibility.SolLibSignBlockEntityTypeMixin", List.of("sollib")),
             Map.entry("compatibility.PingWheelPartyMixin", List.of("pingwheel", "openpartiesandclaims")),
             Map.entry("compatibility.VanillaBackportHorseSwimmingMixin", List.of("vanillabackport")),
+            Map.entry("compatibility.AstrocraftSkyColorMixin", List.of("astrocraft")),
+            Map.entry("compatibility.AstrocraftSunsetMixin", List.of("astrocraft")),
+            Map.entry("compatibility.AstrocraftFogColorMixin", List.of("astrocraft")),
             Map.entry("cosmetic.HidePaxiResourcePacksMixin", List.of("paxi", "paxiextra")));
 
     private String mixinPackagePrefix = "";

@@ -57,7 +57,7 @@ public class ElysiumCoreConfig extends Config {
         public boolean enchantmentInsightsHideBookEnchantLevels = true;
         public boolean snowySpiritCookieRecipeViewerFix = true;
         public boolean dimensionalTearsEmiRecipes = true;
-        public boolean paxiExtraResourcePackOrderFix = true;
+        public boolean astrocraftSkyColorFix = true;
         public boolean unchangedResourcePackReloadFix = true;
     }
 

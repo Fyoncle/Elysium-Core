@@ -19,6 +19,8 @@ import net.fyoncle.elysiumcore.custommenus.WelcomeMenu;
 import net.minecraft.client.gui.screen.TitleScreen;
 import net.minecraft.client.render.entity.model.EntityModelLayer;
 import net.minecraft.client.render.entity.model.IllagerEntityModel;
+import net.minecraft.item.BannerItem;
+import net.minecraft.text.TranslatableTextContent;
 import net.minecraft.util.Identifier;
 
 public class ElysiumCoreClient implements ClientModInitializer {
@@ -49,6 +51,16 @@ public class ElysiumCoreClient implements ClientModInitializer {
         registerStartupScreens();
         registerMainMenuLayout();
         registerEnchantmentInsightsReset();
+
+        if (FabricLoader.getInstance().isModLoaded("field")
+                && FabricLoader.getInstance().isModLoaded("mbf")) {
+            ItemTooltipCallback.EVENT.register((stack, context, type, lines) -> {
+                if (stack.getItem() instanceof BannerItem) {
+                    lines.removeIf(line -> line.getContent() instanceof TranslatableTextContent content
+                            && content.getKey().equals("tooltip.mbf.max_banner_layers"));
+                }
+            });
+        }
     }
 
     private void registerEnchantmentInsightsReset() {
