@@ -17,7 +17,10 @@
     "compatibility.SolLibSignBlockEntityTypeMixin",
     "compatibility.PingWheelPartyMixin",
     "compatibility.VanillaBackportHorseSwimmingMixin",
-    "accessor.AbstractBlockStateAccessor"
+    "compatibility.ClassicFarlandsPrecisionMixin",
+    "compatibility.ClassicFarlandsC2MEPerlinMixin",
+    "accessor.AbstractBlockStateAccessor",
+    "accessor.PerlinNoiseSamplerInvoker"
   ],
   "client": [
     "MixinClientPackSource",

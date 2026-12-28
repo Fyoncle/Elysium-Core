@@ -64,6 +64,9 @@ dependencies {
     // Open Parties and Claims
     modCompileOnly "maven.modrinth:gF3BGWvG:${project.openPartiesAndClaimsVersion}"
 
+    // Classic Farlands
+    modCompileOnly "maven.modrinth:GJPO8KoR:${project.classicFarlandsVersion}"
+
     // Mixin Squared (library)
     include(implementation(annotationProcessor("com.github.bawnorton.mixinsquared:mixinsquared-fabric:0.3.7-beta.1")))
 

@@ -9,6 +9,7 @@ import org.spongepowered.asm.mixin.extensibility.IMixinConfigPlugin;
 import org.spongepowered.asm.mixin.extensibility.IMixinInfo;
 
 import net.fabricmc.loader.api.FabricLoader;
+import net.fyoncle.elysiumcore.compatibility.ClassicFarlandsPrecisionCanceller;
 
 public final class ElysiumCoreMixinPlugin implements IMixinConfigPlugin {
 
@@ -44,7 +45,10 @@ public final class ElysiumCoreMixinPlugin implements IMixinConfigPlugin {
             Map.entry("compatibility.AstrocraftSkyColorMixin", List.of("astrocraft")),
             Map.entry("compatibility.AstrocraftSunsetMixin", List.of("astrocraft")),
             Map.entry("compatibility.AstrocraftFogColorMixin", List.of("astrocraft")),
-            Map.entry("cosmetic.HidePaxiResourcePacksMixin", List.of("paxi", "paxiextra")));
+            Map.entry("cosmetic.HidePaxiResourcePacksMixin", List.of("paxi", "paxiextra")),
+            Map.entry("compatibility.ClassicFarlandsPrecisionMixin", List.of("classicfarlands")),
+            Map.entry("compatibility.ClassicFarlandsC2MEPerlinMixin", List.of("classicfarlands", "c2me")),
+            Map.entry("accessor.PerlinNoiseSamplerInvoker", List.of("classicfarlands", "c2me")));
 
     private String mixinPackagePrefix = "";
 
@@ -58,10 +62,22 @@ public final class ElysiumCoreMixinPlugin implements IMixinConfigPlugin {
         if (!mixinClassName.startsWith(mixinPackagePrefix)) {
             return true;
         }
-        List<String> requiredMods = REQUIRED_MODS.get(mixinClassName.substring(mixinPackagePrefix.length()));
+
+        String relativeName = mixinClassName.substring(mixinPackagePrefix.length());
+
+        if ((relativeName.equals("compatibility.ClassicFarlandsPrecisionMixin")
+                || relativeName.equals("compatibility.ClassicFarlandsC2MEPerlinMixin")
+                || relativeName.equals("accessor.PerlinNoiseSamplerInvoker"))
+                && !ClassicFarlandsPrecisionCanceller.ENABLED) {
+            return false;
+        }
+
+        List<String> requiredMods = REQUIRED_MODS.get(relativeName);
+
         if (requiredMods == null) {
             return true;
         }
+
         FabricLoader loader = FabricLoader.getInstance();
         return requiredMods.stream().allMatch(loader::isModLoaded);
     }

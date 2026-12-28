@@ -47,6 +47,9 @@ public class ElysiumCoreCommonConfig extends Config {
 
         @RequiresAction(action = Action.RESTART)
         public boolean solLibSignBlockEntityTypeFix = true;
+
+        @RequiresAction(action = Action.RESTART)
+        public boolean classicFarlandsC2meFix = true;
     }
 
     public static void init() {

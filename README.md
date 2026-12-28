@@ -90,6 +90,7 @@ Everything else is optional and only gets registered conditionally. Full list of
 | [Vanilla Backport](https://modrinth.com/mod/vanillabackport) | Compat / Fix | Allows floating mounts to swim without riders and prevents involuntary underwater dismounting. |
 | [AstroCraft](https://modrinth.com/mod/astrocraft) | Compat | Preserves biome-dependent sky coloring while retaining AstroCraft's celestial rendering. |
 | [Refield](https://modrinth.com/mod/refield) + [More Banner Features](https://modrinth.com/mod/more-banner-features) | Compat | Removes the misleading maximum banner layers tooltip when Refield is installed. |
+| [Classic Farlands](https://modrinth.com/mod/classic-farlands) + [C2ME](https://modrinth.com/mod/c2me-fabric) | Compat | Fixes Far Lands generation at custom distances while retaining C2ME's Java Perlin optimizations for normal terrain. |
 | Several Mods | Fix | Fixes many mods not properly utilizing tags |
 
 </details>

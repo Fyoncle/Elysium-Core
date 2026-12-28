@@ -31,7 +31,8 @@
       "net.fyoncle.elysiumcore.compatibility.ElysiumEmiPlugin"
     ],
     "mixinsquared": [
-      "net.fyoncle.elysiumcore.compatibility.IcebergTooltipCanceller"
+      "net.fyoncle.elysiumcore.compatibility.IcebergTooltipCanceller",
+      "net.fyoncle.elysiumcore.compatibility.ClassicFarlandsPrecisionCanceller"
     ]
   },
   "mixins": [
@@ -54,6 +55,9 @@
     },
     "fzzy_config": [
       "elysiumcore"
+    ],
+    "c2me:incompatibleConfig": [
+      "vanillaWorldGenOptimizations.nativeAcceleration.enabled"
     ]
   }
 }
