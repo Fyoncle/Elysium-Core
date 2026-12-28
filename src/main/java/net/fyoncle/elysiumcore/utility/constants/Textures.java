@@ -4,9 +4,9 @@ import net.fyoncle.elysiumcore.ElysiumCoreClient;
 import net.minecraft.util.Identifier;
 
 public class Textures {
-        // App Icon
-        public static final String APP_ICON = "assets/elysiumcore/textures/icon/ed_icon.png";
-        public static final String APP_ICON_MAC = "assets/elysiumcore/textures/icon/ed_icon.icns";
+        // Taskbar Icon
+        public static final String APP_ICON = "assets/elysiumcore/textures/icon/taskbar_icon.png";
+        public static final String APP_ICON_MAC = "assets/elysiumcore/textures/icon/taskbar_icon.icns";
 
         // Menu Logo
         public static final Identifier MENU_LOGO = Identifier.of(ElysiumCoreClient.MOD_ID,

@@ -5,7 +5,7 @@ import org.spongepowered.asm.mixin.injection.At;
 
 import com.llamalad7.mixinextras.injector.ModifyReturnValue;
 
-import net.fyoncle.elysiumcore.ElysiumCoreConfig;
+import net.fyoncle.elysiumcore.ElysiumCoreClientConfig;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.entity.LivingEntity;
 
@@ -19,7 +19,7 @@ public abstract class HeldItemInfoMountedOffsetMixin {
     private int elysiumcore$raiseWhenMounted(int original) {
         MinecraftClient client = MinecraftClient.getInstance();
         if (client.player != null && client.player.getVehicle() instanceof LivingEntity) {
-            return original + ElysiumCoreConfig.config.compatibility.heldItemInfoMountedVerticalOffset;
+            return original + ElysiumCoreClientConfig.config.compatibility.heldItemInfoMountedVerticalOffset;
         }
         return original;
     }

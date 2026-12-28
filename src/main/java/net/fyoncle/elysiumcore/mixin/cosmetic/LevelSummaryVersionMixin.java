@@ -7,7 +7,7 @@ import org.spongepowered.asm.mixin.injection.At;
 
 import com.llamalad7.mixinextras.injector.ModifyReturnValue;
 
-import net.fyoncle.elysiumcore.ElysiumCoreConfig;
+import net.fyoncle.elysiumcore.ElysiumCoreClientConfig;
 import net.minecraft.text.MutableText;
 import net.minecraft.text.Text;
 import net.minecraft.text.TranslatableTextContent;
@@ -18,7 +18,7 @@ public class LevelSummaryVersionMixin {
 
     @ModifyReturnValue(method = "createDetails", at = @At("RETURN"))
     private Text elysiumcore$hideVersion(Text original) {
-        if (!ElysiumCoreConfig.config.cosmetic.doHideWorldVersion || !(original instanceof MutableText details)) {
+        if (!ElysiumCoreClientConfig.config.cosmetic.doHideWorldVersion || !(original instanceof MutableText details)) {
             return original;
         }
 

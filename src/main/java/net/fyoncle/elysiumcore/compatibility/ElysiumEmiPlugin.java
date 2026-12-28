@@ -15,7 +15,7 @@ import dev.emi.emi.api.stack.ListEmiIngredient;
 import dev.emi.emi.api.widget.GeneratedSlotWidget;
 import dev.emi.emi.api.widget.SlotWidget;
 import net.fyoncle.elysiumcore.ElysiumCoreClient;
-import net.fyoncle.elysiumcore.ElysiumCoreConfig;
+import net.fyoncle.elysiumcore.ElysiumCoreClientConfig;
 import net.minecraft.block.entity.BannerPatterns;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.component.DataComponentTypes;
@@ -48,7 +48,7 @@ public class ElysiumEmiPlugin implements EmiPlugin {
                                 "horseman:copper_horn");
                 registerDecoratedCuttingBoardRecipe(registry);
 
-                if (!ElysiumCoreConfig.config.compatibility.dimensionalTearsEmiRecipes
+                if (!ElysiumCoreClientConfig.config.compatibility.dimensionalTearsEmiRecipes
                                 || !Registries.ITEM.containsId(TEARS_BOTTLE)) {
                         return;
                 }
@@ -158,7 +158,7 @@ public class ElysiumEmiPlugin implements EmiPlugin {
         }
 
         private static void registerDecoratedCuttingBoardRecipe(EmiRegistry registry) {
-                if (!ElysiumCoreConfig.config.compatibility.choppersDelightEmiRecipes) {
+                if (!ElysiumCoreClientConfig.config.compatibility.choppersDelightEmiRecipes) {
                         return;
                 }
 

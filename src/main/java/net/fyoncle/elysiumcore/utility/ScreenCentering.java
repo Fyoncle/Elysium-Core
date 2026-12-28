@@ -3,7 +3,7 @@ package net.fyoncle.elysiumcore.utility;
 import java.util.ArrayList;
 import java.util.List;
 
-import net.fyoncle.elysiumcore.ElysiumCoreConfig;
+import net.fyoncle.elysiumcore.ElysiumCoreClientConfig;
 import net.minecraft.client.gui.Element;
 import net.minecraft.client.gui.screen.Screen;
 import net.minecraft.client.gui.widget.ClickableWidget;
@@ -29,7 +29,7 @@ public final class ScreenCentering {
     }
 
     public static void center(Screen screen, ThreePartsLayoutWidget layout) {
-        if (!ElysiumCoreConfig.config.cosmetic.doCenteredScreens)
+        if (!ElysiumCoreClientConfig.config.cosmetic.doCenteredScreens)
             return;
 
         int footer = screen.height - layout.getFooterHeight();

@@ -13,7 +13,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 import com.yungnickyoung.minecraft.paxi.PaxiPackSource;
 
-import net.fyoncle.elysiumcore.ElysiumCoreConfig;
+import net.fyoncle.elysiumcore.ElysiumCoreClientConfig;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gui.screen.pack.PackScreen;
 import net.minecraft.client.gui.screen.pack.ResourcePackOrganizer;
@@ -38,7 +38,7 @@ public abstract class HidePaxiResourcePacksMixin {
     private Stream<ResourcePackOrganizer.Pack> elysiumcore$hidePaxiPacks(
             Stream<ResourcePackOrganizer.Pack> packs) {
         if (!elysiumcore$isResourcePackScreen
-                || !ElysiumCoreConfig.config.cosmetic.hidePaxiResourcePacks) {
+                || !ElysiumCoreClientConfig.config.cosmetic.hidePaxiResourcePacks) {
             return packs;
         }
         return packs.filter(pack -> pack.getSource() != PaxiPackSource.PACK_SOURCE_PAXI);

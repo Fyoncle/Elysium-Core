@@ -7,7 +7,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-import net.fyoncle.elysiumcore.ElysiumCoreConfig;
+import net.fyoncle.elysiumcore.ElysiumCoreClientConfig;
 import net.fyoncle.elysiumcore.mixin.accessor.EntryListWidgetAccessor;
 import net.fyoncle.elysiumcore.utility.ScreenCentering;
 import net.minecraft.client.gui.screen.Screen;
@@ -37,7 +37,7 @@ public abstract class OptionListLayoutMixin extends Screen {
 
     @Unique
     private void elysiumcore$centerList() {
-        if (this.body == null || !ElysiumCoreConfig.config.cosmetic.doCenteredScreens)
+        if (this.body == null || !ElysiumCoreClientConfig.config.cosmetic.doCenteredScreens)
             return;
 
         EntryListWidgetAccessor list = (EntryListWidgetAccessor) (Object) this.body;

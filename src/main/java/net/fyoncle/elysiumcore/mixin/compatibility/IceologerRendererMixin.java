@@ -8,7 +8,7 @@ import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 
 import net.fyoncle.elysiumcore.ElysiumCoreClient;
-import net.fyoncle.elysiumcore.ElysiumCoreConfig;
+import net.fyoncle.elysiumcore.ElysiumCoreClientConfig;
 import net.minecraft.client.model.ModelPart;
 import net.minecraft.client.render.entity.EntityRendererFactory;
 import net.minecraft.client.render.entity.model.EntityModelLayer;
@@ -20,7 +20,7 @@ public class IceologerRendererMixin {
     private static ModelPart elysiumcore$wrapLayer(EntityRendererFactory.Context ctx, EntityModelLayer layer,
             Operation<ModelPart> original) {
         if (!ElysiumCoreClient.iceologerLayerRegistered
-                || !ElysiumCoreConfig.config.compatibility.turnFriendsAndFoesIceologerToDrodisIllagers) {
+                || !ElysiumCoreClientConfig.config.compatibility.turnFriendsAndFoesIceologerToDrodisIllagers) {
             return original.call(ctx, layer);
         }
         ModelPart root = original.call(ctx, ElysiumCoreClient.ICEOLOGER_REDIRECT);

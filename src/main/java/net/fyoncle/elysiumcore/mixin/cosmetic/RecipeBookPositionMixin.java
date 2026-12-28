@@ -7,7 +7,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 
-import net.fyoncle.elysiumcore.ElysiumCoreConfig;
+import net.fyoncle.elysiumcore.ElysiumCoreClientConfig;
 import net.minecraft.client.gui.screen.ButtonTextures;
 import net.minecraft.client.gui.screen.ingame.InventoryScreen;
 import net.minecraft.client.gui.screen.recipebook.RecipeBookWidget;
@@ -34,7 +34,7 @@ public abstract class RecipeBookPositionMixin {
 
     @Unique
     private static void elysiumcore$offsetButton(ButtonWidget button) {
-        ElysiumCoreConfig.Cosmetic cfg = ElysiumCoreConfig.config.cosmetic;
+        ElysiumCoreClientConfig.Cosmetic cfg = ElysiumCoreClientConfig.config.cosmetic;
         if (cfg.recipeButtonX != 0 || cfg.recipeButtonY != 0)
             button.setPosition(button.getX() + cfg.recipeButtonX, button.getY() + cfg.recipeButtonY);
     }

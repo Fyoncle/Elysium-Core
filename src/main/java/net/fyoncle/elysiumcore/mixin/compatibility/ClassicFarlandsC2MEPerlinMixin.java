@@ -12,6 +12,7 @@ import net.minecraft.util.math.noise.PerlinNoiseSampler;
 @Mixin(InterpolatedNoiseSampler.class)
 public abstract class ClassicFarlandsC2MEPerlinMixin {
 
+    @SuppressWarnings("deprecation")
     @Redirect(method = "sample(Lnet/minecraft/world/gen/densityfunction/DensityFunction$NoisePos;)D", at = @At(value = "INVOKE", target = "Lnet/minecraft/util/math/noise/PerlinNoiseSampler;sample(DDDDD)D"), require = 3, allow = 3)
     private double elysiumcore$samplePerlin(PerlinNoiseSampler sampler,
             double x, double y, double z, double yScale, double yMax) {

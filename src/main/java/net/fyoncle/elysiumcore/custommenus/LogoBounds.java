@@ -1,6 +1,12 @@
 package net.fyoncle.elysiumcore.custommenus;
 
+import java.io.IOException;
+import java.io.InputStream;
+
 import net.fyoncle.elysiumcore.utility.constants.Constants.MainMenu;
+import net.fyoncle.elysiumcore.utility.constants.Textures;
+import net.minecraft.client.MinecraftClient;
+import net.minecraft.client.texture.NativeImage;
 
 public record LogoBounds(int y, int width, int height) {
 
@@ -21,8 +27,22 @@ public record LogoBounds(int y, int width, int height) {
     public static LogoBounds above(int buttonTop) {
         int bottom = buttonTop - MainMenu.GAP - MainMenu.LIFT;
         float scale = Math.clamp((bottom - MainMenu.TOP_MARGIN) / (float) MainMenu.LOGO_H, 0.3f, 1f);
+        int width = Math.round(MainMenu.LOGO_W * scale);
         int height = Math.round(MainMenu.LOGO_H * scale);
-        return new LogoBounds(Math.max(MainMenu.TOP_MARGIN, bottom - height),
-                Math.round(MainMenu.LOGO_W * scale), height);
+
+        try (InputStream stream = MinecraftClient.getInstance().getResourceManager().open(Textures.MENU_LOGO);
+                NativeImage image = NativeImage.read(stream)) {
+            int imageWidth = image.getWidth();
+            int imageHeight = image.getHeight();
+
+            if (imageWidth * 350L != imageHeight * 1028L) {
+                double fit = Math.min((double) width / imageWidth, (double) height / imageHeight);
+                width = Math.max(1, (int) Math.round(imageWidth * fit));
+                height = Math.max(1, (int) Math.round(imageHeight * fit));
+            }
+        } catch (IOException ignored) {
+        }
+
+        return new LogoBounds(Math.max(MainMenu.TOP_MARGIN, bottom - height), width, height);
     }
 }

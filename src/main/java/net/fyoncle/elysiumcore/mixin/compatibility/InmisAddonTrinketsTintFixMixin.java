@@ -6,7 +6,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.ModifyVariable;
 
 import draylar.inmis.client.TrinketBackpackRenderer;
-import net.fyoncle.elysiumcore.ElysiumCoreConfig;
+import net.fyoncle.elysiumcore.ElysiumCoreClientConfig;
 import net.minecraft.component.DataComponentTypes;
 import net.minecraft.component.type.DyedColorComponent;
 import net.minecraft.item.ItemStack;
@@ -21,7 +21,7 @@ public abstract class InmisAddonTrinketsTintFixMixin {
 
     @ModifyVariable(method = "render", at = @At("HEAD"), argsOnly = true)
     private ItemStack elysiumcore$fixLeatherTint(ItemStack stack) {
-        if (!ElysiumCoreConfig.config.compatibility.inmisAddonTrinketsTintFix) {
+        if (!ElysiumCoreClientConfig.config.compatibility.inmisAddonTrinketsTintFix) {
             return stack;
         }
         if (!stack.isIn(ItemTags.DYEABLE)) {

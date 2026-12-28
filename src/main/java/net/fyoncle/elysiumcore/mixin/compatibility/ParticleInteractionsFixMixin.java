@@ -9,7 +9,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-import net.fyoncle.elysiumcore.ElysiumCoreConfig;
+import net.fyoncle.elysiumcore.ElysiumCoreClientConfig;
 import net.minecraft.client.particle.Particle;
 
 // Fixing https://github.com/Enchanted-Games/block-place-particles/issues/72
@@ -26,7 +26,7 @@ public abstract class ParticleInteractionsFixMixin {
 
     @Inject(at = @At("TAIL"), method = "tick()V")
     private void elysiumcore$adjustYWhenLanded(CallbackInfo ci) {
-        if (!ElysiumCoreConfig.config.compatibility.particleInteractionsZFightFix)
+        if (!ElysiumCoreClientConfig.config.compatibility.particleInteractionsZFightFix)
             return;
         if (this.collidesWithWorld && this.stopped && !this.elysiumcore$hasLanded) {
             this.elysiumcore$hasLanded = true;

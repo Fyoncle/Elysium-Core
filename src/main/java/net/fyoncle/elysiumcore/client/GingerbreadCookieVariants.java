@@ -1,7 +1,7 @@
 package net.fyoncle.elysiumcore.client;
 
 import net.fabricmc.loader.api.FabricLoader;
-import net.fyoncle.elysiumcore.ElysiumCoreConfig;
+import net.fyoncle.elysiumcore.ElysiumCoreClientConfig;
 import net.fyoncle.elysiumcore.compatibility.RecipeViewerState;
 import net.minecraft.client.item.ClampedModelPredicateProvider;
 import net.minecraft.client.item.ModelPredicateProviderRegistry;
@@ -27,7 +27,7 @@ public final class GingerbreadCookieVariants {
         ModelPredicateProviderRegistry.register(item, shape,
                 (stack, world, entity,
                         seed) -> RecipeViewerState.isActive()
-                                && ElysiumCoreConfig.config.compatibility.snowySpiritCookieRecipeViewerFix
+                                && ElysiumCoreClientConfig.config.compatibility.snowySpiritCookieRecipeViewerFix
                                         ? 0f
                                         : original.unclampedCall(stack, world, entity, seed));
     }

@@ -7,7 +7,7 @@ import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 import com.llamalad7.mixinextras.sugar.Local;
 
-import net.fyoncle.elysiumcore.ElysiumCoreConfig;
+import net.fyoncle.elysiumcore.ElysiumCoreClientConfig;
 import net.fyoncle.elysiumcore.client.HeadHurtState;
 import net.minecraft.client.render.RenderLayer;
 import net.minecraft.client.render.VertexConsumerProvider;
@@ -25,7 +25,7 @@ public class EntityHeadHurtMixin {
     private void elysiumcore$renderSkull(Direction direction, float yaw, float animation, MatrixStack matrices,
             VertexConsumerProvider consumers, int light, SkullBlockEntityModel model, RenderLayer layer,
             Operation<Void> original, @Local(argsOnly = true) LivingEntity entity) {
-        if (!ElysiumCoreConfig.config.cosmetic.doHeadHurtFlash) {
+        if (!ElysiumCoreClientConfig.config.cosmetic.doHeadHurtFlash) {
             original.call(direction, yaw, animation, matrices, consumers, light, model, layer);
             return;
         }

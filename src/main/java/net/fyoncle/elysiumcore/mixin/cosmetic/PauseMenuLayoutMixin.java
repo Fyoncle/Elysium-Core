@@ -11,7 +11,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-import net.fyoncle.elysiumcore.ElysiumCoreConfig;
+import net.fyoncle.elysiumcore.ElysiumCoreClientConfig;
 import net.fyoncle.elysiumcore.utility.ScreenCentering;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.Element;
@@ -38,7 +38,7 @@ public abstract class PauseMenuLayoutMixin extends Screen {
     @Inject(method = "init", at = @At("RETURN"))
     private void elysiumcore$removeTitle(CallbackInfo ci) {
         this.elysiumcore$centered = false;
-        if (!ElysiumCoreConfig.config.cosmetic.doCenteredScreens || !this.showMenu)
+        if (!ElysiumCoreClientConfig.config.cosmetic.hideGameMenuTitle || !this.showMenu)
             return;
 
         for (Element child : new ArrayList<>(this.children())) {
@@ -52,7 +52,7 @@ public abstract class PauseMenuLayoutMixin extends Screen {
         if (this.elysiumcore$centered)
             return;
         this.elysiumcore$centered = true;
-        if (!ElysiumCoreConfig.config.cosmetic.doCenteredScreens || !this.showMenu)
+        if (!ElysiumCoreClientConfig.config.cosmetic.doCenteredScreens || !this.showMenu)
             return;
 
         List<ClickableWidget> content = new ArrayList<>();

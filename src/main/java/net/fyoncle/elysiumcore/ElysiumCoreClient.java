@@ -28,8 +28,6 @@ public class ElysiumCoreClient implements ClientModInitializer {
     public static final String MOD_ID = ElysiumCoreCommon.MOD_ID;
     public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
-    private static final float MIN_RECOMMENDED_RAM = 5.0f;
-
     private boolean ramWarningHandled = false;
     private boolean welcomeHandled = false;
 
@@ -40,8 +38,8 @@ public class ElysiumCoreClient implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
-        ElysiumCoreConfig.init();
-        if (ElysiumCoreConfig.config.compatibility.turnFriendsAndFoesIceologerToDrodisIllagers
+        ElysiumCoreClientConfig.init();
+        if (ElysiumCoreClientConfig.config.compatibility.turnFriendsAndFoesIceologerToDrodisIllagers
                 && FabricLoader.getInstance().isModLoaded("friendsandfoes")) {
             EntityModelLayerRegistry.registerModelLayer(
                     ICEOLOGER_REDIRECT, IllagerEntityModel::getTexturedModelData);
@@ -98,7 +96,7 @@ public class ElysiumCoreClient implements ClientModInitializer {
 
             if (!welcomeHandled) {
                 welcomeHandled = true;
-                if (!ElysiumCoreConfig.config.state.seenWelcomeScreen) {
+                if (!ElysiumCoreClientConfig.config.state.seenWelcomeScreen) {
                     client.setScreen(new WelcomeMenu(client.currentScreen));
                 }
             }
@@ -106,7 +104,7 @@ public class ElysiumCoreClient implements ClientModInitializer {
     }
 
     private boolean shouldShowRamWarning() {
-        return !ElysiumCoreConfig.config.state.disableRamWarningScreen
-                && RamWarningMenu.getAllocatedRam() < MIN_RECOMMENDED_RAM;
+        return !ElysiumCoreClientConfig.config.state.disableRamWarningScreen
+                && RamWarningMenu.getAllocatedRam() < ElysiumCoreClientConfig.config.cosmetic.minimumRam;
     }
 }

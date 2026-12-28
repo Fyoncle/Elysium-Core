@@ -5,7 +5,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-import net.fyoncle.elysiumcore.ElysiumCoreConfig;
+import net.fyoncle.elysiumcore.ElysiumCoreClientConfig;
 import net.fyoncle.elysiumcore.compatibility.EnchantmentInsightsTooltipState;
 import net.minecraft.enchantment.Enchantment;
 import net.minecraft.registry.entry.RegistryEntry;
@@ -18,7 +18,7 @@ public abstract class EnchantmentInsightsNoBookEnchantLevelsMixin {
     @Inject(method = "addLevelComponent", at = @At("HEAD"), cancellable = true)
     private static void elysiumcore$skipBookLevel(
             RegistryEntry<Enchantment> enchantment, int level, MutableText name, CallbackInfo ci) {
-        if (ElysiumCoreConfig.config.compatibility.enchantmentInsightsHideBookEnchantLevels
+        if (ElysiumCoreClientConfig.config.compatibility.enchantmentInsightsHideBookEnchantLevels
                 && EnchantmentInsightsTooltipState.holdingBook) {
             ci.cancel();
         }

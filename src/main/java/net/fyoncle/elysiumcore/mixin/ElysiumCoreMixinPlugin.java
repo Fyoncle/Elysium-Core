@@ -48,7 +48,8 @@ public final class ElysiumCoreMixinPlugin implements IMixinConfigPlugin {
             Map.entry("cosmetic.HidePaxiResourcePacksMixin", List.of("paxi", "paxiextra")),
             Map.entry("compatibility.ClassicFarlandsPrecisionMixin", List.of("classicfarlands")),
             Map.entry("compatibility.ClassicFarlandsC2MEPerlinMixin", List.of("classicfarlands", "c2me")),
-            Map.entry("accessor.PerlinNoiseSamplerInvoker", List.of("classicfarlands", "c2me")));
+            Map.entry("accessor.PerlinNoiseSamplerInvoker", List.of("classicfarlands", "c2me")),
+            Map.entry("compatibility.DramaticDoorsEveryCompatMixin", List.of("dramaticdoors", "everycomp")));
 
     private String mixinPackagePrefix = "";
 
@@ -93,7 +94,18 @@ public final class ElysiumCoreMixinPlugin implements IMixinConfigPlugin {
 
     @Override
     public List<String> getMixins() {
-        return List.of();
+        FabricLoader loader = FabricLoader.getInstance();
+        if (loader.isModLoaded("connector") || loader.isModLoaded("neoforge")) {
+            return List.of();
+        }
+        List<String> mixins = new java.util.ArrayList<>();
+        if (loader.isModLoaded("vanillabackport")) {
+            mixins.add("compatibility.VanillaBackportHorseSwimmingMixin");
+        }
+        if (loader.isModLoaded("bygonenether")) {
+            mixins.add("compatibility.WitherSkeletonHorseModifierMixin");
+        }
+        return mixins;
     }
 
     @Override

@@ -2,9 +2,8 @@ package net.fyoncle.elysiumcore.custommenus;
 
 import java.util.Locale;
 
-import net.fyoncle.elysiumcore.ElysiumCoreConfig;
+import net.fyoncle.elysiumcore.ElysiumCoreClientConfig;
 import net.fyoncle.elysiumcore.customwidgets.HoverableTextButton;
-import net.fyoncle.elysiumcore.utility.constants.Constants;
 import net.fyoncle.elysiumcore.utility.constants.Textures;
 import net.minecraft.client.gui.screen.AccessibilityOnboardingButtons;
 import net.minecraft.client.gui.screen.Screen;
@@ -34,8 +33,10 @@ public class RamWarningMenu extends StartupScreen {
         super.init();
         String ram = String.format(Locale.ROOT, "%.1f", getAllocatedRam());
         addSection(Text.translatable(PREFIX + "warning_line1", ram), Colors.RED);
-        addSection(Text.translatable(PREFIX + "warning_line2"), Colors.RED);
-        addSection(Text.translatable(PREFIX + "warning_line3"), Colors.RED);
+        addSection(Text.translatable(PREFIX + "warning_line2", ElysiumCoreClientConfig.config.cosmetic.minimumRam),
+                Colors.WHITE);
+        addSection(Text.translatable(PREFIX + "warning_line3", ElysiumCoreClientConfig.config.cosmetic.recommendedRam),
+                Colors.WHITE);
 
         int gap = height < 240 ? 2 : 5;
         int step = BUTTON_HEIGHT + gap;
@@ -43,7 +44,7 @@ public class RamWarningMenu extends StartupScreen {
         addButton(y, PREFIX + "button_open_guide",
                 Textures.OPEN_GUIDE_BUTTON_UNFOCUSED, Textures.OPEN_GUIDE_BUTTON_FOCUSED,
                 button -> {
-                    Util.getOperatingSystem().open(Constants.Links.RAM_GUIDE_LINK);
+                    Util.getOperatingSystem().open(ElysiumCoreClientConfig.config.cosmetic.ramGuideLink);
                     client.scheduleStop();
                 });
         addButton(y + step, PREFIX + "button_ignore",
@@ -51,15 +52,16 @@ public class RamWarningMenu extends StartupScreen {
         addButton(y + 2 * step, PREFIX + "button_dont_warn_again",
                 Textures.DONT_WARN_AGAIN_BUTTON_UNFOCUSED, Textures.DONT_WARN_AGAIN_BUTTON_FOCUSED,
                 button -> {
-                    ElysiumCoreConfig.config.state.disableRamWarningScreen = true;
-                    ElysiumCoreConfig.config.save();
+                    ElysiumCoreClientConfig.config.state.disableRamWarningScreen = true;
+                    ElysiumCoreClientConfig.config.save();
                     close();
                 });
         addButton(y + 3 * step, "menu.quit",
                 Textures.DEFAULT_BUTTON_UNFOCUSED, Textures.DEFAULT_BUTTON_FOCUSED, button -> client.scheduleStop());
         TextIconButtonWidget language = addDrawableChild(AccessibilityOnboardingButtons.createLanguageButton(
                 BUTTON_HEIGHT, button -> client.setScreen(new LanguageOptionsScreen(
-                        this, client.options, client.getLanguageManager())), true));
+                        this, client.options, client.getLanguageManager())),
+                true));
         language.setPosition((width - language.getWidth()) / 2, y + 4 * step);
     }
 

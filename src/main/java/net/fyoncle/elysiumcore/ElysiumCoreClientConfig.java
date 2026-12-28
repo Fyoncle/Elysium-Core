@@ -8,15 +8,15 @@ import me.fzzyhmstrs.fzzy_config.config.Config;
 import me.fzzyhmstrs.fzzy_config.config.ConfigSection;
 import net.minecraft.util.Identifier;
 
-public class ElysiumCoreConfig extends Config {
-    public static ElysiumCoreConfig config = ConfigApiJava.registerAndLoadConfig(ElysiumCoreConfig::new,
+public class ElysiumCoreClientConfig extends Config {
+    public static ElysiumCoreClientConfig config = ConfigApiJava.registerAndLoadConfig(ElysiumCoreClientConfig::new,
             RegisterType.CLIENT);
 
     public Cosmetic cosmetic = new Cosmetic();
     public Compatibility compatibility = new Compatibility();
     public State state = new State();
 
-    public ElysiumCoreConfig() {
+    public ElysiumCoreClientConfig() {
         super(Identifier.of(ElysiumCoreClient.MOD_ID, "config"));
     }
 
@@ -36,8 +36,15 @@ public class ElysiumCoreConfig extends Config {
         public boolean doHideWorldVersion = true;
         public boolean doWorldListColors = true;
         public boolean hidePaxiResourcePacks = true;
+        public boolean hideGameMenuTitle = true;
         public int recipeButtonX = 0;
         public int recipeButtonY = 0;
+        public int minimumRam = 5;
+        public int recommendedRam = 6;
+        public String discordLink = "https://discord.gg/WFpDr7zY8Z";
+        public String wikiLink = "https://wiki.fyoncle.com/Elysium-Days-Wiki/gettingstarted/home/";
+        public String ramGuideLink = "https://wiki.fyoncle.com/Elysium-Days-Wiki/guides/memoryallocation/";
+        public String affiliateLink = "https://www.kinetichosting.com/modpacks/elysium-days/order";
     }
 
     public static class Compatibility extends ConfigSection {

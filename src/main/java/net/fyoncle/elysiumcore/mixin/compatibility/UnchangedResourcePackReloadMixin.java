@@ -11,7 +11,7 @@ import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 import com.llamalad7.mixinextras.sugar.Local;
 
 import net.fabricmc.fabric.impl.resource.loader.FabricResourcePackProfile;
-import net.fyoncle.elysiumcore.ElysiumCoreConfig;
+import net.fyoncle.elysiumcore.ElysiumCoreClientConfig;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.option.GameOptions;
 import net.minecraft.resource.ResourcePack;
@@ -25,7 +25,7 @@ public abstract class UnchangedResourcePackReloadMixin {
     private boolean elysiumcore$excludeHiddenPacks(
             ResourcePackProfile profile, Operation<Boolean> original) {
         return original.call(profile)
-                || (ElysiumCoreConfig.config.compatibility.unchangedResourcePackReloadFix
+                || (ElysiumCoreClientConfig.config.compatibility.unchangedResourcePackReloadFix
                         && ((FabricResourcePackProfile) profile).fabric_isHidden());
     }
 
@@ -33,7 +33,7 @@ public abstract class UnchangedResourcePackReloadMixin {
     private CompletableFuture<Void> elysiumcore$skipUnchangedReload(
             MinecraftClient client, Operation<CompletableFuture<Void>> original,
             @Local(argsOnly = true) ResourcePackManager manager) {
-        if (ElysiumCoreConfig.config.compatibility.unchangedResourcePackReloadFix
+        if (ElysiumCoreClientConfig.config.compatibility.unchangedResourcePackReloadFix
                 && manager == client.getResourcePackManager()) {
             List<String> loaded = client.getResourceManager().streamResourcePacks()
                     .map(ResourcePack::getId)

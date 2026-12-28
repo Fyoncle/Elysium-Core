@@ -1,7 +1,6 @@
 package net.fyoncle.elysiumcore.custommenus;
 
-import net.fyoncle.elysiumcore.ElysiumCoreConfig;
-import net.fyoncle.elysiumcore.utility.constants.Constants;
+import net.fyoncle.elysiumcore.ElysiumCoreClientConfig;
 import net.minecraft.client.gui.screen.Screen;
 import net.minecraft.client.gui.widget.ButtonWidget;
 import net.minecraft.text.Text;
@@ -35,14 +34,14 @@ public class WelcomeMenu extends StartupScreen {
 
         this.addDrawableChild(ButtonWidget.builder(
                 Text.translatable("elysiumcore.welcomescreen.button_wiki"),
-                button -> Util.getOperatingSystem().open(Constants.Links.WIKI_LINK))
+                button -> Util.getOperatingSystem().open(ElysiumCoreClientConfig.config.cosmetic.wikiLink))
                 .dimensions(wikiX, buttonY, buttonW, BUTTON_H)
                 .build());
         this.addDrawableChild(ButtonWidget.builder(
                 Text.translatable("elysiumcore.welcomescreen.button_get_started"),
                 button -> {
-                    ElysiumCoreConfig.config.state.seenWelcomeScreen = true;
-                    ElysiumCoreConfig.config.save();
+                    ElysiumCoreClientConfig.config.state.seenWelcomeScreen = true;
+                    ElysiumCoreClientConfig.config.save();
                     this.close();
                 })
                 .dimensions(startedX, startedY, buttonW, BUTTON_H)

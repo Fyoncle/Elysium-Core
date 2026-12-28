@@ -5,7 +5,7 @@ import org.spongepowered.asm.mixin.injection.At;
 
 import com.llamalad7.mixinextras.injector.ModifyReturnValue;
 
-import net.fyoncle.elysiumcore.ElysiumCoreConfig;
+import net.fyoncle.elysiumcore.ElysiumCoreClientConfig;
 import net.fyoncle.elysiumcore.utility.constants.Constants;
 import net.minecraft.client.MinecraftClient;
 
@@ -14,7 +14,7 @@ public class CustomWindowTitleMixin {
 
     @ModifyReturnValue(method = "getWindowTitle", at = @At("RETURN"))
     private String elysiumcore$windowTitle(String original) {
-        if (!ElysiumCoreConfig.config.cosmetic.doCustomWindowTitle)
+        if (!ElysiumCoreClientConfig.config.cosmetic.doCustomWindowTitle)
             return original;
 
         int suffix = original.indexOf(" - ");

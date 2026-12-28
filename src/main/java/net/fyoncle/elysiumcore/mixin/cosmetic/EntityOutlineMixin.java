@@ -5,7 +5,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-import net.fyoncle.elysiumcore.ElysiumCoreConfig;
+import net.fyoncle.elysiumcore.ElysiumCoreClientConfig;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.render.RenderLayer;
 import net.minecraft.client.render.VertexConsumerProvider;
@@ -27,7 +27,7 @@ public abstract class EntityOutlineMixin {
             float yaw, float tickDelta, MatrixStack matrices,
             VertexConsumerProvider vertexConsumers, int light, CallbackInfo ci) {
 
-        if (!ElysiumCoreConfig.config.cosmetic.doEntityOutlines) {
+        if (!ElysiumCoreClientConfig.config.cosmetic.doEntityOutlines) {
             return;
         }
 

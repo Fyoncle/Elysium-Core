@@ -12,7 +12,7 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 import net.fyoncle.elysiumcore.ElysiumCoreClient;
-import net.fyoncle.elysiumcore.ElysiumCoreConfig;
+import net.fyoncle.elysiumcore.ElysiumCoreClientConfig;
 import net.fyoncle.elysiumcore.utility.constants.Textures;
 import net.minecraft.client.util.Icons;
 import net.minecraft.resource.InputSupplier;
@@ -24,16 +24,13 @@ public class CustomIconMixin {
     @Unique
     private static InputSupplier<InputStream> loadIcon(String path) {
         try (InputStream stream = CustomIconMixin.class.getClassLoader().getResourceAsStream(path)) {
-            if (stream == null) {
-                ElysiumCoreClient.LOGGER.warn("Custom icon '{}' not found in the mod jar, using the default icon",
-                        path);
+            if (stream == null)
                 return null;
-            }
 
             byte[] data = stream.readAllBytes();
             return () -> new ByteArrayInputStream(data);
         } catch (IOException e) {
-            ElysiumCoreClient.LOGGER.warn("Failed to read custom icon '{}', using the default icon", path, e);
+            ElysiumCoreClient.LOGGER.warn("Failed to read bundled icon '{}'", path, e);
             return null;
         }
     }
@@ -41,7 +38,7 @@ public class CustomIconMixin {
     @Inject(method = "getIcons", at = @At("HEAD"), cancellable = true)
     private void getIcons(ResourcePack resourcePack,
             CallbackInfoReturnable<List<InputSupplier<InputStream>>> cir) {
-        if (!ElysiumCoreConfig.config.cosmetic.doCustomTaskbarIcon)
+        if (!ElysiumCoreClientConfig.config.cosmetic.doCustomTaskbarIcon)
             return;
         InputSupplier<InputStream> icon = loadIcon(Textures.APP_ICON);
 
@@ -53,7 +50,7 @@ public class CustomIconMixin {
     @Inject(method = "getMacIcon", at = @At("HEAD"), cancellable = true)
     private void getMacIcon(ResourcePack resourcePack,
             CallbackInfoReturnable<InputSupplier<InputStream>> cir) {
-        if (!ElysiumCoreConfig.config.cosmetic.doCustomTaskbarIcon)
+        if (!ElysiumCoreClientConfig.config.cosmetic.doCustomTaskbarIcon)
             return;
         InputSupplier<InputStream> icon = loadIcon(Textures.APP_ICON_MAC);
 

@@ -4,8 +4,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import net.fabricmc.fabric.api.client.screen.v1.Screens;
-import net.fyoncle.elysiumcore.ElysiumCoreConfig;
-import net.fyoncle.elysiumcore.utility.constants.Constants;
+import net.fyoncle.elysiumcore.ElysiumCoreClientConfig;
 import net.fyoncle.elysiumcore.utility.constants.Constants.MainMenu;
 import net.fyoncle.elysiumcore.utility.constants.Textures;
 import net.minecraft.client.MinecraftClient;
@@ -40,7 +39,7 @@ public final class MainMenuLayout {
     }
 
     public static void apply(Screen screen) {
-        ElysiumCoreConfig.Cosmetic cfg = ElysiumCoreConfig.config.cosmetic;
+        ElysiumCoreClientConfig.Cosmetic cfg = ElysiumCoreClientConfig.config.cosmetic;
         if (!cfg.doCustomMainMenu) {
             if (screen instanceof LogoHost host)
                 host.elysiumcore$setLogo(null);
@@ -76,7 +75,7 @@ public final class MainMenuLayout {
     }
 
     private static int arrange(Screen screen, List<ClickableWidget> widgets, int top, ButtonWidget anchor,
-            ButtonWidget options, ButtonWidget quit, ElysiumCoreConfig.Cosmetic cfg) {
+            ButtonWidget options, ButtonWidget quit, ElysiumCoreClientConfig.Cosmetic cfg) {
         int anchorY = anchor.getY();
         int last = Math.max(options.getY(), quit.getY());
         int bottom = Math.max(options.getY() + options.getHeight(), quit.getY() + quit.getHeight());
@@ -86,23 +85,43 @@ public final class MainMenuLayout {
         int step = anchor.getHeight() + MainMenu.ROW_GAP;
         int lift = Math.max(0, bottom + step + MainMenu.BOTTOM_MARGIN - screen.height);
         boolean affiliate = cfg.doAffiliateButton && (lift == 0 || top - lift >= MainMenu.AFFILIATE_MIN_TOP);
-        int dy = affiliate ? -lift : 0;
-        if (cfg.doCustomMainMenuLogo)
-            dy += LogoBounds.offset(top + dy, bottom + dy + (affiliate ? step : 0), screen.height);
 
         int padding = MainMenu.ICON_SIZE + MainMenu.ICON_GAP;
         int left = Math.min(anchor.getX(), options.getX()) - padding;
         int right = Math.max(anchor.getX() + anchor.getWidth(), quit.getX() + quit.getWidth()) + padding;
+
+        int footerCompression = 0;
+        if (!affiliate && options.getY() == quit.getY()) {
+            int previousBottom = anchorY + anchor.getHeight();
+            for (ClickableWidget widget : widgets) {
+                int y = widget.getY();
+                if (y >= anchorY && y < last
+                        && y + widget.getHeight() <= last
+                        && widget.getX() >= left
+                        && widget.getX() + widget.getWidth() <= right
+                        && widget.getHeight() == anchor.getHeight()
+                        && widget.getWidth() >= options.getWidth()) {
+                    previousBottom = Math.max(previousBottom, y + widget.getHeight());
+                }
+            }
+            footerCompression = Math.max(0, last - previousBottom - MainMenu.ROW_GAP);
+        }
+
+        int dy = affiliate ? -lift : 0;
+        if (cfg.doCustomMainMenuLogo)
+            dy += LogoBounds.offset(top + dy, bottom - footerCompression + dy + (affiliate ? step : 0), screen.height);
+
         for (ClickableWidget widget : widgets) {
             int y = widget.getY();
             if (y < top || y > last || widget.getX() < left || widget.getX() + widget.getWidth() > right)
                 continue;
             if (y == last || widget.getHeight() == anchor.getHeight())
-                widget.setY(y + dy + (affiliate && y > anchorY ? step : 0));
+                widget.setY(y + dy + (affiliate && y > anchorY ? step : 0)
+                        - (y == last ? footerCompression : 0));
         }
         if (affiliate) {
             add(screen, ButtonWidget.builder(Text.translatable("elysiumcore.affiliate"),
-                    b -> ConfirmLinkScreen.open(screen, Constants.Links.AFFILIATE_LINK))
+                    b -> ConfirmLinkScreen.open(screen, cfg.affiliateLink))
                     .dimensions(anchor.getX(), anchorY + dy + step, anchor.getWidth(), anchor.getHeight())
                     .build());
         }
@@ -114,13 +133,13 @@ public final class MainMenuLayout {
             int x = options.getX() - 2 * (MainMenu.ICON_GAP + MainMenu.ICON_SIZE);
             addLinkButton(screen, x, options.getY(),
                     Textures.WIKI_BUTTON_UNFOCUSED_TEXTURE, Textures.WIKI_BUTTON_FOCUSED_TEXTURE,
-                    Constants.Links.WIKI_LINK, "elysiumcore.tooltip.wiki");
+                    ElysiumCoreClientConfig.config.cosmetic.wikiLink, "elysiumcore.tooltip.wiki");
         }
         if (quit != null) {
             int x = quit.getX() + quit.getWidth() + 2 * MainMenu.ICON_GAP + MainMenu.ICON_SIZE;
             addLinkButton(screen, x, quit.getY(),
                     Textures.DISCORD_BUTTON_UNFOCUSED_TEXTURE, Textures.DISCORD_BUTTON_FOCUSED_TEXTURE,
-                    Constants.Links.DISCORD_LINK, "elysiumcore.tooltip.discord");
+                    ElysiumCoreClientConfig.config.cosmetic.discordLink, "elysiumcore.tooltip.discord");
         }
     }
 

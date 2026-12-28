@@ -11,7 +11,7 @@ import com.llamalad7.mixinextras.sugar.Local;
 import com.llamalad7.mixinextras.sugar.Share;
 import com.llamalad7.mixinextras.sugar.ref.LocalBooleanRef;
 
-import net.fyoncle.elysiumcore.ElysiumCoreConfig;
+import net.fyoncle.elysiumcore.ElysiumCoreClientConfig;
 import net.minecraft.enchantment.Enchantment;
 import net.minecraft.item.ItemStack;
 import net.minecraft.item.Items;
@@ -29,7 +29,7 @@ public abstract class HeldItemInfoNoBookEnchantLevelsMixin {
 
     @ModifyExpressionValue(method = "appendEnchantments*", at = @At(value = "FIELD", target = "Lio/github/a5b84/helditeminfo/TooltipBuilder;stack"), require = 1)
     private static ItemStack elysiumcore$checkBook(ItemStack stack, @Share("hideLevel") LocalBooleanRef hideLevel) {
-        hideLevel.set(ElysiumCoreConfig.config.compatibility.heldItemInfoHideBookEnchantLevels
+        hideLevel.set(ElysiumCoreClientConfig.config.compatibility.heldItemInfoHideBookEnchantLevels
                 && stack.isOf(Items.ENCHANTED_BOOK));
         return stack;
     }

@@ -11,7 +11,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 
-import net.fyoncle.elysiumcore.ElysiumCoreConfig;
+import net.fyoncle.elysiumcore.ElysiumCoreClientConfig;
 import net.fyoncle.elysiumcore.custommenus.CreateWorldLayout;
 import net.minecraft.client.gui.screen.Screen;
 import net.minecraft.client.gui.screen.world.CreateWorldScreen;
@@ -42,7 +42,7 @@ public abstract class CreateWorldLayoutMixin extends Screen {
     private TabNavigationWidget.Builder elysiumcore$prepareTabs(TabNavigationWidget.Builder builder, Tab[] tabs,
             Operation<TabNavigationWidget.Builder> original) {
         Tab[] prepared = elysiumcore$layout.prepare(tabs, this::addDrawableChild, width, height,
-                ElysiumCoreConfig.config.cosmetic.doCustomCreateWorldLayout);
+                ElysiumCoreClientConfig.config.cosmetic.doCustomCreateWorldLayout);
         return original.call(builder, prepared);
     }
 
@@ -54,6 +54,6 @@ public abstract class CreateWorldLayoutMixin extends Screen {
     @Inject(method = "render", at = @At("HEAD"))
     private void elysiumcore$layoutTab(CallbackInfo ci) {
         elysiumcore$layout.update(tabManager.getCurrentTab(), children(), width, layout.getHeaderHeight(),
-                height - layout.getFooterHeight(), ElysiumCoreConfig.config.cosmetic.doCenteredScreens);
+                height - layout.getFooterHeight(), ElysiumCoreClientConfig.config.cosmetic.doCenteredScreens);
     }
 }

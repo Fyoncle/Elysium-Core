@@ -6,7 +6,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 
-import net.fyoncle.elysiumcore.ElysiumCoreConfig;
+import net.fyoncle.elysiumcore.ElysiumCoreClientConfig;
 import net.minecraft.component.type.ItemEnchantmentsComponent;
 import net.minecraft.enchantment.Enchantment;
 import net.minecraft.registry.entry.RegistryEntry;
@@ -20,7 +20,7 @@ public abstract class BookshelfInspectorNoEnchantLevelsMixin {
             ItemEnchantmentsComponent instance,
             RegistryEntry<Enchantment> enchantment,
             Operation<Integer> original) {
-        if (!ElysiumCoreConfig.config.compatibility.bookshelfInspectorHideEnchantLevels)
+        if (!ElysiumCoreClientConfig.config.compatibility.bookshelfInspectorHideEnchantLevels)
             return original.call(instance, enchantment);
         return 1;
     }
