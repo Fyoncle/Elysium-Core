@@ -17,7 +17,7 @@ public class ElysiumCoreClientConfig extends Config {
     public State state = new State();
 
     public ElysiumCoreClientConfig() {
-        super(Identifier.of(ElysiumCoreClient.MOD_ID, "config"));
+        super(Identifier.of(ElysiumCoreClient.MOD_ID, "client"));
     }
 
     public boolean registerElysiumCoreResourcePack = true;
