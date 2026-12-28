@@ -37,6 +37,7 @@ public abstract class UnchangedResourcePackReloadMixin {
                 && manager == client.getResourcePackManager()) {
             List<String> loaded = client.getResourceManager().streamResourcePacks()
                     .map(ResourcePack::getId)
+                    .filter(id -> !id.equals("shapegen_generated"))
                     .toList();
 
             List<String> selected = manager.getEnabledProfiles().stream()

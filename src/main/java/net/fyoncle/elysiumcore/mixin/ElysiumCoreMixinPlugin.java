@@ -46,6 +46,7 @@ public final class ElysiumCoreMixinPlugin implements IMixinConfigPlugin {
             Map.entry("compatibility.AstrocraftSunsetMixin", List.of("astrocraft")),
             Map.entry("compatibility.AstrocraftFogColorMixin", List.of("astrocraft")),
             Map.entry("cosmetic.HidePaxiResourcePacksMixin", List.of("paxi", "paxiextra")),
+            Map.entry("compatibility.PaxiKiwiResourcePackSourceMixin", List.of("paxi", "kiwi")),
             Map.entry("compatibility.ClassicFarlandsPrecisionMixin", List.of("classicfarlands")),
             Map.entry("compatibility.ClassicFarlandsC2MEPerlinMixin", List.of("classicfarlands", "c2me")),
             Map.entry("accessor.PerlinNoiseSamplerInvoker", List.of("classicfarlands", "c2me")),
