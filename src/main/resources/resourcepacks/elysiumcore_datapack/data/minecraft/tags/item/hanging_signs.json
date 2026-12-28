@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {"id": "bountifulfares:hoary_hanging_sign", "required": false},
+    {"id": "bountifulfares:walnut_hanging_sign", "required": false},
+    {"id": "subterrous:virid_hanging_sign", "required": false},
+    {"id": "subterrous:rootwood_hanging_sign", "required": false}
+  ]
+}

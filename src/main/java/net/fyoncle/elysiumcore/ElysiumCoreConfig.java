@@ -59,6 +59,7 @@ public class ElysiumCoreConfig extends Config {
         public boolean dimensionalTearsEmiRecipes = true;
         public boolean astrocraftSkyColorFix = true;
         public boolean unchangedResourcePackReloadFix = true;
+        public boolean choppersDelightEmiRecipes = true;
     }
 
     public static class State extends ConfigSection {
