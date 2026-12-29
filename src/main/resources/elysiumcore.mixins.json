@@ -23,7 +23,7 @@
   "client": [
     "MixinClientPackSource",
     "accessor.EntryListWidgetAccessor",
-    "compatibility.PaxiKiwiResourcePackSourceMixin",
+    "compatibility.ResourcePackFormatFixMixin",
     "compatibility.UnchangedResourcePackReloadMixin",
     "compatibility.ParticleInteractionsFixMixin",
     "compatibility.InmisAddonTrinketsTintFixMixin",

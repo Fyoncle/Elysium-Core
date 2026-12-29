@@ -68,14 +68,14 @@ dependencies {
     modCompileOnly "maven.modrinth:GJPO8KoR:${project.classicFarlandsVersion}"
 
     // Every Compat (Wood Good)
-    modCompileOnly "maven.modrinth:eiktJyw1:EGHQm2D8"
+    modCompileOnly "maven.modrinth:eiktJyw1:${project.everyCompatVersion}"
 
     // Moonlight Lib
-    modCompileOnly "maven.modrinth:twkfQtEc:wummQGeJ"
+    modCompileOnly "maven.modrinth:twkfQtEc:${project.moonlightVersion}"
 
     // Dramatic Doors
-    modCompileOnly "maven.modrinth:dramatic-doors:X5oMCwaA"
-
+    modCompileOnly "maven.modrinth:dramatic-doors:${project.dramaticDoorsVersion}"
+    
     // Mixin Squared (library)
     include(implementation(annotationProcessor("com.github.bawnorton.mixinsquared:mixinsquared-fabric:0.3.7-beta.1")))
 

@@ -68,6 +68,7 @@ public class ElysiumCoreClientConfig extends Config {
         public boolean dimensionalTearsEmiRecipes = true;
         public boolean choppersDelightEmiRecipes = true;
         public boolean vanillaBackportBundleEmiRecipes = true;
+        public boolean resourcePackFormatFix = true;
     }
 
     public static class State extends ConfigSection {
