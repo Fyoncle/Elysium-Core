@@ -34,9 +34,6 @@ dependencies {
     // Superb Steeds
     modCompileOnly "maven.modrinth:UIZkbR3j:${project.superbSteedsVersion}"
 
-    // Inmis
-    modCompileOnly "maven.modrinth:I0UYcPa0:${project.inmisVersion}"
-
     // EMI
     modCompileOnly "maven.modrinth:emi:${project.emiVersion}"
 

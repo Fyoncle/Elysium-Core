@@ -49,7 +49,6 @@ public class ElysiumCoreClientConfig extends Config {
 
     public static class Compatibility extends ConfigSection {
         public boolean particleInteractionsZFightFix = true;
-        public boolean inmisAddonTrinketsTintFix = true;
         public boolean tideHookCullingFix = true;
 
         @RequiresAction(action = Action.RESTART)
