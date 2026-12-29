@@ -1,7 +1,7 @@
 {
   "elysiumcore.ramwarningscreen.warning_line1": "§fआपने दिया है %s जीबी §fमेमोरी मॉडपैक को जो इसे चलाने के लिए काफी नहीं है।.",
-  "elysiumcore.ramwarningscreen.warning_line2": "§fकृपया दे दे §nकम से कम§r §65 जीबी §fरैम।.",
-  "elysiumcore.ramwarningscreen.warning_line3": "§fसबसे अच्छा अनुभव के लिए, §a§l6 जीबी §fया ज़्यादा §lअच्छा §fहै।.",
+  "elysiumcore.ramwarningscreen.warning_line2": "§fकृपया दे दे §nकम से कम§r §6%s जीबी §fरैम।.",
+  "elysiumcore.ramwarningscreen.warning_line3": "§fसबसे अच्छा अनुभव के लिए, §a§l%s जीबी §fया ज़्यादा §lअच्छा §fहै।.",
   "elysiumcore.ramwarningscreen.button_open_guide": "गाइड खोलो",
   "elysiumcore.ramwarningscreen.button_ignore": "ध्यान न दे",
   "elysiumcore.ramwarningscreen.button_dont_warn_again": "फिर से मत दिखाओ"

@@ -1,7 +1,7 @@
 {
   "elysiumcore.ramwarningscreen.warning_line1": "§fJe hebt maar %s GB §fgeheugen toegekend aan de modpack, dit is niet genoeg.",
-  "elysiumcore.ramwarningscreen.warning_line2": "§fReserveer §nminimaal§r §65 GB §fRAM geheugen.",
-  "elysiumcore.ramwarningscreen.warning_line3": "§fVoor de beste ervaring wordt §a§l6 GB §fof meer §laanbevolen§f.",
+  "elysiumcore.ramwarningscreen.warning_line2": "§fReserveer §nminimaal§r §6%s GB §fRAM geheugen.",
+  "elysiumcore.ramwarningscreen.warning_line3": "§fVoor de beste ervaring wordt §a§l%s GB §fof meer §laanbevolen§f.",
   "elysiumcore.ramwarningscreen.button_open_guide": "Open Gids",
   "elysiumcore.ramwarningscreen.button_ignore": "Negeren",
   "elysiumcore.ramwarningscreen.button_dont_warn_again": "Niet meer weergeven"

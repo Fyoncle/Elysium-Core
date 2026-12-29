@@ -1,7 +1,7 @@
 {
   "elysiumcore.ramwarningscreen.warning_line1": "§fAnda telah mengalokasikan %s GB §fmemori ke modpack, yang dimana tidak cukup untuk menjalankannya.",
-  "elysiumcore.ramwarningscreen.warning_line2": "§fTolong alokasikan §nminimal§r §65 GB §fRAM.",
-  "elysiumcore.ramwarningscreen.warning_line3": "§fUntuk pengalaman terbaik, §a§l6 GB §fatau lebih §ldisarankan§f.",
+  "elysiumcore.ramwarningscreen.warning_line2": "§fTolong alokasikan §nminimal§r §6%s GB §fRAM.",
+  "elysiumcore.ramwarningscreen.warning_line3": "§fUntuk pengalaman terbaik, §a§l%s GB §fatau lebih §ldisarankan§f.",
   "elysiumcore.ramwarningscreen.button_open_guide": "Buka Panduan",
   "elysiumcore.ramwarningscreen.button_ignore": "Abaikan",
   "elysiumcore.ramwarningscreen.button_dont_warn_again": "Jangan Tampilkan Lagi"

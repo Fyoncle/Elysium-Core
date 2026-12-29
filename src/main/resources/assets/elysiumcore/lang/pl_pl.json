@@ -1,7 +1,7 @@
 {
   "elysiumcore.ramwarningscreen.warning_line1": "§fPrzydzieliłeś %s GB §fpamięci paczce modów, to nie wystarczy, żeby działała poprawnie.",
-  "elysiumcore.ramwarningscreen.warning_line2": "§fProszę przeznacz §nminimum§r §65 GB §fRAMu.",
-  "elysiumcore.ramwarningscreen.warning_line3": "§fDla najlepszych doświadczeń zaleca się §a§l6 GB §flub §lwięcej§f.",
+  "elysiumcore.ramwarningscreen.warning_line2": "§fProszę przeznacz §nminimum§r §6%s GB §fRAMu.",
+  "elysiumcore.ramwarningscreen.warning_line3": "§fDla najlepszych doświadczeń zaleca się §a§l%s GB §flub §lwięcej§f.",
   "elysiumcore.ramwarningscreen.button_open_guide": "Otwórz przewodnik",
   "elysiumcore.ramwarningscreen.button_ignore": "Zignoruj",
   "elysiumcore.ramwarningscreen.button_dont_warn_again": "Nie pokazuj ponownie"

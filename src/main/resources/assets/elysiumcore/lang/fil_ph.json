@@ -1,7 +1,7 @@
 {
   "elysiumcore.ramwarningscreen.warning_line1": "§fNaglaan ka ng %s GB §fof memory sa modpack na hindi sapat para patakbuhin ito.",
-  "elysiumcore.ramwarningscreen.warning_line2": "§fMangyaring, maglaan ng §nminimum§r §fof §65 GB §fof RAM.",
-  "elysiumcore.ramwarningscreen.warning_line3": "§fPara sa pinakamagandang ng karanasan, §a§l6 GB §fpara sa ihigit pa ay §linirerekomenda§f.",
+  "elysiumcore.ramwarningscreen.warning_line2": "§fMangyaring, maglaan ng §nminimum§r §fof §6%s GB §fof RAM.",
+  "elysiumcore.ramwarningscreen.warning_line3": "§fPara sa pinakamagandang ng karanasan, §a§l%s GB §fpara sa ihigit pa ay §linirerekomenda§f.",
   "elysiumcore.ramwarningscreen.button_open_guide": "Bukas na bagay",
   "elysiumcore.ramwarningscreen.button_ignore": "Huwag pansinin",
   "elysiumcore.ramwarningscreen.button_dont_warn_again": "Wag mo nang ipakita mo ulit"

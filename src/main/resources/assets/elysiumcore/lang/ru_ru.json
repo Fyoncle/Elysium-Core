@@ -1,7 +1,7 @@
 {
   "elysiumcore.ramwarningscreen.warning_line1": "§fВы выделили %s GB §fоперативной памяти, что недостаточно для его работы.",
-  "elysiumcore.ramwarningscreen.warning_line2": "§fПожалуйста, выделите §nкак минимум§r §65 GB §fОЗУ.",
-  "elysiumcore.ramwarningscreen.warning_line3": "§fДля комфортной игры §lрекомендуется§f §a§l6 GB §fили больше.",
+  "elysiumcore.ramwarningscreen.warning_line2": "§fПожалуйста, выделите §nкак минимум§r §6%s GB §fОЗУ.",
+  "elysiumcore.ramwarningscreen.warning_line3": "§fДля комфортной игры §lрекомендуется§f §a§l%s GB §fили больше.",
   "elysiumcore.ramwarningscreen.button_open_guide": "Открыть гайд",
   "elysiumcore.ramwarningscreen.button_ignore": "Игнорировать",
   "elysiumcore.ramwarningscreen.button_dont_warn_again": "Больше не показывать"

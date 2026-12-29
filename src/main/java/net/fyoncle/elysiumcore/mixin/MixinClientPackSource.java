@@ -23,7 +23,7 @@ public class MixinClientPackSource {
     }
 
     @Inject(method = { "register" }, at = { @At("RETURN") })
-    private void paxi_loadPaxiPacksClientFabric(Consumer<ResourcePackProfile> consumer, CallbackInfo callback) {
+    private void elysiumcore$registerResourcePack(Consumer<ResourcePackProfile> consumer, CallbackInfo callback) {
         if (this.thisIsClientPackProvider(this)) {
             if (this.elysiumCorePackProvider == null) {
                 this.elysiumCorePackProvider = new ElysiumCoreResourcePackProvider();

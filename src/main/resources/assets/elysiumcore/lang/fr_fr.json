@@ -1,7 +1,7 @@
 {
   "elysiumcore.ramwarningscreen.warning_line1": "§fVous avez alloué %s Go §fde mémoire au modpack, ce qui n'est pas assez pour le faire tourner.",
-  "elysiumcore.ramwarningscreen.warning_line2": "§fVeuillez allouer un §nminimum§r §fde §65 Go §fde RAM.",
-  "elysiumcore.ramwarningscreen.warning_line3": "§fPour une expérience optimale, §a§l6 Go §fou plus est §lrecommandé§f.",
+  "elysiumcore.ramwarningscreen.warning_line2": "§fVeuillez allouer un §nminimum§r §fde §6%s Go §fde RAM.",
+  "elysiumcore.ramwarningscreen.warning_line3": "§fPour une expérience optimale, §a§l%s Go §fou plus est §lrecommandé§f.",
   "elysiumcore.ramwarningscreen.button_open_guide": "Ouvrir le guide",
   "elysiumcore.ramwarningscreen.button_ignore": "Ignorer",
   "elysiumcore.ramwarningscreen.button_dont_warn_again": "Ne plus montrer"
