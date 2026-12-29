@@ -62,11 +62,12 @@ public class ElysiumCoreClientConfig extends Config {
         public boolean heldItemInfoHideBookEnchantLevels = true;
         public int heldItemInfoMountedVerticalOffset = 20;
         public boolean enchantmentInsightsHideBookEnchantLevels = true;
-        public boolean snowySpiritCookieRecipeViewerFix = true;
-        public boolean dimensionalTearsEmiRecipes = true;
         public boolean astrocraftSkyColorFix = true;
         public boolean unchangedResourcePackReloadFix = true;
+        public boolean snowySpiritCookieRecipeViewerFix = true;
+        public boolean dimensionalTearsEmiRecipes = true;
         public boolean choppersDelightEmiRecipes = true;
+        public boolean vanillaBackportBundleEmiRecipes = true;
     }
 
     public static class State extends ConfigSection {

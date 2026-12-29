@@ -46,6 +46,10 @@ Everything else is optional and only gets registered conditionally. Full list of
 |---|---|---|
 | [Fabric API](https://github.com/FabricMC/fabric-api/issues/3656) | Fix | Prevents unnecessary resource reloads when leaving the resource pack screen without changing the selected packs or their order. |
 | [EMI](https://modrinth.com/mod/emi) | Compat | Adds EMI configuration tweaks for the modpack. |
+| [Exposure](https://modrinth.com/mod/exposure) | Compatibility | Adds support for Better Archeology brushes in photograph aging and displays the recipe in EMI. |
+| [Horseman](https://modrinth.com/mod/horseman) | Compatibility | Displays the copper horn crafting recipe in EMI. |
+| [Chopper's Delight](https://modrinth.com/mod/choppers-delight) + [EMI](https://modrinth.com/mod/emi) | Compat | Displays decorated cutting board crafting recipes with matching wood types and banner patterns in EMI. |
+| [Vanilla Backport](https://modrinth.com/mod/vanillabackport) + [EMI](https://modrinth.com/mod/emi) | Compat | Displays bundle dyeing recipes in EMI. |
 | [Field Guide](https://modrinth.com/mod/field-guide) | Compat | Adds Field Guide configuration tweaks (entity blacklist). |
 | [End Remastered](https://modrinth.com/mod/endrem) + [The Lost Castle](https://modrinth.com/mod/the-lost-castle) | Compat | Adds custom Eye of Ender warning translations so both mods work together. |
 | [End Remastered](https://modrinth.com/mod/endrem) + [Datapatched](https://modrinth.com/mod/datapatched) | Feature | Adds 2 loot tables for End Remastered eyes, injected through Datapatched. |
@@ -76,9 +80,6 @@ Everything else is optional and only gets registered conditionally. Full list of
 | [Async Locator Refined](https://modrinth.com/mod/async-locator-refined) | Fix | Fixes issue [#13](https://github.com/alvaro842/AsyncLocator-Refined/issues/13), falling back to default locator if a container was broken with a unloaded map in it. |
 | [Subterrous](https://modrinth.com/mod/subterrous) | Tweak | Disables Wolfram ore generation and makes their axolotl variants spawn alongside [More Axolotl Variants](https://modrinth.com/mod/mavm) ones |
 | [NiftyCarts](https://modrinth.com/mod/niftycarts) | Compatibility | Adds seed drill support for crops from Farmer's Delight, Rustic Delight and Bountiful Fares. |
-| [Exposure](https://modrinth.com/mod/exposure) | Compatibility | Adds support for Better Archeology brushes in photograph aging and displays the recipe in EMI. |
-| [Horseman](https://modrinth.com/mod/horseman) | Compatibility | Displays the copper horn crafting recipe in EMI. |
-| [Chopper's Delight](https://modrinth.com/mod/choppers-delight) + [EMI](https://modrinth.com/mod/emi) | Compat | Displays decorated cutting board crafting recipes with matching wood types and banner patterns in EMI. |
 | [Punchy!](https://modrinth.com/mod/punchy-fpa) | Compatibility | Adds compatibility for Better Archeology brushes, Supplementaries slingshots and lunch baskets, Farmer's Delight skillets, Horseman and It Takes a Pillage horns, and modded lantern physics. |
 | [Farmer's Knives](https://modrinth.com/mod/farmers-knives) | Fix | Fixes knives missing from the creative tab and restores fire resistance for Advanced Netherite knives on Fabric. |
 | [Paxi Extra](https://modrinth.com/mod/paxi-extra) | Feature | Hides automatically managed resource packs from the selection screen while keeping them enabled. |

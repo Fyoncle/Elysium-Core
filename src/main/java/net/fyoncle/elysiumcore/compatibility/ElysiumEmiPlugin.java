@@ -22,6 +22,7 @@ import net.minecraft.component.DataComponentTypes;
 import net.minecraft.component.type.BannerPatternsComponent;
 import net.minecraft.item.BannerItem;
 import net.minecraft.item.BrushItem;
+import net.minecraft.item.DyeItem;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.item.Items;
@@ -47,6 +48,7 @@ public class ElysiumEmiPlugin implements EmiPlugin {
                 registerComponentRecipe(registry, "horseman", "copper_horn", "minecraft:goat_horn",
                                 "horseman:copper_horn");
                 registerDecoratedCuttingBoardRecipe(registry);
+                registerBundleColoringRecipes(registry);
 
                 if (!ElysiumCoreClientConfig.config.compatibility.dimensionalTearsEmiRecipes
                                 || !Registries.ITEM.containsId(TEARS_BOTTLE)) {
@@ -79,6 +81,83 @@ public class ElysiumEmiPlugin implements EmiPlugin {
                                 .output(result)
                                 .supportsRecipeTree(false)
                                 .build());
+        }
+
+        private static void registerBundleColoringRecipes(EmiRegistry registry) {
+                if (!ElysiumCoreClientConfig.config.compatibility.vanillaBackportBundleEmiRecipes) {
+                        return;
+                }
+
+                var world = MinecraftClient.getInstance().world;
+                var entry = registry.getRecipeManager().get(Identifier.ofVanilla("bundle_coloring"));
+
+                if (world == null || entry.isEmpty()
+                                || !(entry.get().value() instanceof CraftingRecipe recipe)
+                                || !Identifier.ofVanilla("crafting_special_bundlecoloring")
+                                                .equals(Registries.RECIPE_SERIALIZER.getId(recipe.getSerializer()))) {
+                        return;
+                }
+
+                TagKey<Item> bundleTag = TagKey.of(RegistryKeys.ITEM, Identifier.ofVanilla("bundles"));
+                List<ItemStack> bundles = Arrays.stream(Ingredient.fromTag(bundleTag).getMatchingStacks())
+                                .filter(stack -> !registry.isStackDisabled(EmiStack.of(stack)))
+                                .toList();
+
+                for (DyeColor color : DyeColor.values()) {
+                        List<ItemStack> dyes = Registries.ITEM.stream()
+                                        .filter(item -> item instanceof DyeItem dye && dye.getColor() == color)
+                                        .map(ItemStack::new)
+                                        .filter(stack -> !registry.isStackDisabled(EmiStack.of(stack)))
+                                        .toList();
+
+                        if (dyes.isEmpty()) {
+                                continue;
+                        }
+
+                        List<EmiStack> inputs = new ArrayList<>();
+                        ItemStack result = ItemStack.EMPTY;
+
+                        for (ItemStack bundle : bundles) {
+                                CraftingRecipeInput input = CraftingRecipeInput.create(2, 1,
+                                                List.of(bundle.copy(), dyes.getFirst().copy()));
+
+                                if (!recipe.matches(input, world)) {
+                                        continue;
+                                }
+
+                                ItemStack output = recipe.craft(input, world.getRegistryManager());
+                                if (output.isEmpty() || output.getItem() == bundle.getItem()
+                                                || registry.isStackDisabled(EmiStack.of(output))) {
+                                        continue;
+                                }
+
+                                inputs.add(EmiStack.of(bundle));
+                                result = output;
+                        }
+
+                        if (inputs.isEmpty()) {
+                                continue;
+                        }
+
+                        registry.addRecipe(new EmiCraftingRecipe(
+                                        List.of(
+                                                        EmiIngredient.of(inputs),
+                                                        EmiIngredient.of(dyes.stream().map(EmiStack::of).toList())),
+                                        EmiStack.of(result),
+                                        Identifier.of(ElysiumCoreClient.MOD_ID,
+                                                        "/crafting/vanillabackport/bundle_coloring/" + color.getName()),
+                                        true) {
+                                @Override
+                                public boolean supportsRecipeTree() {
+                                        return false;
+                                }
+
+                                @Override
+                                public boolean hideCraftable() {
+                                        return true;
+                                }
+                        });
+                }
         }
 
         private static void registerComponentRecipe(EmiRegistry registry, String namespace, String recipePath,
