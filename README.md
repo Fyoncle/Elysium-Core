@@ -50,6 +50,7 @@ Everything else is optional and only gets registered conditionally. Full list of
 | [Horseman](https://modrinth.com/mod/horseman) | Compatibility | Displays the copper horn crafting recipe in EMI. |
 | [Chopper's Delight](https://modrinth.com/mod/choppers-delight) + [EMI](https://modrinth.com/mod/emi) | Compat | Displays decorated cutting board crafting recipes with matching wood types and banner patterns in EMI. |
 | [Vanilla Backport](https://modrinth.com/mod/vanillabackport) + [EMI](https://modrinth.com/mod/emi) | Compat | Displays bundle dyeing recipes in EMI. |
+| [Supplementaries](https://modrinth.com/mod/supplementaries) + [Vanilla Backport](https://modrinth.com/mod/vanillabackport) + [EMI](https://modrinth.com/mod/emi) | Compat | Displays bundle color removal recipes using soap in EMI. |
 | [Field Guide](https://modrinth.com/mod/field-guide) | Compat | Adds Field Guide configuration tweaks (entity blacklist). |
 | [End Remastered](https://modrinth.com/mod/endrem) + [The Lost Castle](https://modrinth.com/mod/the-lost-castle) | Compat | Adds custom Eye of Ender warning translations so both mods work together. |
 | [End Remastered](https://modrinth.com/mod/endrem) + [Datapatched](https://modrinth.com/mod/datapatched) | Feature | Adds 2 loot tables for End Remastered eyes, injected through Datapatched. |

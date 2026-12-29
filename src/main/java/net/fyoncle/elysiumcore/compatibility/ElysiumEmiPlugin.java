@@ -49,6 +49,7 @@ public class ElysiumEmiPlugin implements EmiPlugin {
                                 "horseman:copper_horn");
                 registerDecoratedCuttingBoardRecipe(registry);
                 registerBundleColoringRecipes(registry);
+                registerBundleWashingRecipe(registry);
 
                 if (!ElysiumCoreClientConfig.config.compatibility.dimensionalTearsEmiRecipes
                                 || !Registries.ITEM.containsId(TEARS_BOTTLE)) {
@@ -158,6 +159,65 @@ public class ElysiumEmiPlugin implements EmiPlugin {
                                 }
                         });
                 }
+        }
+
+        private static void registerBundleWashingRecipe(EmiRegistry registry) {
+                if (!ElysiumCoreClientConfig.config.compatibility.vanillaBackportBundleEmiRecipes) {
+                        return;
+                }
+
+                var world = MinecraftClient.getInstance().world;
+                var entry = registry.getRecipeManager().get(Identifier.of("supplementaries", "soap/clear"));
+                Identifier soapId = Identifier.of("supplementaries", "soap");
+
+                if (world == null || entry.isEmpty()
+                                || !(entry.get().value() instanceof CraftingRecipe recipe)
+                                || !Registries.ITEM.containsId(soapId)) {
+                        return;
+                }
+
+                ItemStack soap = Registries.ITEM.get(soapId).getDefaultStack();
+                if (registry.isStackDisabled(EmiStack.of(soap))
+                                || registry.isStackDisabled(EmiStack.of(Items.BUNDLE))) {
+                        return;
+                }
+
+                TagKey<Item> bundleTag = TagKey.of(RegistryKeys.ITEM, Identifier.ofVanilla("bundles"));
+                List<EmiStack> inputs = new ArrayList<>();
+
+                for (ItemStack bundle : Ingredient.fromTag(bundleTag).getMatchingStacks()) {
+                        if (bundle.isOf(Items.BUNDLE) || registry.isStackDisabled(EmiStack.of(bundle))) {
+                                continue;
+                        }
+
+                        CraftingRecipeInput input = CraftingRecipeInput.create(2, 1,
+                                        List.of(bundle.copy(), soap.copy()));
+
+                        if (recipe.matches(input, world)
+                                        && recipe.craft(input, world.getRegistryManager()).isOf(Items.BUNDLE)) {
+                                inputs.add(EmiStack.of(bundle));
+                        }
+                }
+
+                if (inputs.isEmpty()) {
+                        return;
+                }
+
+                registry.addRecipe(new EmiCraftingRecipe(
+                                List.of(EmiIngredient.of(inputs), EmiStack.of(soap)),
+                                EmiStack.of(Items.BUNDLE),
+                                Identifier.of(ElysiumCoreClient.MOD_ID, "/crafting/supplementaries/bundle_washing"),
+                                true) {
+                        @Override
+                        public boolean supportsRecipeTree() {
+                                return false;
+                        }
+
+                        @Override
+                        public boolean hideCraftable() {
+                                return true;
+                        }
+                });
         }
 
         private static void registerComponentRecipe(EmiRegistry registry, String namespace, String recipePath,
