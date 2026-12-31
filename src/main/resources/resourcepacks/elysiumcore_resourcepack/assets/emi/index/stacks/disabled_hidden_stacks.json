@@ -3,6 +3,7 @@
   "removed": [
     "item:moonlight:placeable_item",
     "item:moonlight:spawn_box",
+    "fluid:streamsreflowing:stream",
     "mob_effect:rearm:backstep_effect",
     "mob_effect:rearm:dragon_breath"
   ]

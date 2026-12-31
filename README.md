@@ -95,6 +95,8 @@ Everything else is optional and only gets registered conditionally. Full list of
 | [Classic Farlands](https://modrinth.com/mod/classic-farlands) + [C2ME](https://modrinth.com/mod/c2me-fabric) | Compat | Fixes Far Lands generation at custom distances while retaining C2ME's Java Perlin optimizations for normal terrain. |
 | [Simple Voice Chat](https://modrinth.com/mod/simple-voice-chat) | Tweak | Disables voice chat in private singleplayer worlds while preserving LAN and multiplayer functionality. |
 | [LAN Server Properties](https://github.com/rikka0w0/LanServerProperties) | Tweak | Replaces Player Reporting with an Edit LAN button while hosting a LAN world, instead of adding a separate icon. |
+| [CIT Resewn](https://modrinth.com/mod/cit-resewn) | Optimization | Optimizes potion texture condition checks by avoiding unnecessary NBT conversion and JSON parsing. |
+| [EMI](https://modrinth.com/mod/emi) | Optimization | Enables cached item rendering for potions and tipped arrows to reduce recipe viewer FPS drops. |
 | Several Mods | Fix | Fixes many mods not properly utilizing tags |
 
 </details>

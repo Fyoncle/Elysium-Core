@@ -71,6 +71,8 @@ public class ElysiumCoreClientConfig extends Config {
         public boolean resourcePackFormatFix = true;
         public boolean disableVoiceChatInSingleplayer = true;
         public boolean lspEditLanButton = true;
+        public boolean citResewnPotionOptimization = true;
+        public boolean emiPotionBatching = true;
     }
 
     public static class State extends ConfigSection {

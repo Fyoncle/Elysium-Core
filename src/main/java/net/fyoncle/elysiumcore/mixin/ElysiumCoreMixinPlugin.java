@@ -51,6 +51,8 @@ public final class ElysiumCoreMixinPlugin implements IMixinConfigPlugin {
             Map.entry("compatibility.VoiceChatSingleplayerMixin", List.of("voicechat")),
             Map.entry("compatibility.LspEditLanButtonMixin", List.of("lanserverproperties")),
             Map.entry("compatibility.PunchyGingerbreadCookieMixin", List.of("snowyspirit", "punchy")),
+            Map.entry("compatibility.CITResewnPotionConditionMixin", List.of("citresewn", "citresewn-defaults")),
+            Map.entry("compatibility.EMIPotionBatchingMixin", List.of("emi")),
             Map.entry("compatibility.DramaticDoorsEveryCompatMixin", List.of("dramaticdoors", "everycomp")));
 
     private String mixinPackagePrefix = "";

@@ -75,6 +75,9 @@ dependencies {
 
     // Simple Voice Chat
     modCompileOnly "maven.modrinth:9eGKb6K1:${project.voiceChatVersion}"
+
+    // CIT Resewn
+    modCompileOnly "maven.modrinth:cit-resewn:${project.citResewnVersion}"
     
     // Mixin Squared (library)
     include(implementation(annotationProcessor("com.github.bawnorton.mixinsquared:mixinsquared-fabric:0.3.7-beta.1")))

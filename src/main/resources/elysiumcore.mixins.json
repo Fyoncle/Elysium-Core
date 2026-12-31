@@ -24,6 +24,8 @@
     "MixinClientPackSource",
     "accessor.EntryListWidgetAccessor",
     "compatibility.ResourcePackFormatFixMixin",
+    "compatibility.CITResewnPotionConditionMixin",
+    "compatibility.EMIPotionBatchingMixin",
     "compatibility.UnchangedResourcePackReloadMixin",
     "compatibility.PunchyGingerbreadCookieMixin",
     "compatibility.ParticleInteractionsFixMixin",
