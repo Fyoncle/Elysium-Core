@@ -72,6 +72,9 @@ dependencies {
 
     // Dramatic Doors
     modCompileOnly "maven.modrinth:dramatic-doors:${project.dramaticDoorsVersion}"
+
+    // Simple Voice Chat
+    modCompileOnly "maven.modrinth:9eGKb6K1:${project.voiceChatVersion}"
     
     // Mixin Squared (library)
     include(implementation(annotationProcessor("com.github.bawnorton.mixinsquared:mixinsquared-fabric:0.3.7-beta.1")))

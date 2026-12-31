@@ -68,6 +68,8 @@ public class ElysiumCoreClientConfig extends Config {
         public boolean choppersDelightEmiRecipes = true;
         public boolean vanillaBackportBundleEmiRecipes = true;
         public boolean resourcePackFormatFix = true;
+        public boolean disableVoiceChatInSingleplayer = true;
+        public boolean lspEditLanButton = true;
     }
 
     public static class State extends ConfigSection {

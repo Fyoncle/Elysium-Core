@@ -8,7 +8,7 @@
   "elysiumcore.welcomescreen.thanks": "Thanks for installing Elysium Days!",
   "elysiumcore.welcomescreen.wiki": "Please read the wiki first for gameplay changes, and known issues.",
   "elysiumcore.welcomescreen.accessibility": "This modpack is designed with motion sickness in mind. View bobbing, FOV effects, damage tilt, and distortion effects are disabled by default. You can turn them back on in Accessibility Settings.",
-  "elysiumcore.welcomescreen.multiplayer": "Multiplayer is built in. Open your world to LAN and send the IP shown in chat to your friends. Voice chat is included too: press V to set it up.",
+  "elysiumcore.welcomescreen.multiplayer": "Multiplayer is built in. Open your world to LAN and send the IP shown in chat to your friends. Voice chat is included too: press V to set it up in-game.",
   "elysiumcore.welcomescreen.button_wiki": "Wiki",
   "elysiumcore.welcomescreen.button_get_started": "Get Started",
   "elysiumcore.tip.secret_story_title": "Secret Story of Elysium Days",
@@ -18,5 +18,6 @@
   "elysiumcore.affiliate": "Host with Kinetic",
   "elysiumcore.portal_denied": "Flint and steel won't work. Use a Dimensional Tear Bottle, found in ruined portals.",
   "elysiumcore.emi.becomes_obsidian": "Turns into obsidian",
-  "elysiumcore.emi.anchor_charge": "Needs at least 1 glowstone charge"
+  "elysiumcore.emi.anchor_charge": "Needs at least 1 glowstone charge",
+  "elysiumcore.edit_lan": "Edit LAN \uDB80\uDC88§r"
 }

@@ -1,7 +1,6 @@
 {
   "replace": false,
   "values": [
-    {"id": "supplementaries:wicker_fence", "required": false},
-    {"id": "farmersdelight:rope_fence", "required": false}
+    {"id": "supplementaries:wicker_fence", "required": false}
   ]
 }

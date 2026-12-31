@@ -37,6 +37,8 @@
     "compatibility.AstrocraftSkyColorMixin",
     "compatibility.AstrocraftSunsetMixin",
     "compatibility.AstrocraftFogColorMixin",
+    "compatibility.VoiceChatSingleplayerMixin",
+    "compatibility.LspEditLanButtonMixin",
     "cosmetic.CustomIconMixin",
     "cosmetic.CustomMainMenuMixin",
     "cosmetic.CustomMainMenuLogoMixin",
