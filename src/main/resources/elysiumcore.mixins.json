@@ -25,6 +25,7 @@
     "accessor.EntryListWidgetAccessor",
     "compatibility.ResourcePackFormatFixMixin",
     "compatibility.UnchangedResourcePackReloadMixin",
+    "compatibility.PunchyGingerbreadCookieMixin",
     "compatibility.ParticleInteractionsFixMixin",
     "compatibility.BookshelfInspectorNoEnchantLevelsMixin",
     "compatibility.HeldItemInfoNoBookEnchantLevelsMixin",

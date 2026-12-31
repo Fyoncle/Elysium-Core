@@ -64,6 +64,7 @@ public class ElysiumCoreClientConfig extends Config {
         public boolean astrocraftSkyColorFix = true;
         public boolean unchangedResourcePackReloadFix = true;
         public boolean snowySpiritCookieRecipeViewerFix = true;
+        public boolean snowySpiritCookiePunchyFix = true;
         public boolean dimensionalTearsEmiRecipes = true;
         public boolean choppersDelightEmiRecipes = true;
         public boolean vanillaBackportBundleEmiRecipes = true;
