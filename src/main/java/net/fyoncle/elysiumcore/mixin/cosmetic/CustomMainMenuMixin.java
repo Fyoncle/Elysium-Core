@@ -1,19 +1,26 @@
 package net.fyoncle.elysiumcore.mixin.cosmetic;
 
+import java.util.concurrent.CompletableFuture;
+import java.util.concurrent.Executor;
+
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 
+import com.llamalad7.mixinextras.injector.ModifyReturnValue;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 
+import net.fyoncle.elysiumcore.ElysiumCoreClientConfig;
 import net.fyoncle.elysiumcore.custommenus.LogoBounds;
 import net.fyoncle.elysiumcore.custommenus.MainMenuLayout;
 import net.fyoncle.elysiumcore.utility.constants.Constants.MainMenu;
+import net.fyoncle.elysiumcore.utility.constants.Textures;
 import net.minecraft.client.font.TextRenderer;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.screen.SplashTextRenderer;
 import net.minecraft.client.gui.screen.TitleScreen;
+import net.minecraft.client.texture.TextureManager;
 
 @Mixin(value = TitleScreen.class, priority = 2000)
 public abstract class CustomMainMenuMixin implements MainMenuLayout.LogoHost {
@@ -46,5 +53,17 @@ public abstract class CustomMainMenuMixin implements MainMenuLayout.LogoHost {
         } finally {
             context.getMatrices().pop();
         }
+    }
+
+    @ModifyReturnValue(method = "loadTexturesAsync", at = @At("RETURN"))
+    private static CompletableFuture<Void> elysiumcore$preloadLogo(
+            CompletableFuture<Void> original, TextureManager textureManager, Executor executor) {
+        var config = ElysiumCoreClientConfig.config.cosmetic;
+        if (!config.doCustomMainMenu || !config.doCustomMainMenuLogo) {
+            return original;
+        }
+
+        return CompletableFuture.allOf(original,
+                textureManager.loadTextureAsync(Textures.MENU_LOGO, executor));
     }
 }

@@ -81,7 +81,6 @@ Everything else is optional and only gets registered conditionally. Full list of
 | [Async Locator Refined](https://modrinth.com/mod/async-locator-refined) | Fix | Fixes issue [#13](https://github.com/alvaro842/AsyncLocator-Refined/issues/13), falling back to default locator if a container was broken with a unloaded map in it. |
 | [Subterrous](https://modrinth.com/mod/subterrous) | Tweak | Disables Wolfram ore generation and makes their axolotl variants spawn alongside [More Axolotl Variants](https://modrinth.com/mod/mavm) ones |
 | [NiftyCarts](https://modrinth.com/mod/niftycarts) | Compatibility | Adds seed drill support for crops from Farmer's Delight, Rustic Delight and Bountiful Fares. |
-| [Punchy!](https://modrinth.com/mod/punchy-fpa) | Compatibility | Adds compatibility for Better Archeology brushes, Supplementaries slingshots and lunch baskets, Farmer's Delight skillets, Horseman and It Takes a Pillage horns, and modded lantern physics. |
 | [Farmer's Knives](https://modrinth.com/mod/farmers-knives) | Fix | Fixes knives missing from the creative tab and restores fire resistance for Advanced Netherite knives on Fabric. |
 | [Paxi Extra](https://modrinth.com/mod/paxi-extra) | Feature | Hides automatically managed resource packs from the selection screen while keeping them enabled. |
 | [SolLib](https://github.com/Lyof429/SolLib) | Fix | Fixes incorrect sign and hanging sign block entity validation, preventing repeated warnings and rendering compatibility issues with Optimised Block Entities. |

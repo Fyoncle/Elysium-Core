@@ -1,12 +1,11 @@
 package net.fyoncle.elysiumcore.custommenus;
 
+import java.io.DataInputStream;
 import java.io.IOException;
-import java.io.InputStream;
 
 import net.fyoncle.elysiumcore.utility.constants.Constants.MainMenu;
 import net.fyoncle.elysiumcore.utility.constants.Textures;
 import net.minecraft.client.MinecraftClient;
-import net.minecraft.client.texture.NativeImage;
 
 public record LogoBounds(int y, int width, int height) {
 
@@ -30,15 +29,21 @@ public record LogoBounds(int y, int width, int height) {
         int width = Math.round(MainMenu.LOGO_W * scale);
         int height = Math.round(MainMenu.LOGO_H * scale);
 
-        try (InputStream stream = MinecraftClient.getInstance().getResourceManager().open(Textures.MENU_LOGO);
-                NativeImage image = NativeImage.read(stream)) {
-            int imageWidth = image.getWidth();
-            int imageHeight = image.getHeight();
+        try (DataInputStream stream = new DataInputStream(
+                MinecraftClient.getInstance().getResourceManager().open(Textures.MENU_LOGO))) {
+            if (stream.readLong() == 0x89504E470D0A1A0AL
+                    && stream.readInt() == 13
+                    && stream.readInt() == 0x49484452) {
+                int imageWidth = stream.readInt();
+                int imageHeight = stream.readInt();
 
-            if (imageWidth * 350L != imageHeight * 1028L) {
-                double fit = Math.min((double) width / imageWidth, (double) height / imageHeight);
-                width = Math.max(1, (int) Math.round(imageWidth * fit));
-                height = Math.max(1, (int) Math.round(imageHeight * fit));
+                if (imageWidth > 0 && imageHeight > 0
+                        && imageWidth * 350L != imageHeight * 1028L) {
+                    double fit = Math.min((double) width / imageWidth,
+                            (double) height / imageHeight);
+                    width = Math.max(1, (int) Math.round(imageWidth * fit));
+                    height = Math.max(1, (int) Math.round(imageHeight * fit));
+                }
             }
         } catch (IOException ignored) {
         }
